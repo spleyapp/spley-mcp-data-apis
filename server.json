@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.spleyapp/spley-mcp-data-apis",
+  "title": "Spley Labs Data APIs",
+  "description": "Zero-proxy MCP data tools for SEC Form D filings, remote tech jobs, app reviews, and Shopify intel.",
+  "websiteUrl": "https://apify.com/spleylabs",
+  "repository": {
+    "url": "https://github.com/spleyapp/spley-mcp-data-apis",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?actors=spleylabs/remote-tech-jobs-api,spleylabs/sec-startup-funding-api,spleylabs/app-store-review-intel,spleylabs/shopify-catalog-intel,spleylabs/tech-launch-radar",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Apify API token in Bearer format (Bearer <APIFY_TOKEN>)",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
