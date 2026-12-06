@@ -1,0 +1,34 @@
+{
+  "input": {
+    "ats": "greenhouse",
+    "companySlug": "anthropic",
+    "keyword": "engineer",
+    "limit": 10
+  },
+  "latencyMs": 288,
+  "sampleOutput": {
+    "ats": "greenhouse",
+    "companySlug": "anthropic",
+    "keyword": "engineer",
+    "totalBoardJobs": 667,
+    "matchedCount": 207,
+    "returnedCount": 10,
+    "jobs": [
+      {
+        "id": "5471539008",
+        "title": "Accounting Analytics & BI Engineer",
+        "location": "San Francisco, CA | New York City, NY",
+        "updatedAt": "2026-12-01T13:29:50-05:00",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5471539008"
+      },
+      {
+        "id": "5445760008",
+        "title": "Applied AI Engineer, Beneficial Deployments (Clinical Development, Rare and Neglected Diseases)",
+        "location": "London, UK",
+        "updatedAt": "2026-12-01T13:29:50-05:00",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5445760008"
+      }
+    ],
+    "hostedBatchApi": "https://apify.com/spleylabs/remote-tech-jobs-api"
+  }
+}

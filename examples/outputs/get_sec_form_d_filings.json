@@ -1,0 +1,32 @@
+{
+  "input": {
+    "lookbackDays": 7,
+    "limit": 10
+  },
+  "latencyMs": 542,
+  "sampleOutput": {
+    "lookbackDays": 7,
+    "keyword": null,
+    "totalMatches": 372,
+    "returnedCount": 10,
+    "filings": [
+      {
+        "company": "Capiton Fund VII GmbH & Co. KG  (CIK 0002159981)",
+        "form": "D/A",
+        "fileDate": "2026-12-04",
+        "location": "Berlin",
+        "accessionNumber": "0002159981-26-000002",
+        "edgarUrl": "https://www.sec.gov/Archives/edgar/data/2159981/000215998126000002/"
+      },
+      {
+        "company": "Caffeinated Capital Amca SPV II, LLC  (CIK 0002156010)",
+        "form": "D/A",
+        "fileDate": "2026-12-04",
+        "location": "Aspen, CO",
+        "accessionNumber": "0002156010-26-000002",
+        "edgarUrl": "https://www.sec.gov/Archives/edgar/data/2156010/000215601026000002/"
+      }
+    ],
+    "hostedBatchApi": "https://apify.com/spleylabs/sec-startup-funding-api"
+  }
+}

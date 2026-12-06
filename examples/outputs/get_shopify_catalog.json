@@ -1,0 +1,48 @@
+{
+  "input": {
+    "domain": "allbirds.com",
+    "limit": 10,
+    "detectApps": true
+  },
+  "latencyMs": 442,
+  "sampleOutput": {
+    "domain": "allbirds.com",
+    "count": 10,
+    "inStockCount": 9,
+    "discountedCount": 3,
+    "products": [
+      {
+        "id": 7248903897168,
+        "title": "Men's Varsity Jersey - Light Grey/Verdant Green (Blizzard Sole)",
+        "vendor": "Allbirds",
+        "productType": "Shoes",
+        "price": 130,
+        "compareAtPrice": null,
+        "discountPct": 0,
+        "variantCount": 13,
+        "available": true,
+        "url": "https://allbirds.com/products/mens-varsity-jersey-light-grey-verdant-green"
+      },
+      {
+        "id": 4870549274704,
+        "title": "Men's Tree Runner - Navy Night (White Sole)",
+        "vendor": "Allbirds",
+        "productType": "Shoes",
+        "price": 100,
+        "compareAtPrice": null,
+        "discountPct": 0,
+        "variantCount": 7,
+        "available": false,
+        "url": "https://allbirds.com/products/mens-tree-runners-navy-night"
+      }
+    ],
+    "hostedBatchApi": "https://apify.com/spleylabs/shopify-catalog-intel",
+    "storeIntelligence": {
+      "detectedApps": [
+        "Yotpo",
+        "Shop Pay"
+      ],
+      "hasLlmsTxt": true
+    }
+  }
+}

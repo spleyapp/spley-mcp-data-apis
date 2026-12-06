@@ -1,23 +1,40 @@
 {
   "name": "spley-mcp-data-apis",
-  "version": "1.1.0",
-  "description": "Zero-dependency local MCP server & hosted Apify tools for YouTube transcripts, YouTube channel emails, Shopify catalogs, SEC Form D funding, and App Store reviews.",
+  "version": "1.2.0",
+  "description": "Zero-dependency local MCP server, CLI & hosted Apify batch data APIs for YouTube transcripts/RAG chunks, YouTube creator emails, Shopify catalogs, App Store & Google Play reviews, direct ATS tech jobs, and SEC Form D filings.",
   "type": "module",
   "bin": {
     "spley-mcp-data-apis": "./index.mjs"
   },
   "main": "index.mjs",
+  "files": [
+    "index.mjs",
+    "manifest.json",
+    "server.json",
+    "README.md",
+    "BENCHMARKS.md"
+  ],
   "scripts": {
-    "start": "node index.mjs"
+    "start": "node index.mjs",
+    "test": "node index.mjs --smoke-test",
+    "bench": "node bench/run-benchmarks.mjs"
   },
   "keywords": [
     "mcp",
+    "mcp-server",
     "model-context-protocol",
     "youtube-transcript",
+    "youtube-rag",
+    "youtube-channel-email",
     "shopify-scraper",
+    "app-store-reviews",
+    "greenhouse-jobs",
+    "ashby-jobs",
     "sec-edgar",
     "apify",
-    "ai-agents"
+    "n8n",
+    "ai-agents",
+    "zero-dependency"
   ],
   "license": "MIT",
   "repository": {

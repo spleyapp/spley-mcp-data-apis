@@ -1,0 +1,48 @@
+{
+  "input": {
+    "appId": "6448311069",
+    "country": "us",
+    "limit": 15
+  },
+  "latencyMs": 60,
+  "sampleOutput": {
+    "appId": "6448311069",
+    "country": "us",
+    "count": 15,
+    "averageRating": 4.07,
+    "ratingBreakdown": {
+      "1": 3,
+      "2": 0,
+      "3": 1,
+      "4": 0,
+      "5": 11
+    },
+    "issueTagCounts": {
+      "bug": 0,
+      "billing": 1,
+      "churn": 0,
+      "feature_request": 0
+    },
+    "reviews": [
+      {
+        "author": "roonzkie",
+        "rating": 5,
+        "version": "1.2026.328",
+        "title": "wow",
+        "content": "very satisfying",
+        "tags": [],
+        "updated": "2026-12-04T12:37:19-07:00"
+      },
+      {
+        "author": "Remina11",
+        "rating": 1,
+        "version": "1.2026.328",
+        "title": "Does following instructions",
+        "content": "So annoying",
+        "tags": [],
+        "updated": "2026-12-04T12:32:42-07:00"
+      }
+    ],
+    "hostedBatchApi": "https://apify.com/spleylabs/app-store-review-intel"
+  }
+}

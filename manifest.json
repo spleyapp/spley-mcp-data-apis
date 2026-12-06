@@ -1,0 +1,45 @@
+{
+  "manifest_version": "0.2",
+  "name": "spley-mcp-data-apis",
+  "version": "1.2.0",
+  "description": "Zero-dependency local MCP server for YouTube transcripts & RAG chunks, YouTube channel profiles & emails, Shopify catalogs & installed apps, iOS App Store review churn tagging, direct Greenhouse/Ashby tech jobs, and SEC EDGAR Form D filings.",
+  "author": {
+    "name": "Spley Labs",
+    "url": "https://apify.com/spleylabs"
+  },
+  "license": "MIT",
+  "server": {
+    "type": "node",
+    "entry_point": "index.mjs",
+    "mcp_config": {
+      "command": "node",
+      "args": ["${__dirname}/index.mjs"]
+    }
+  },
+  "tools": [
+    {
+      "name": "get_youtube_transcript",
+      "description": "Extract full YouTube transcript, [MM:SS] Markdown, and RAG chunks with timestamp deep links (zero API key, zero proxy)."
+    },
+    {
+      "name": "get_youtube_channel_profile",
+      "description": "Extract YouTube channel stats, public business emails, social links, and latest 15 videos via official RSS."
+    },
+    {
+      "name": "get_shopify_catalog",
+      "description": "Fetch live Shopify products, compare-at discounts, stock, installed apps (Klaviyo/Yotpo/Recharge), and /llms.txt readiness."
+    },
+    {
+      "name": "get_app_store_reviews",
+      "description": "Fetch latest iOS App Store reviews by App ID or appQuery with automatic bug, billing, churn, and feature-request tagging."
+    },
+    {
+      "name": "get_remote_tech_jobs",
+      "description": "Query live direct company ATS job boards on Greenhouse or Ashby with word-boundary keyword filtering."
+    },
+    {
+      "name": "get_sec_form_d_filings",
+      "description": "Search recent U.S. SEC EDGAR Form D & D/A startup fundraising filings via official EFTS API."
+    }
+  ]
+}

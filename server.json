@@ -2,17 +2,28 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.spleyapp/spley-mcp-data-apis",
   "title": "Spley Labs Data APIs",
-  "description": "Zero-proxy MCP tools for YouTube transcripts, Shopify catalogs, app reviews, and SEC Form D data.",
+  "description": "Zero-dependency local MCP & Apify batch APIs for YouTube, Shopify, app reviews, ATS jobs & SEC.",
   "websiteUrl": "https://apify.com/spleylabs",
   "repository": {
     "url": "https://github.com/spleyapp/spley-mcp-data-apis",
     "source": "github"
   },
-  "version": "1.1.0",
+  "version": "1.2.0",
+  "packages": [
+    {
+      "registryType": "mcpb",
+      "identifier": "https://github.com/spleyapp/spley-mcp-data-apis/releases/download/v1.2.0/spley-mcp-data-apis.mcpb",
+      "version": "1.2.0",
+      "fileSha256": "3db74500a6a1ea924b39b5af2e991b33ed57f4d684defb3e0dd64c76c6493b5f",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ],
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://mcp.apify.com/?actors=spleylabs/shopify-catalog-intel,spleylabs/app-store-review-intel,spleylabs/remote-tech-jobs-api,spleylabs/sec-startup-funding-api,spleylabs/tech-launch-radar",
+      "url": "https://mcp.apify.com/?actors=spleylabs/app-store-review-intel,spleylabs/shopify-catalog-intel,spleylabs/remote-tech-jobs-api,spleylabs/sec-startup-funding-api,spleylabs/tech-launch-radar",
       "headers": [
         {
           "name": "Authorization",
