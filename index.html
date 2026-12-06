@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Spley Labs Data APIs — Zero-Dependency MCP Server &amp; Remote Data Connector</title>
-  <meta name="description" content="Zero-dependency local stdio MCP server (8 tools, 0 npm packages, 0 API keys) plus hosted Apify Streamable HTTP batch APIs for PQC TLS auditing, DESIGN.md extraction, YouTube transcripts, Shopify catalogs, App Store reviews, ATS jobs, and SEC Form D filings." />
+  <meta name="description" content="Zero-dependency local stdio MCP server (9 tools, 0 npm packages, 0 API keys) plus hosted Apify Streamable HTTP batch APIs for PQC TLS auditing, DESIGN.md extraction, YouTube transcripts, Shopify catalogs, App Store reviews, ATS jobs, and SEC Form D filings." />
   <style>
     :root { color-scheme: light dark; }
     body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 860px; margin: 2.5rem auto; padding: 0 1.25rem; line-height: 1.6; }
@@ -45,8 +45,8 @@
   </script>
 </head>
 <body>
-  <h1>Spley Labs Data APIs — MCP Server &amp; Remote Connector (v1.3.0)</h1>
-  <p>Zero-dependency local stdio MCP server (<code>8</code> live tools, <code>0</code> npm dependencies, <code>0</code> API keys, <code>0</code> proxies, MIT license) paired with hosted Pay-Per-Event Apify Streamable HTTP batch data APIs and open-source <a href="https://github.com/spleyapp/spley-x402-data-api">x402 USDC payment gateway</a>.</p>
+  <h1>Spley Labs Data APIs — MCP Server &amp; Remote Connector (v1.4.0)</h1>
+  <p>Zero-dependency local stdio MCP server (<code>9</code> live tools, <code>0</code> npm dependencies, <code>0</code> API keys, <code>0</code> proxies, MIT license) paired with hosted Pay-Per-Event Apify Streamable HTTP batch data APIs and open-source <a href="https://github.com/spleyapp/spley-x402-data-api">x402 USDC payment gateway</a>.</p>
 
   <div class="badges">
     <a href="https://glama.ai/mcp/connectors/io.github.spleyapp/spley-mcp-data-apis">
@@ -56,7 +56,7 @@
     <a href="https://github.com/spleyapp/spley-mcp-data-apis/blob/main/BENCHMARKS.md">Live Benchmarks (24/24 Pass)</a> ·
     <a href="https://apify.com/spleylabs">Apify Store</a> ·
     <a href="./pay/"><strong>Direct-USDC Checkout (0% Fee)</strong></a> ·
-    <a href="https://registry.modelcontextprotocol.io/v0.1/servers/io.github.spleyapp%2Fspley-mcp-data-apis/versions/1.3.0">Official MCP Registry v1.3.0</a>
+    <a href="https://registry.modelcontextprotocol.io/v0.1/servers/io.github.spleyapp%2Fspley-mcp-data-apis/versions/1.4.0">Official MCP Registry v1.4.0</a>
   </div>
 
   <div class="card">
@@ -78,12 +78,13 @@
   <p>Endpoint: <code>https://mcp.apify.com/?actors=spleylabs/app-store-review-intel,spleylabs/shopify-catalog-intel,spleylabs/remote-tech-jobs-api,spleylabs/sec-startup-funding-api,spleylabs/tech-launch-radar</code></p>
   <p>Authentication: Apify OAuth 2.1 / Bearer token (<code>Authorization: Bearer &lt;APIFY_TOKEN&gt;</code>; $5/mo free Apify credit).</p>
 
-  <h2>8 Live-Verified Tools (v1.3.0)</h2>
+  <h2>9 Live-Verified Tools (v1.4.0)</h2>
   <table>
     <thead>
       <tr><th>Tool</th><th>Source</th><th>Structured Output</th></tr>
     </thead>
     <tbody>
+      <tr><td><code>audit_agentic_readiness</code></td><td><code>robots.txt</code> + <code>/llms.txt</code> + JSON-LD</td><td>6-bot AI crawler matrix, agentic protocols &amp; 0–100 GEO readiness grade</td></tr>
       <tr><td><code>audit_pqc_readiness</code></td><td>Node 24 TLS + DoH DNSSEC</td><td><code>X25519MLKEM768</code> vs classical KEX, leaf cert curve, DNSSEC Alg 13</td></tr>
       <tr><td><code>extract_design_md</code></td><td>Live HTML &amp; CSS</td><td>Color tokens, typography, border-radius &amp; drop-in <code>DESIGN.md</code></td></tr>
       <tr><td><code>get_youtube_transcript</code></td><td>YouTube Captions</td><td>Transcript text, RAG chunks, timestamped deep links</td></tr>
