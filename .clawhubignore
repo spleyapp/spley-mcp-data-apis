@@ -1,0 +1,6 @@
+node_modules/
+.git/
+bench/
+examples/
+icons/
+*.mcpb

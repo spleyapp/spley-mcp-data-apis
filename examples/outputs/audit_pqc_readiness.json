@@ -1,0 +1,35 @@
+{
+  "input": {
+    "domain": "anthropic.com",
+    "includeDnssec": true
+  },
+  "latencyMs": 84,
+  "sampleOutput": {
+    "domain": "anthropic.com",
+    "latencyMs": 83,
+    "pqcReadinessScore": 85,
+    "grade": "A",
+    "tls": {
+      "protocol": "TLSv1.3",
+      "cipher": "TLS_AES_256_GCM_SHA384",
+      "keyExchange": "X25519MLKEM768",
+      "keyExchangeBits": null,
+      "certCurve": "prime256v1",
+      "certKeyBits": 256,
+      "certIssuer": "Let's Encrypt",
+      "certValidTo": "Feb  1 18:24:43 2027 GMT",
+      "isTls13": true,
+      "hasHybridMlKem": true,
+      "certUsesP256": true
+    },
+    "dnssec": {
+      "enabled": false,
+      "algorithms": [],
+      "usesP256Alg13": false
+    },
+    "findings": [
+      "Leaf TLS certificate uses NIST P-256 (prime256v1) — track CA migration to P-384 / ML-DSA ahead of H1 2027 PQC guidance."
+    ],
+    "hostedBatchApi": "https://apify.com/spleylabs"
+  }
+}

@@ -21,8 +21,9 @@
  *   https://apify.com/spleylabs
  */
 import readline from 'node:readline';
+import tls from 'node:tls';
 
-const SERVER_INFO = { name: 'spley-mcp-data-apis', version: '1.2.0' };
+const SERVER_INFO = { name: 'spley-mcp-data-apis', version: '1.3.0' };
 const SUPPORTED_PROTOCOLS = new Set(['2025-03-26', '2024-11-05']);
 const DEFAULT_PROTOCOL = '2024-11-05';
 const BROWSER_UA = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36';
@@ -634,6 +635,238 @@ async function getSecFormDFilings({ lookbackDays = 7, keyword = '', limit = 15 }
   };
 }
 
+function probeTlsSocket(host, timeoutMs = 6000) {
+  return new Promise((resolve, reject) => {
+    const socket = tls.connect(
+      { host, port: 443, servername: host, rejectUnauthorized: true },
+      () => {
+        const cert = socket.getPeerCertificate();
+        const eph = socket.getEphemeralKeyInfo?.() || {};
+        const protocol = socket.getProtocol();
+        const cipher = socket.getCipher()?.name || null;
+        socket.end();
+        resolve({
+          protocol,
+          cipher,
+          keyExchange: eph.name || eph.type || null,
+          keyExchangeBits: eph.size || null,
+          certCurve: cert.asn1Curve || cert.nistCurve || null,
+          certKeyBits: cert.bits || null,
+          certIssuer: cert.issuer?.O || cert.issuer?.CN || null,
+          certValidTo: cert.valid_to || null,
+        });
+      }
+    );
+    socket.setTimeout(timeoutMs, () => {
+      socket.destroy();
+      reject(new Error(`TLS timeout connecting to ${host}:443`));
+    });
+    socket.on('error', reject);
+  });
+}
+
+async function probeDnssecKeys(host) {
+  const apex = host.replace(/^www\./, '');
+  try {
+    const res = await fetchWithTimeout(
+      `https://cloudflare-dns.com/dns-query?name=${encodeURIComponent(apex)}&type=DNSKEY`,
+      { headers: { Accept: 'application/dns-json' } },
+      5000
+    );
+    if (!res.ok) return { enabled: false, algorithms: [], usesP256Alg13: false };
+    const j = await res.json();
+    const answers = (j.Answer || []).filter(a => a.type === 48);
+    const algs = [...new Set(answers.map(a => Number(String(a.data || '').split(/\s+/)[2])).filter(Boolean))];
+    return { enabled: answers.length > 0, algorithms: algs, usesP256Alg13: algs.includes(13) };
+  } catch {
+    return { enabled: false, algorithms: [], usesP256Alg13: false };
+  }
+}
+
+async function auditPqcReadiness({ domain, includeDnssec = true }) {
+  const clean = String(domain || '')
+    .trim()
+    .replace(/^https?:\/\//i, '')
+    .replace(/\/.*$/, '')
+    .replace(/:\d+$/, '')
+    .toLowerCase();
+  assertSafePublicHost(clean);
+  const t0 = Date.now();
+  const [tlsInfo, dnssec] = await Promise.all([
+    probeTlsSocket(clean),
+    includeDnssec ? probeDnssecKeys(clean) : Promise.resolve(null),
+  ]);
+
+  const hasHybridMlKem = /MLKEM|KYBER/i.test(String(tlsInfo.keyExchange || ''));
+  const certUsesP256 = /prime256v1|secp256r1|P-256/i.test(String(tlsInfo.certCurve || ''));
+  const isTls13 = tlsInfo.protocol === 'TLSv1.3';
+
+  let score = 0;
+  if (isTls13) score += 25;
+  if (hasHybridMlKem) score += 50;
+  if (!certUsesP256) score += 15;
+  if (!dnssec || !dnssec.usesP256Alg13) score += 10;
+
+  const findings = [];
+  if (!hasHybridMlKem) {
+    findings.push(
+      `Classical key exchange (${tlsInfo.keyExchange || 'unknown'}) — enable X25519MLKEM768 hybrid KEX against Harvest-Now-Decrypt-Later.`
+    );
+  }
+  if (certUsesP256) {
+    findings.push('Leaf TLS certificate uses NIST P-256 (prime256v1) — track CA migration to P-384 / ML-DSA ahead of H1 2027 PQC guidance.');
+  }
+  if (dnssec?.usesP256Alg13) {
+    findings.push('DNSSEC DNSKEY uses Algorithm 13 (ECDSAP256SHA256) — plan rollover to Algorithm 14 (P-384) or post-quantum DNSSEC.');
+  }
+
+  return {
+    domain: clean,
+    latencyMs: Date.now() - t0,
+    pqcReadinessScore: score,
+    grade: score >= 85 ? 'A' : score >= 70 ? 'B' : score >= 50 ? 'C' : 'D',
+    tls: { ...tlsInfo, isTls13, hasHybridMlKem, certUsesP256 },
+    ...(dnssec ? { dnssec } : {}),
+    findings,
+    hostedBatchApi: 'https://apify.com/spleylabs',
+  };
+}
+
+function topTokenCounts(matches, limit = 12) {
+  const map = new Map();
+  for (const raw of matches) {
+    const k = raw.trim().toLowerCase();
+    if (!k) continue;
+    map.set(k, (map.get(k) || 0) + 1);
+  }
+  return [...map.entries()]
+    .sort((a, b) => b[1] - a[1])
+    .slice(0, limit)
+    .map(([value, count]) => ({ value, count }));
+}
+
+async function fetchSafeBoundedText(url, timeoutMs = 10000, maxBytes = 512 * 1024) {
+  const res = await fetchWithTimeout(
+    url,
+    { headers: { Accept: 'text/html,text/css;q=0.9,*/*;q=0.5' }, redirect: 'manual' },
+    timeoutMs
+  );
+  if (res.status >= 300 && res.status < 400 && res.headers.get('location')) {
+    const next = new URL(res.headers.get('location'), url);
+    assertSafePublicHost(next.hostname);
+    const r2 = await fetchWithTimeout(next.toString(), { headers: { Accept: 'text/html,text/css;q=0.9,*/*;q=0.5' } }, timeoutMs);
+    if (!r2.ok) throw new Error(`HTTP ${r2.status} on ${next.hostname}`);
+    return (await r2.text()).slice(0, maxBytes);
+  }
+  if (!res.ok) throw new Error(`HTTP ${res.status} fetching ${url}`);
+  return (await res.text()).slice(0, maxBytes);
+}
+
+async function extractDesignMd({ url, maxStylesheets = 8 }) {
+  const raw = String(url || '').trim();
+  if (!raw) throw new Error('Provide a public website URL or domain (e.g. https://stripe.com)');
+  const normalized = /^https?:\/\//i.test(raw) ? raw : `https://${raw}`;
+  const parsed = new URL(normalized);
+  assertSafePublicHost(parsed.hostname);
+
+  const t0 = Date.now();
+  const html = await fetchSafeBoundedText(parsed.toString());
+  const title = html.match(/<title[^>]*>([\s\S]*?)<\/title>/i)?.[1]?.replace(/\s+/g, ' ').trim() || parsed.hostname;
+  const themeColor = html.match(/<meta[^>]+name=["']theme-color["'][^>]+content=["']([^"']+)["']/i)?.[1] || null;
+
+  const cssChunks = [];
+  for (const m of html.matchAll(/<style[^>]*>([\s\S]*?)<\/style>/gi)) cssChunks.push(m[1]);
+
+  const sheetLinks = [];
+  for (const m of html.matchAll(/<link\b[^>]*>/gi)) {
+    const tag = m[0];
+    if (!/\brel=["'][^"']*stylesheet[^"']*["']/i.test(tag)) continue;
+    const hrefMatch = tag.match(/\bhref=["']([^"']+)["']/i);
+    if (!hrefMatch) continue;
+    try {
+      const abs = new URL(hrefMatch[1], parsed.toString());
+      assertSafePublicHost(abs.hostname);
+      sheetLinks.push(abs.toString());
+    } catch {
+      // skip blocked/invalid stylesheet URL
+    }
+  }
+  const googleFonts = sheetLinks.filter(u => /fonts\.googleapis\.com/i.test(u));
+  const cap = Math.min(Math.max(Number(maxStylesheets) || 8, 1), 12);
+  const nonGoogle = sheetLinks.filter(u => !/fonts\.googleapis\.com/i.test(u));
+  const externalSheets =
+    nonGoogle.length <= cap ? nonGoogle : [...nonGoogle.slice(0, Math.ceil(cap / 2)), ...nonGoogle.slice(-Math.floor(cap / 2))];
+  const fetchedSheets = await Promise.all(externalSheets.map(u => fetchSafeBoundedText(u, 7000, 256 * 1024).catch(() => '')));
+  const combinedCss = [...cssChunks, ...fetchedSheets].join('\n');
+
+  const colorMatches = [
+    ...(combinedCss.match(/#(?:[0-9a-fA-F]{6}|[0-9a-fA-F]{3})\b/g) || []),
+    ...(combinedCss.match(/(?:rgb|hsl|oklch|oklab|lch|lab)a?\([^)]{3,40}\)/gi) || []),
+  ];
+  const topColors = topTokenCounts(colorMatches, 12);
+
+  const fontMatches = [];
+  for (const m of combinedCss.matchAll(/font-family\s*:\s*([^;}{]+)[;}]/gi)) {
+    const cleaned = m[1].replace(/!important/gi, '').trim().slice(0, 80);
+    if (cleaned && !/inherit|initial|var\(/i.test(cleaned)) fontMatches.push(cleaned);
+  }
+  const topFonts = topTokenCounts(fontMatches, 8);
+
+  const radiusMatches = [];
+  for (const m of combinedCss.matchAll(/border-radius\s*:\s*([^;}{]+)[;}]/gi)) {
+    const cleaned = m[1].replace(/!important/gi, '').trim().slice(0, 32);
+    if (cleaned && !/inherit|initial|0(?:px)?$/i.test(cleaned)) radiusMatches.push(cleaned);
+  }
+  const topRadii = topTokenCounts(radiusMatches, 6);
+
+  const semanticCssVars = [];
+  const seenVars = new Set();
+  for (const m of combinedCss.matchAll(/(--[a-zA-Z0-9_-]{2,40})\s*:\s*([^;}{]{1,60});/g)) {
+    if (seenVars.has(m[1])) continue;
+    seenVars.add(m[1]);
+    if (/color|bg|surface|accent|brand|font|radius|text|primary/i.test(m[1])) {
+      semanticCssVars.push({ name: m[1], value: m[2].trim() });
+    }
+    if (semanticCssVars.length >= 20) break;
+  }
+
+  const designMd = [
+    `# DESIGN.md — ${title}`,
+    '',
+    `> Extracted live from \`https://${parsed.hostname}\` via Spley Labs zero-dependency design-token analyzer.`,
+    '',
+    '## 1. Color Palette',
+    ...(themeColor ? [`- **Theme Color (\`<meta>\`):** \`${themeColor}\``] : []),
+    ...(topColors.length ? topColors.map(c => `- \`${c.value}\` (${c.count}x)`) : ['- No explicit hex/rgb colors found in sampled CSS']),
+    '',
+    '## 2. Typography',
+    ...(googleFonts.length ? [`- **Google Fonts:** ${googleFonts.join(', ')}`] : []),
+    ...(topFonts.length ? topFonts.map(f => `- \`${f.value}\` (${f.count}x)`) : ['- System / CSS-variable font stack']),
+    '',
+    '## 3. Shape & Radii',
+    ...(topRadii.length ? topRadii.map(r => `- \`border-radius: ${r.value}\` (${r.count}x)`) : ['- Standard default radii']),
+    '',
+    '## 4. Semantic CSS Custom Properties',
+    ...(semanticCssVars.length ? semanticCssVars.map(v => `- \`${v.name}: ${v.value};\``) : ['- None detected in sampled stylesheets']),
+    '',
+  ].join('\n');
+
+  return {
+    domain: parsed.hostname,
+    title,
+    latencyMs: Date.now() - t0,
+    stylesheetsScanned: externalSheets.length,
+    themeColor,
+    tokenCount: topColors.length + topFonts.length + semanticCssVars.length,
+    topColors,
+    topFonts,
+    topRadii,
+    semanticCssVars,
+    designMd,
+    hostedBatchApi: 'https://apify.com/spleylabs',
+  };
+}
+
 const TOOL_HANDLERS = {
   get_youtube_transcript: getYoutubeTranscript,
   get_youtube_channel_profile: getYoutubeChannelProfile,
@@ -641,6 +874,8 @@ const TOOL_HANDLERS = {
   get_app_store_reviews: getAppStoreReviews,
   get_remote_tech_jobs: getRemoteTechJobs,
   get_sec_form_d_filings: getSecFormDFilings,
+  audit_pqc_readiness: auditPqcReadiness,
+  extract_design_md: extractDesignMd,
 };
 
 const TOOLS = [
@@ -677,7 +912,7 @@ const TOOLS = [
   {
     name: 'get_shopify_catalog',
     description:
-      'Fetch live Shopify store products, prices, compare-at discounts, stock availability, installed apps (Klaviyo, Yotpo, Recharge, Judge.me, Gorgias), and /llms.txt readiness via zero-proxy HTTP. For multi-store batch catalogs use apify.com/spleylabs/shopify-catalog-intel.',
+      'Fetch live Shopify store products, prices, compare-at discounts, stock availability, installed apps (Klaviyo, Yotpo, Recharge, Judge.me, Gorgias), and /llms.txt readiness via zero-proxy HTTP. For multi-store batch catalogs ($0.80/1K) use apify.com/spleylabs/shopify-catalog-intel.',
     inputSchema: {
       type: 'object',
       properties: {
@@ -730,6 +965,32 @@ const TOOLS = [
       },
     },
   },
+  {
+    name: 'audit_pqc_readiness',
+    description:
+      'Audit any public domain live via native Node TLS for Post-Quantum Cryptography (X25519MLKEM768 hybrid KEX vs classical X25519), leaf certificate NIST P-256 exposure, and DoH DNSSEC Alg 13 P-256 keys (zero API key, zero proxy).',
+    inputSchema: {
+      type: 'object',
+      properties: {
+        domain: { type: 'string', description: 'Public domain to probe (e.g. anthropic.com, stripe.com, github.com)' },
+        includeDnssec: { type: 'boolean', description: 'Query Cloudflare DoH DNSKEY for DNSSEC Alg 13 P-256 exposure (default: true)' },
+      },
+      required: ['domain'],
+    },
+  },
+  {
+    name: 'extract_design_md',
+    description:
+      'Extract real colors, typography, border-radius tokens, and semantic CSS custom properties from any live public website and generate a drop-in DESIGN.md specification for AI coding agents (zero API key, zero browser).',
+    inputSchema: {
+      type: 'object',
+      properties: {
+        url: { type: 'string', description: 'Public website URL or domain (e.g. https://stripe.com, https://vercel.com)' },
+        maxStylesheets: { type: 'integer', description: 'Max external CSS stylesheets to inspect (1-12, default: 8)' },
+      },
+      required: ['url'],
+    },
+  },
 ];
 
 async function runCliMode(argv) {
@@ -744,7 +1005,7 @@ Usage:
   spley-mcp-data-apis                                      Start stdio MCP server (for Claude/Cursor/Windsurf)
   spley-mcp-data-apis --list-tools                         Print available tools as JSON
   spley-mcp-data-apis --tool <name> --args '<json>'        Invoke a single tool directly from CLI
-  spley-mcp-data-apis --smoke-test                         Run live verification across all 6 tools
+  spley-mcp-data-apis --smoke-test                         Run live verification across all 8 tools
 
 Hosted batch APIs (100-10,000+ records): https://apify.com/spleylabs`);
     return true;
@@ -761,6 +1022,8 @@ Hosted batch APIs (100-10,000+ records): https://apify.com/spleylabs`);
       ['get_app_store_reviews', { appId: '6448311069', limit: 5 }],
       ['get_remote_tech_jobs', { ats: 'ashby', companySlug: 'linear', limit: 5 }],
       ['get_sec_form_d_filings', { lookbackDays: 7, limit: 5 }],
+      ['audit_pqc_readiness', { domain: 'anthropic.com' }],
+      ['extract_design_md', { url: 'https://stripe.com', maxStylesheets: 4 }],
     ];
     let passed = 0;
     for (const [name, args] of cases) {
@@ -768,9 +1031,10 @@ Hosted batch APIs (100-10,000+ records): https://apify.com/spleylabs`);
       try {
         const res = await TOOL_HANDLERS[name](args);
         const ms = Date.now() - t0;
-        const count = res.segmentCount ?? res.latestVideosCount ?? res.count ?? res.returnedCount ?? 0;
+        const count =
+          res.segmentCount ?? res.latestVideosCount ?? res.count ?? res.returnedCount ?? res.tokenCount ?? res.pqcReadinessScore ?? 0;
         if (count > 0) passed++;
-        console.log(`${count > 0 ? 'PASS' : 'WARN'} ${name} (${ms}ms) -> count=${count}`);
+        console.log(`${count > 0 ? 'PASS' : 'WARN'} ${name} (${ms}ms) -> metric=${count}`);
       } catch (err) {
         console.error(`FAIL ${name} (${Date.now() - t0}ms): ${err.message}`);
       }

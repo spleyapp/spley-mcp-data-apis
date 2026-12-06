@@ -4,7 +4,7 @@
     "country": "us",
     "limit": 15
   },
-  "latencyMs": 60,
+  "latencyMs": 57,
   "sampleOutput": {
     "appId": "6448311069",
     "country": "us",

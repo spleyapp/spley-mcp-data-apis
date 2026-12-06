@@ -1,8 +1,8 @@
 {
   "manifest_version": "0.2",
   "name": "spley-mcp-data-apis",
-  "version": "1.2.0",
-  "description": "Zero-dependency local MCP server for YouTube transcripts & RAG chunks, YouTube channel profiles & emails, Shopify catalogs & installed apps, iOS App Store review churn tagging, direct Greenhouse/Ashby tech jobs, and SEC EDGAR Form D filings.",
+  "version": "1.3.0",
+  "description": "Zero-dependency 8-tool local MCP server for YouTube transcripts & RAG chunks, YouTube channel profiles & RSS, Shopify catalogs & installed apps, iOS App Store churn tagging, Greenhouse/Ashby ATS jobs, SEC Form D filings, live PQC/ML-KEM TLS auditing, and DESIGN.md extraction.",
   "author": {
     "name": "Spley Labs",
     "url": "https://apify.com/spleylabs"
@@ -40,6 +40,14 @@
     {
       "name": "get_sec_form_d_filings",
       "description": "Search recent U.S. SEC EDGAR Form D & D/A startup fundraising filings via official EFTS API."
+    },
+    {
+      "name": "audit_pqc_readiness",
+      "description": "Audit live TLS Post-Quantum Cryptography (X25519MLKEM768 vs X25519), leaf P-256 cert curve, and DoH DNSSEC Alg 13 exposure."
+    },
+    {
+      "name": "extract_design_md",
+      "description": "Extract live website colors, typography, radii, and semantic CSS custom properties into a drop-in DESIGN.md for coding agents."
     }
   ]
 }

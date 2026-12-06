@@ -193,6 +193,44 @@ const LOCAL_SUITE = [
     args: { lookbackDays: 30, keyword: 'Robotics', limit: 10 },
     metric: d => d.returnedCount,
   },
+  // 7. Post-Quantum Cryptography (PQC) TLS & DNSSEC Auditor (native Node 24 node:tls)
+  {
+    tool: 'audit_pqc_readiness',
+    label: 'anthropic.com (X25519MLKEM768 + P-256)',
+    args: { domain: 'anthropic.com', includeDnssec: true },
+    metric: d => d.pqcReadinessScore,
+  },
+  {
+    tool: 'audit_pqc_readiness',
+    label: 'cloudflare.com (ML-KEM + DNSSEC Alg 13)',
+    args: { domain: 'cloudflare.com', includeDnssec: true },
+    metric: d => d.pqcReadinessScore,
+  },
+  {
+    tool: 'audit_pqc_readiness',
+    label: 'stripe.com (classical X25519 check)',
+    args: { domain: 'stripe.com', includeDnssec: true },
+    metric: d => d.pqcReadinessScore,
+  },
+  // 8. Live DESIGN.md Design-Token Extractor
+  {
+    tool: 'extract_design_md',
+    label: 'stripe.com (CSS tokens -> DESIGN.md)',
+    args: { url: 'https://stripe.com', maxStylesheets: 6 },
+    metric: d => d.tokenCount,
+  },
+  {
+    tool: 'extract_design_md',
+    label: 'vercel.com (CSS tokens -> DESIGN.md)',
+    args: { url: 'https://vercel.com', maxStylesheets: 6 },
+    metric: d => d.tokenCount,
+  },
+  {
+    tool: 'extract_design_md',
+    label: 'resend.com (CSS tokens -> DESIGN.md)',
+    args: { url: 'https://resend.com', maxStylesheets: 6 },
+    metric: d => d.tokenCount,
+  },
 ];
 
 async function runLocalBenchmarks() {
@@ -276,7 +314,10 @@ function trimSample(obj) {
   if (typeof clone.fullText === 'string' && clone.fullText.length > 360) {
     clone.fullText = clone.fullText.slice(0, 360) + '... [truncated for sample]';
   }
-  for (const k of ['ragChunks', 'latestVideos', 'products', 'reviews', 'jobs', 'filings']) {
+  if (typeof clone.designMd === 'string' && clone.designMd.length > 500) {
+    clone.designMd = clone.designMd.slice(0, 500) + '\n... [truncated for sample]';
+  }
+  for (const k of ['ragChunks', 'latestVideos', 'products', 'reviews', 'jobs', 'filings', 'topColors', 'topFonts', 'semanticCssVars']) {
     if (Array.isArray(clone[k]) && clone[k].length > 2) {
       clone[k] = clone[k].slice(0, 2);
     }
@@ -289,7 +330,7 @@ async function fetchStoreComparison() {
     { category: 'YouTube Transcripts', query: 'youtube transcript', spleySlug: 'youtube-transcript-scraper', spleyPricePer1k: 2.0 },
     { category: 'YouTube Channel Emails', query: 'youtube channel email', spleySlug: 'youtube-channel-email-scraper', spleyPricePer1k: 2.0 },
     { category: 'App Store & Play Reviews', query: 'app store reviews', spleySlug: 'app-store-review-intel', spleyPricePer1k: 0.1 },
-    { category: 'Shopify Store Products', query: 'shopify scraper', spleySlug: 'shopify-catalog-intel', spleyPricePer1k: 1.5 },
+    { category: 'Shopify Store Products', query: 'shopify scraper', spleySlug: 'shopify-catalog-intel', spleyPricePer1k: 0.8 },
     { category: 'Direct ATS Tech Jobs', query: 'greenhouse jobs', spleySlug: 'remote-tech-jobs-api', spleyPricePer1k: 2.0 },
   ];
   const out = [];
@@ -327,7 +368,7 @@ async function runCloudBenchmarks(token) {
     {
       actor: 'spleylabs~shopify-catalog-intel',
       public: true,
-      pricePer1kUsd: 1.5,
+      pricePer1kUsd: 0.8,
       input: { storeUrls: ['https://www.brooklinen.com'], maxProductsPerStore: 25, detectStoreIntelligence: true },
     },
     {

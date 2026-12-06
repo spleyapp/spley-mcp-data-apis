@@ -2,19 +2,19 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.spleyapp/spley-mcp-data-apis",
   "title": "Spley Labs Data APIs",
-  "description": "Zero-dependency local MCP & Apify batch APIs for YouTube, Shopify, app reviews, ATS jobs & SEC.",
+  "description": "Zero-dep 8-tool local MCP & Apify APIs: YouTube, Shopify, reviews, ATS, PQC TLS & DESIGN.md.",
   "websiteUrl": "https://apify.com/spleylabs",
   "repository": {
     "url": "https://github.com/spleyapp/spley-mcp-data-apis",
     "source": "github"
   },
-  "version": "1.2.0",
+  "version": "1.3.0",
   "packages": [
     {
       "registryType": "mcpb",
-      "identifier": "https://github.com/spleyapp/spley-mcp-data-apis/releases/download/v1.2.0/spley-mcp-data-apis.mcpb",
-      "version": "1.2.0",
-      "fileSha256": "3db74500a6a1ea924b39b5af2e991b33ed57f4d684defb3e0dd64c76c6493b5f",
+      "identifier": "https://github.com/spleyapp/spley-mcp-data-apis/releases/download/v1.3.0/spley-mcp-data-apis.mcpb",
+      "version": "1.3.0",
+      "fileSha256": "654f837837a68637623d6ba46fe60d897f1238d8d15b8255f4141ea1f54938f2",
       "transport": {
         "type": "stdio"
       }

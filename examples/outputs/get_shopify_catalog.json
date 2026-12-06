@@ -4,7 +4,7 @@
     "limit": 10,
     "detectApps": true
   },
-  "latencyMs": 442,
+  "latencyMs": 461,
   "sampleOutput": {
     "domain": "allbirds.com",
     "count": 10,

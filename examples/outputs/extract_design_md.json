@@ -1,0 +1,73 @@
+{
+  "input": {
+    "url": "https://stripe.com",
+    "maxStylesheets": 6
+  },
+  "latencyMs": 385,
+  "sampleOutput": {
+    "domain": "stripe.com",
+    "title": "Stripe | Financial Infrastructure to Grow Your Revenue",
+    "latencyMs": 384,
+    "stylesheetsScanned": 4,
+    "themeColor": null,
+    "tokenCount": 37,
+    "topColors": [
+      {
+        "value": "#fff",
+        "count": 37
+      },
+      {
+        "value": "#000",
+        "count": 21
+      }
+    ],
+    "topFonts": [
+      {
+        "value": "sohne-var",
+        "count": 2
+      },
+      {
+        "value": "sourcecodepro",
+        "count": 1
+      }
+    ],
+    "topRadii": [
+      {
+        "value": "var(--hds-space-core-radius-md)",
+        "count": 105
+      },
+      {
+        "value": "var(--hds-space-core-radius-sm)",
+        "count": 45
+      },
+      {
+        "value": "var(--hds-space-core-radius-xs)",
+        "count": 20
+      },
+      {
+        "value": "50%",
+        "count": 17
+      },
+      {
+        "value": "4px",
+        "count": 14
+      },
+      {
+        "value": "1px",
+        "count": 7
+      }
+    ],
+    "semanticCssVars": [
+      {
+        "name": "--hds-font-heading-xxs-letterSpacing",
+        "value": "0em"
+      },
+      {
+        "name": "--hds-font-heading-xxs-lineHeight",
+        "value": "1.2"
+      }
+    ],
+    "designMd": "# DESIGN.md — Stripe | Financial Infrastructure to Grow Your Revenue\n\n> Extracted live from `https://stripe.com` via Spley Labs zero-dependency design-token analyzer.\n\n## 1. Color Palette\n- `#fff` (37x)\n- `#000` (21x)\n- `rgba(50,50,93,.25)` (13x)\n- `rgba(0,0,0,.1)` (12x)\n- `#533afd` (11x)\n- `#f8fafd` (11x)\n- `#635bff` (9x)\n- `#ff6118` (8x)\n- `#ffd601` (8x)\n- `#ee30fb` (8x)\n- `#96f` (8x)\n- `hsla(0,0%,100%,0)` (8x)\n\n## 2. Typography\n- `sohne-var` (2x)\n- `sourcecodepro` (1x)\n- `\"sohne-var\",\"sf pro \n... [truncated for sample]",
+    "hostedBatchApi": "https://apify.com/spleylabs"
+  }
+}

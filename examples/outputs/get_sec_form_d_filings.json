@@ -3,7 +3,7 @@
     "lookbackDays": 7,
     "limit": 10
   },
-  "latencyMs": 542,
+  "latencyMs": 65,
   "sampleOutput": {
     "lookbackDays": 7,
     "keyword": null,
