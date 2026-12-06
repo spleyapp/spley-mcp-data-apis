@@ -1,0 +1,1611 @@
+{
+  "product": "Agentic-GEO & DESIGN.md Readiness Index — Free 15-Brand Public Teaser",
+  "publisher": "SpleyLabs",
+  "tier": "free_public_teaser",
+  "generatedAtUtc": "2026-12-06T02:26:48.063Z",
+  "fullPackBrandsCount": 101,
+  "upgradePricing": {
+    "oneTimePack100Usd": 99,
+    "agencyMonthlyMonitorUsd": 199,
+    "agencyBulk500Usd": 299,
+    "x402PerDomainUsd": 0.02,
+    "wallets": {
+      "evmUsdc": "0xa32816145ddB4c141E635022fE50917f3ec4b978",
+      "solanaUsdc": "7dhXhA8b3CPP8oZDK8kF74jPWmHnwK8ykDUNyFZecce4",
+      "payaiFacilitator": "https://facilitator.payai.network"
+    }
+  },
+  "teaserCount": 15,
+  "designMdSamples": [
+    {
+      "domain": "supabase.com",
+      "path": "data/sample/design-md/supabase.com.DESIGN.md",
+      "sha256": "734fed6df84ab866ff686e4f19fe91712e341663eded5a256d12efbc3ca4fa77"
+    },
+    {
+      "domain": "stripe.com",
+      "path": "data/sample/design-md/stripe.com.DESIGN.md",
+      "sha256": "e02300e90a25219ed0b9e8e420faa7dc44b40f2d4552ac3829312e28e4b78835"
+    },
+    {
+      "domain": "vercel.com",
+      "path": "data/sample/design-md/vercel.com.DESIGN.md",
+      "sha256": "cbf97c1ba0dafbb680e85c3f94b800e68c2a31e3f04d128868e8835bb7aee865"
+    },
+    {
+      "domain": "anthropic.com",
+      "path": "data/sample/design-md/anthropic.com.DESIGN.md",
+      "sha256": "65e004c2e93d9341207db76091404e8b4c335dac97071037ca0370795352dce8"
+    },
+    {
+      "domain": "cloudflare.com",
+      "path": "data/sample/design-md/cloudflare.com.DESIGN.md",
+      "sha256": "0bff0127001cd366f9225f34e8fa9c1d659aca3e6d71bbd726a9058e8d0cddaa"
+    }
+  ],
+  "brands": [
+    {
+      "domain": "supabase.com",
+      "brand": "Supabase",
+      "segment": "b2b_saas_devtools",
+      "featuredTeaser": true,
+      "httpStatus": 200,
+      "latencyMs": 362,
+      "pageTitle": "Supabase | The Postgres Development Platform",
+      "hasMetaDescription": true,
+      "aiCrawlers": {
+        "robotsTxtPresent": true,
+        "sitemapsCount": 1,
+        "botsBlockedCount": 0,
+        "matrix": {
+          "GPTBot": "allowed",
+          "OAI-SearchBot": "allowed",
+          "ClaudeBot": "allowed",
+          "PerplexityBot": "allowed",
+          "Google-Extended": "allowed",
+          "Applebot-Extended": "allowed"
+        }
+      },
+      "manifests": {
+        "llmsTxtPresent": true,
+        "llmsTxtBytes": 67125,
+        "llmsFullTxtPresent": true,
+        "x402Present": false,
+        "a2aAgentCardPresent": false,
+        "ucpPresent": false
+      },
+      "commerceAndSchema": {
+        "isShopifyStore": false,
+        "shopifyProductsJsonOpen": false,
+        "sampleProductsCount": 0,
+        "jsonLdBlocksCount": 4,
+        "schemaTypes": [
+          "Organization",
+          "WebSite",
+          "SoftwareApplication",
+          "Service"
+        ]
+      },
+      "designTokens": {
+        "paletteCount": 12,
+        "topPaletteHex": [
+          {
+            "hex": "#ffffff",
+            "occurrences": 11
+          },
+          {
+            "hex": "#0070f3",
+            "occurrences": 4
+          },
+          {
+            "hex": "#1c1c1c",
+            "occurrences": 4
+          },
+          {
+            "hex": "#030a0c",
+            "occurrences": 4
+          },
+          {
+            "hex": "#020405",
+            "occurrences": 4
+          },
+          {
+            "hex": "#060809",
+            "occurrences": 4
+          },
+          {
+            "hex": "#3ecf8e",
+            "occurrences": 4
+          },
+          {
+            "hex": "#252526",
+            "occurrences": 2
+          }
+        ],
+        "fonts": [
+          "Ubuntu",
+          "Inter",
+          "Inter Fallback",
+          "Courier New",
+          "Office Code Pro"
+        ],
+        "cssCustomPropertiesCount": 518,
+        "semanticTokensSample": [
+          {
+            "name": "--font-inter",
+            "value": "\"Inter\",\"Inter Fallback\",system-ui,Helvetica Neue,Helvetica,Arial,sans-serif"
+          },
+          {
+            "name": "--tw-border-spacing-x",
+            "value": "0"
+          },
+          {
+            "name": "--tw-border-spacing-y",
+            "value": "0"
+          },
+          {
+            "name": "--tw-space-y-reverse",
+            "value": "0"
+          },
+          {
+            "name": "--tw-space-x-reverse",
+            "value": "0"
+          },
+          {
+            "name": "--tw-border-style",
+            "value": "solid"
+          },
+          {
+            "name": "--tw-shadow-color",
+            "value": "initial"
+          },
+          {
+            "name": "--tw-inset-shadow-color",
+            "value": "initial"
+          },
+          {
+            "name": "--tw-ring-color",
+            "value": "initial"
+          },
+          {
+            "name": "--tw-inset-ring-color",
+            "value": "initial"
+          }
+        ],
+        "borderRadii": [
+          "16.9281px",
+          "8px",
+          "6px",
+          "50%",
+          ".5em",
+          ".25rem",
+          ".25em",
+          "100%"
+        ]
+      },
+      "summary": {
+        "agenticReadinessScore": 90,
+        "grade": "A",
+        "blocksGptBot": false,
+        "blocksClaudeBot": false,
+        "blocksPerplexityBot": false,
+        "blocksOaiSearchBot": false,
+        "hasLlmsTxt": true,
+        "hasAgenticCommerceOrProtocol": false
+      },
+      "auditedAtUtc": "2026-12-06T02:26:40.403Z"
+    },
+    {
+      "domain": "stripe.com",
+      "brand": "Stripe",
+      "segment": "b2b_saas_devtools",
+      "featuredTeaser": true,
+      "httpStatus": 200,
+      "latencyMs": 690,
+      "pageTitle": "Stripe | Financial Infrastructure to Grow Your Revenue",
+      "hasMetaDescription": true,
+      "aiCrawlers": {
+        "robotsTxtPresent": true,
+        "sitemapsCount": 1,
+        "botsBlockedCount": 0,
+        "matrix": {
+          "GPTBot": "allowed",
+          "OAI-SearchBot": "allowed",
+          "ClaudeBot": "allowed",
+          "PerplexityBot": "allowed",
+          "Google-Extended": "allowed",
+          "Applebot-Extended": "allowed"
+        }
+      },
+      "manifests": {
+        "llmsTxtPresent": true,
+        "llmsTxtBytes": 69815,
+        "llmsFullTxtPresent": false,
+        "x402Present": false,
+        "a2aAgentCardPresent": false,
+        "ucpPresent": false
+      },
+      "commerceAndSchema": {
+        "isShopifyStore": false,
+        "shopifyProductsJsonOpen": false,
+        "sampleProductsCount": 0,
+        "jsonLdBlocksCount": 1,
+        "schemaTypes": [
+          "WebSite",
+          "Organization"
+        ]
+      },
+      "designTokens": {
+        "paletteCount": 12,
+        "topPaletteHex": [
+          {
+            "hex": "#533afd",
+            "occurrences": 7
+          },
+          {
+            "hex": "#ffffff",
+            "occurrences": 4
+          },
+          {
+            "hex": "#1c1e54",
+            "occurrences": 2
+          },
+          {
+            "hex": "#f44bcc",
+            "occurrences": 2
+          },
+          {
+            "hex": "#e5edf5",
+            "occurrences": 2
+          },
+          {
+            "hex": "#ff6118",
+            "occurrences": 2
+          },
+          {
+            "hex": "#ea2261",
+            "occurrences": 2
+          },
+          {
+            "hex": "#ff9014",
+            "occurrences": 2
+          }
+        ],
+        "fonts": [
+          "sohne-var",
+          "SourceCodePro"
+        ],
+        "cssCustomPropertiesCount": 754,
+        "semanticTokensSample": [
+          {
+            "name": "--hds-font-heading-xxs-letterSpacing",
+            "value": "0em"
+          },
+          {
+            "name": "--hds-font-heading-xxs-lineHeight",
+            "value": "1.2"
+          },
+          {
+            "name": "--hds-font-heading-xxs-size",
+            "value": "0.875rem"
+          },
+          {
+            "name": "--hds-font-heading-xxs-weight",
+            "value": "400"
+          },
+          {
+            "name": "--hds-font-heading-xs-letterSpacing",
+            "value": "0em"
+          },
+          {
+            "name": "--hds-font-heading-xs-lineHeight",
+            "value": "1.2"
+          },
+          {
+            "name": "--hds-font-heading-xs-size",
+            "value": "1rem"
+          },
+          {
+            "name": "--hds-font-heading-xs-weight",
+            "value": "400"
+          },
+          {
+            "name": "--hds-font-heading-sm-letterSpacing",
+            "value": "0em"
+          },
+          {
+            "name": "--hds-font-heading-sm-lineHeight",
+            "value": "1.25"
+          }
+        ],
+        "borderRadii": [
+          "1px",
+          "20px",
+          "8px",
+          "1rem",
+          "999999px",
+          "50%"
+        ]
+      },
+      "summary": {
+        "agenticReadinessScore": 85,
+        "grade": "A",
+        "blocksGptBot": false,
+        "blocksClaudeBot": false,
+        "blocksPerplexityBot": false,
+        "blocksOaiSearchBot": false,
+        "hasLlmsTxt": true,
+        "hasAgenticCommerceOrProtocol": false
+      },
+      "auditedAtUtc": "2026-12-06T02:26:40.729Z"
+    },
+    {
+      "domain": "vercel.com",
+      "brand": "Vercel",
+      "segment": "b2b_saas_devtools",
+      "featuredTeaser": true,
+      "httpStatus": 200,
+      "latencyMs": 434,
+      "pageTitle": "Agentic Infrastructure - Vercel",
+      "hasMetaDescription": true,
+      "aiCrawlers": {
+        "robotsTxtPresent": true,
+        "sitemapsCount": 1,
+        "botsBlockedCount": 0,
+        "matrix": {
+          "GPTBot": "allowed",
+          "OAI-SearchBot": "allowed",
+          "ClaudeBot": "allowed",
+          "PerplexityBot": "allowed",
+          "Google-Extended": "allowed",
+          "Applebot-Extended": "allowed"
+        }
+      },
+      "manifests": {
+        "llmsTxtPresent": true,
+        "llmsTxtBytes": 15120,
+        "llmsFullTxtPresent": false,
+        "x402Present": false,
+        "a2aAgentCardPresent": false,
+        "ucpPresent": false
+      },
+      "commerceAndSchema": {
+        "isShopifyStore": false,
+        "shopifyProductsJsonOpen": false,
+        "sampleProductsCount": 0,
+        "jsonLdBlocksCount": 3,
+        "schemaTypes": [
+          "Organization",
+          "Service",
+          "SoftwareApplication"
+        ]
+      },
+      "designTokens": {
+        "paletteCount": 12,
+        "topPaletteHex": [
+          {
+            "hex": "#ffffff",
+            "occurrences": 29
+          },
+          {
+            "hex": "#000000",
+            "occurrences": 6
+          },
+          {
+            "hex": "#de2670",
+            "occurrences": 5
+          },
+          {
+            "hex": "#eaeaea",
+            "occurrences": 5
+          },
+          {
+            "hex": "#95bf47",
+            "occurrences": 4
+          },
+          {
+            "hex": "#ef4444",
+            "occurrences": 3
+          },
+          {
+            "hex": "#4b4c57",
+            "occurrences": 3
+          },
+          {
+            "hex": "#333333",
+            "occurrences": 3
+          }
+        ],
+        "fonts": [
+          "Geist Mono",
+          "GeistSans",
+          "GeistSans Fallback",
+          "Georgia",
+          "GeistPixelSquare",
+          "GeistPixelGrid",
+          "GeistPixelCircle",
+          "GeistPixelTriangle"
+        ],
+        "cssCustomPropertiesCount": 401,
+        "semanticTokensSample": [
+          {
+            "name": "--tw-border-spacing-x",
+            "value": "0"
+          },
+          {
+            "name": "--tw-border-spacing-y",
+            "value": "0"
+          },
+          {
+            "name": "--tw-space-y-reverse",
+            "value": "0"
+          },
+          {
+            "name": "--tw-space-x-reverse",
+            "value": "0"
+          },
+          {
+            "name": "--tw-border-style",
+            "value": "solid"
+          },
+          {
+            "name": "--tw-mask-bottom-from-color",
+            "value": "black"
+          },
+          {
+            "name": "--tw-mask-bottom-to-color",
+            "value": "transparent"
+          },
+          {
+            "name": "--tw-font-weight",
+            "value": "initial"
+          },
+          {
+            "name": "--tw-shadow-color",
+            "value": "initial"
+          },
+          {
+            "name": "--tw-inset-shadow-color",
+            "value": "initial"
+          }
+        ],
+        "borderRadii": [
+          "16px",
+          "12px",
+          "6px",
+          "2px",
+          "4px",
+          "5px",
+          "2147483647px",
+          ".375rem"
+        ]
+      },
+      "summary": {
+        "agenticReadinessScore": 85,
+        "grade": "A",
+        "blocksGptBot": false,
+        "blocksClaudeBot": false,
+        "blocksPerplexityBot": false,
+        "blocksOaiSearchBot": false,
+        "hasLlmsTxt": true,
+        "hasAgenticCommerceOrProtocol": false
+      },
+      "auditedAtUtc": "2026-12-06T02:26:40.475Z"
+    },
+    {
+      "domain": "anthropic.com",
+      "brand": "Anthropic",
+      "segment": "b2b_saas_devtools",
+      "featuredTeaser": true,
+      "httpStatus": 200,
+      "latencyMs": 881,
+      "pageTitle": "Home \\ Anthropic",
+      "hasMetaDescription": true,
+      "aiCrawlers": {
+        "robotsTxtPresent": true,
+        "sitemapsCount": 1,
+        "botsBlockedCount": 0,
+        "matrix": {
+          "GPTBot": "allowed",
+          "OAI-SearchBot": "allowed",
+          "ClaudeBot": "allowed",
+          "PerplexityBot": "allowed",
+          "Google-Extended": "allowed",
+          "Applebot-Extended": "allowed"
+        }
+      },
+      "manifests": {
+        "llmsTxtPresent": false,
+        "llmsTxtBytes": 0,
+        "llmsFullTxtPresent": false,
+        "x402Present": false,
+        "a2aAgentCardPresent": false,
+        "ucpPresent": false
+      },
+      "commerceAndSchema": {
+        "isShopifyStore": false,
+        "shopifyProductsJsonOpen": false,
+        "sampleProductsCount": 0,
+        "jsonLdBlocksCount": 1,
+        "schemaTypes": [
+          "Organization"
+        ]
+      },
+      "designTokens": {
+        "paletteCount": 12,
+        "topPaletteHex": [
+          {
+            "hex": "#000000",
+            "occurrences": 6
+          },
+          {
+            "hex": "#ffffff",
+            "occurrences": 4
+          },
+          {
+            "hex": "#faf9f5",
+            "occurrences": 3
+          },
+          {
+            "hex": "#f5f4ed",
+            "occurrences": 3
+          },
+          {
+            "hex": "#f0eee6",
+            "occurrences": 3
+          },
+          {
+            "hex": "#e8e6dc",
+            "occurrences": 3
+          },
+          {
+            "hex": "#dedcd1",
+            "occurrences": 3
+          },
+          {
+            "hex": "#d1cfc5",
+            "occurrences": 3
+          }
+        ],
+        "fonts": [
+          "anthropicSans",
+          "anthropicSans Fallback",
+          "anthropicSerif",
+          "anthropicSerif Fallback",
+          "anthropicMono",
+          "anthropicMono Fallback",
+          "jetBrainsMono",
+          "jetBrainsMono Fallback"
+        ],
+        "cssCustomPropertiesCount": 89,
+        "semanticTokensSample": [
+          {
+            "name": "--release-background",
+            "value": "#fcfae3"
+          },
+          {
+            "name": "--release-border",
+            "value": "#efe4a4"
+          },
+          {
+            "name": "--release-foreground",
+            "value": "#523815"
+          },
+          {
+            "name": "--button-background",
+            "value": "var(--theme-button-primary-background)"
+          },
+          {
+            "name": "--button-border",
+            "value": "var(--theme-button-primary-border)"
+          },
+          {
+            "name": "--button-separator-color",
+            "value": "var(--theme-foreground-tertiary)"
+          },
+          {
+            "name": "--color-gray-000",
+            "value": "#fff"
+          },
+          {
+            "name": "--color-gray-050",
+            "value": "#faf9f5"
+          },
+          {
+            "name": "--color-gray-100",
+            "value": "#f5f4ed"
+          },
+          {
+            "name": "--color-gray-150",
+            "value": "#f0eee6"
+          }
+        ],
+        "borderRadii": [
+          "999999px",
+          "6px",
+          "8px",
+          "10px",
+          "12px",
+          "9999px",
+          ".25em",
+          "14px"
+        ]
+      },
+      "summary": {
+        "agenticReadinessScore": 65,
+        "grade": "C",
+        "blocksGptBot": false,
+        "blocksClaudeBot": false,
+        "blocksPerplexityBot": false,
+        "blocksOaiSearchBot": false,
+        "hasLlmsTxt": false,
+        "hasAgenticCommerceOrProtocol": false
+      },
+      "auditedAtUtc": "2026-12-06T02:26:40.922Z"
+    },
+    {
+      "domain": "linear.app",
+      "brand": "Linear",
+      "segment": "b2b_saas_devtools",
+      "featuredTeaser": true,
+      "httpStatus": 200,
+      "latencyMs": 697,
+      "pageTitle": "Linear – The system for product development",
+      "hasMetaDescription": true,
+      "aiCrawlers": {
+        "robotsTxtPresent": true,
+        "sitemapsCount": 1,
+        "botsBlockedCount": 0,
+        "matrix": {
+          "GPTBot": "allowed",
+          "OAI-SearchBot": "allowed",
+          "ClaudeBot": "allowed",
+          "PerplexityBot": "allowed",
+          "Google-Extended": "allowed",
+          "Applebot-Extended": "allowed"
+        }
+      },
+      "manifests": {
+        "llmsTxtPresent": true,
+        "llmsTxtBytes": 18356,
+        "llmsFullTxtPresent": false,
+        "x402Present": false,
+        "a2aAgentCardPresent": false,
+        "ucpPresent": false
+      },
+      "commerceAndSchema": {
+        "isShopifyStore": false,
+        "shopifyProductsJsonOpen": false,
+        "sampleProductsCount": 0,
+        "jsonLdBlocksCount": 0,
+        "schemaTypes": []
+      },
+      "designTokens": {
+        "paletteCount": 1,
+        "topPaletteHex": [
+          {
+            "hex": "#000000",
+            "occurrences": 19
+          }
+        ],
+        "fonts": [],
+        "cssCustomPropertiesCount": 2,
+        "semanticTokensSample": [],
+        "borderRadii": []
+      },
+      "summary": {
+        "agenticReadinessScore": 60,
+        "grade": "C",
+        "blocksGptBot": false,
+        "blocksClaudeBot": false,
+        "blocksPerplexityBot": false,
+        "blocksOaiSearchBot": false,
+        "hasLlmsTxt": true,
+        "hasAgenticCommerceOrProtocol": false
+      },
+      "auditedAtUtc": "2026-12-06T02:26:40.738Z"
+    },
+    {
+      "domain": "cloudflare.com",
+      "brand": "Cloudflare",
+      "segment": "enterprise_cloud_fintech",
+      "featuredTeaser": true,
+      "httpStatus": 200,
+      "latencyMs": 336,
+      "pageTitle": "Cloudflare: Build for the agent era",
+      "hasMetaDescription": true,
+      "aiCrawlers": {
+        "robotsTxtPresent": true,
+        "sitemapsCount": 1,
+        "botsBlockedCount": 0,
+        "matrix": {
+          "GPTBot": "allowed",
+          "OAI-SearchBot": "allowed",
+          "ClaudeBot": "allowed",
+          "PerplexityBot": "allowed",
+          "Google-Extended": "allowed",
+          "Applebot-Extended": "allowed"
+        }
+      },
+      "manifests": {
+        "llmsTxtPresent": true,
+        "llmsTxtBytes": 17173,
+        "llmsFullTxtPresent": true,
+        "x402Present": false,
+        "a2aAgentCardPresent": false,
+        "ucpPresent": false
+      },
+      "commerceAndSchema": {
+        "isShopifyStore": false,
+        "shopifyProductsJsonOpen": false,
+        "sampleProductsCount": 0,
+        "jsonLdBlocksCount": 3,
+        "schemaTypes": [
+          "Organization",
+          "WebSite",
+          "WebPage"
+        ]
+      },
+      "designTokens": {
+        "paletteCount": 12,
+        "topPaletteHex": [
+          {
+            "hex": "#ffffff",
+            "occurrences": 46
+          },
+          {
+            "hex": "#e9d1bb",
+            "occurrences": 5
+          },
+          {
+            "hex": "#171717",
+            "occurrences": 5
+          },
+          {
+            "hex": "#f5f5f5",
+            "occurrences": 5
+          },
+          {
+            "hex": "#000000",
+            "occurrences": 3
+          },
+          {
+            "hex": "#e5e5e5",
+            "occurrences": 3
+          },
+          {
+            "hex": "#1a1a1a",
+            "occurrences": 3
+          },
+          {
+            "hex": "#262626",
+            "occurrences": 2
+          }
+        ],
+        "fonts": [],
+        "cssCustomPropertiesCount": 472,
+        "semanticTokensSample": [
+          {
+            "name": "--search-snippet-primary-color",
+            "value": "var(--color-accent-100)"
+          },
+          {
+            "name": "--search-snippet-primary-hover",
+            "value": "var(--color-accent-200)"
+          },
+          {
+            "name": "--search-snippet-background",
+            "value": "var(--color-background-100)"
+          },
+          {
+            "name": "--search-snippet-surface",
+            "value": "var(--color-background-200)"
+          },
+          {
+            "name": "--search-snippet-hover-background",
+            "value": "var(--color-background-300)"
+          },
+          {
+            "name": "--search-snippet-text-color",
+            "value": "var(--color-foreground-100)"
+          },
+          {
+            "name": "--search-snippet-border-color",
+            "value": "var(--color-border-100)"
+          },
+          {
+            "name": "--search-snippet-warning-color",
+            "value": "var(--color-foreground-100)"
+          },
+          {
+            "name": "--search-snippet-warning-background",
+            "value": "var(--color-background-300)"
+          },
+          {
+            "name": "--search-snippet-font-family",
+            "value": "var(--font-sans)"
+          }
+        ],
+        "borderRadii": [
+          "2px",
+          ".25rem",
+          "1.5px",
+          "1px",
+          "3px",
+          "4px",
+          "5px",
+          "6px"
+        ]
+      },
+      "summary": {
+        "agenticReadinessScore": 90,
+        "grade": "A",
+        "blocksGptBot": false,
+        "blocksClaudeBot": false,
+        "blocksPerplexityBot": false,
+        "blocksOaiSearchBot": false,
+        "hasLlmsTxt": true,
+        "hasAgenticCommerceOrProtocol": false
+      },
+      "auditedAtUtc": "2026-12-06T02:26:42.700Z"
+    },
+    {
+      "domain": "okta.com",
+      "brand": "Okta",
+      "segment": "enterprise_cloud_fintech",
+      "featuredTeaser": true,
+      "httpStatus": 200,
+      "latencyMs": 1566,
+      "pageTitle": "Secure Identity for Employees, Customers, and AI | Okta",
+      "hasMetaDescription": true,
+      "aiCrawlers": {
+        "robotsTxtPresent": true,
+        "sitemapsCount": 24,
+        "botsBlockedCount": 0,
+        "matrix": {
+          "GPTBot": "allowed",
+          "OAI-SearchBot": "allowed",
+          "ClaudeBot": "allowed",
+          "PerplexityBot": "allowed",
+          "Google-Extended": "allowed",
+          "Applebot-Extended": "allowed"
+        }
+      },
+      "manifests": {
+        "llmsTxtPresent": true,
+        "llmsTxtBytes": 80080,
+        "llmsFullTxtPresent": false,
+        "x402Present": false,
+        "a2aAgentCardPresent": false,
+        "ucpPresent": false
+      },
+      "commerceAndSchema": {
+        "isShopifyStore": false,
+        "shopifyProductsJsonOpen": false,
+        "sampleProductsCount": 0,
+        "jsonLdBlocksCount": 0,
+        "schemaTypes": []
+      },
+      "designTokens": {
+        "paletteCount": 5,
+        "topPaletteHex": [
+          {
+            "hex": "#ffffff",
+            "occurrences": 4
+          },
+          {
+            "hex": "#cccccc",
+            "occurrences": 3
+          },
+          {
+            "hex": "#191919",
+            "occurrences": 1
+          },
+          {
+            "hex": "#ff8a8a",
+            "occurrences": 1
+          },
+          {
+            "hex": "#333333",
+            "occurrences": 1
+          }
+        ],
+        "fonts": [],
+        "cssCustomPropertiesCount": 0,
+        "semanticTokensSample": [],
+        "borderRadii": [
+          "50%"
+        ]
+      },
+      "summary": {
+        "agenticReadinessScore": 65,
+        "grade": "C",
+        "blocksGptBot": false,
+        "blocksClaudeBot": false,
+        "blocksPerplexityBot": false,
+        "blocksOaiSearchBot": false,
+        "hasLlmsTxt": true,
+        "hasAgenticCommerceOrProtocol": false
+      },
+      "auditedAtUtc": "2026-12-06T02:26:44.266Z"
+    },
+    {
+      "domain": "shopify.com",
+      "brand": "Shopify",
+      "segment": "enterprise_cloud_fintech",
+      "featuredTeaser": true,
+      "httpStatus": 200,
+      "latencyMs": 445,
+      "pageTitle": "Shopify: The All-in-One Commerce Platform for Businesses - Shopify",
+      "hasMetaDescription": true,
+      "aiCrawlers": {
+        "robotsTxtPresent": false,
+        "sitemapsCount": 0,
+        "botsBlockedCount": 0,
+        "matrix": {
+          "GPTBot": "allowed_no_robots",
+          "OAI-SearchBot": "allowed_no_robots",
+          "ClaudeBot": "allowed_no_robots",
+          "PerplexityBot": "allowed_no_robots",
+          "Google-Extended": "allowed_no_robots",
+          "Applebot-Extended": "allowed_no_robots"
+        }
+      },
+      "manifests": {
+        "llmsTxtPresent": true,
+        "llmsTxtBytes": 12642,
+        "llmsFullTxtPresent": true,
+        "x402Present": false,
+        "a2aAgentCardPresent": false,
+        "ucpPresent": false
+      },
+      "commerceAndSchema": {
+        "isShopifyStore": false,
+        "shopifyProductsJsonOpen": false,
+        "sampleProductsCount": 0,
+        "jsonLdBlocksCount": 0,
+        "schemaTypes": []
+      },
+      "designTokens": {
+        "paletteCount": 0,
+        "topPaletteHex": [],
+        "fonts": [],
+        "cssCustomPropertiesCount": 0,
+        "semanticTokensSample": [],
+        "borderRadii": []
+      },
+      "summary": {
+        "agenticReadinessScore": 65,
+        "grade": "C",
+        "blocksGptBot": false,
+        "blocksClaudeBot": false,
+        "blocksPerplexityBot": false,
+        "blocksOaiSearchBot": false,
+        "hasLlmsTxt": true,
+        "hasAgenticCommerceOrProtocol": false
+      },
+      "auditedAtUtc": "2026-12-06T02:26:42.814Z"
+    },
+    {
+      "domain": "coinbase.com",
+      "brand": "Coinbase",
+      "segment": "enterprise_cloud_fintech",
+      "featuredTeaser": true,
+      "httpStatus": 403,
+      "latencyMs": 367,
+      "pageTitle": null,
+      "hasMetaDescription": false,
+      "aiCrawlers": {
+        "robotsTxtPresent": true,
+        "sitemapsCount": 15,
+        "botsBlockedCount": 0,
+        "matrix": {
+          "GPTBot": "allowed",
+          "OAI-SearchBot": "allowed",
+          "ClaudeBot": "allowed",
+          "PerplexityBot": "allowed",
+          "Google-Extended": "allowed",
+          "Applebot-Extended": "allowed"
+        }
+      },
+      "manifests": {
+        "llmsTxtPresent": true,
+        "llmsTxtBytes": 7386,
+        "llmsFullTxtPresent": true,
+        "x402Present": false,
+        "a2aAgentCardPresent": false,
+        "ucpPresent": false
+      },
+      "commerceAndSchema": {
+        "isShopifyStore": false,
+        "shopifyProductsJsonOpen": false,
+        "sampleProductsCount": 0,
+        "jsonLdBlocksCount": 0,
+        "schemaTypes": []
+      },
+      "designTokens": {
+        "paletteCount": 0,
+        "topPaletteHex": [],
+        "fonts": [],
+        "cssCustomPropertiesCount": 0,
+        "semanticTokensSample": [],
+        "borderRadii": []
+      },
+      "summary": {
+        "agenticReadinessScore": 60,
+        "grade": "C",
+        "blocksGptBot": false,
+        "blocksClaudeBot": false,
+        "blocksPerplexityBot": false,
+        "blocksOaiSearchBot": false,
+        "hasLlmsTxt": true,
+        "hasAgenticCommerceOrProtocol": false
+      },
+      "auditedAtUtc": "2026-12-06T02:26:42.906Z"
+    },
+    {
+      "domain": "github.com",
+      "brand": "GitHub",
+      "segment": "enterprise_cloud_fintech",
+      "featuredTeaser": true,
+      "httpStatus": 200,
+      "latencyMs": 408,
+      "pageTitle": "GitHub · Change is constant. GitHub keeps you ahead. · GitHub · GitHub",
+      "hasMetaDescription": true,
+      "aiCrawlers": {
+        "robotsTxtPresent": true,
+        "sitemapsCount": 1,
+        "botsBlockedCount": 0,
+        "matrix": {
+          "GPTBot": "partial",
+          "OAI-SearchBot": "partial",
+          "ClaudeBot": "partial",
+          "PerplexityBot": "partial",
+          "Google-Extended": "allowed",
+          "Applebot-Extended": "allowed"
+        }
+      },
+      "manifests": {
+        "llmsTxtPresent": true,
+        "llmsTxtBytes": 28658,
+        "llmsFullTxtPresent": true,
+        "x402Present": false,
+        "a2aAgentCardPresent": false,
+        "ucpPresent": false
+      },
+      "commerceAndSchema": {
+        "isShopifyStore": false,
+        "shopifyProductsJsonOpen": false,
+        "sampleProductsCount": 0,
+        "jsonLdBlocksCount": 0,
+        "schemaTypes": []
+      },
+      "designTokens": {
+        "paletteCount": 12,
+        "topPaletteHex": [
+          {
+            "hex": "#ffffff",
+            "occurrences": 78
+          },
+          {
+            "hex": "#59636e",
+            "occurrences": 36
+          },
+          {
+            "hex": "#818b98",
+            "occurrences": 20
+          },
+          {
+            "hex": "#25292e",
+            "occurrences": 20
+          },
+          {
+            "hex": "#010409",
+            "occurrences": 20
+          },
+          {
+            "hex": "#1f2328",
+            "occurrences": 18
+          },
+          {
+            "hex": "#023b95",
+            "occurrences": 18
+          },
+          {
+            "hex": "#dae0e7",
+            "occurrences": 16
+          }
+        ],
+        "fonts": [],
+        "cssCustomPropertiesCount": 951,
+        "semanticTokensSample": [
+          {
+            "name": "--bgColor-success-emphasis",
+            "value": "#1f883d"
+          },
+          {
+            "name": "--button-outline-bgColor-active",
+            "value": "#0757ba"
+          },
+          {
+            "name": "--button-primary-bgColor-active",
+            "value": "#197935"
+          },
+          {
+            "name": "--button-primary-bgColor-disabled",
+            "value": "#95d8a6"
+          },
+          {
+            "name": "--button-primary-bgColor-hover",
+            "value": "#1c8139"
+          },
+          {
+            "name": "--buttonCounter-danger-fgColor-rest",
+            "value": "#c21c2c"
+          },
+          {
+            "name": "--control-checked-bgColor-active",
+            "value": "#0757ba"
+          },
+          {
+            "name": "--control-checked-bgColor-hover",
+            "value": "#0860ca"
+          },
+          {
+            "name": "--fgColor-danger",
+            "value": "#d1242f"
+          },
+          {
+            "name": "--reactionButton-selected-bgColor-hover",
+            "value": "#caecff"
+          }
+        ],
+        "borderRadii": []
+      },
+      "summary": {
+        "agenticReadinessScore": 35,
+        "grade": "F",
+        "blocksGptBot": false,
+        "blocksClaudeBot": false,
+        "blocksPerplexityBot": false,
+        "blocksOaiSearchBot": false,
+        "hasLlmsTxt": true,
+        "hasAgenticCommerceOrProtocol": false
+      },
+      "auditedAtUtc": "2026-12-06T02:26:42.942Z"
+    },
+    {
+      "domain": "theguardian.com",
+      "brand": "The Guardian",
+      "segment": "consumer_media_commerce",
+      "featuredTeaser": true,
+      "httpStatus": 200,
+      "latencyMs": 457,
+      "pageTitle": "Latest news, sport and opinion from the Guardian",
+      "hasMetaDescription": true,
+      "aiCrawlers": {
+        "robotsTxtPresent": true,
+        "sitemapsCount": 2,
+        "botsBlockedCount": 3,
+        "matrix": {
+          "GPTBot": "allowed",
+          "OAI-SearchBot": "allowed",
+          "ClaudeBot": "blocked",
+          "PerplexityBot": "blocked",
+          "Google-Extended": "allowed",
+          "Applebot-Extended": "blocked"
+        }
+      },
+      "manifests": {
+        "llmsTxtPresent": false,
+        "llmsTxtBytes": 0,
+        "llmsFullTxtPresent": false,
+        "x402Present": false,
+        "a2aAgentCardPresent": false,
+        "ucpPresent": false
+      },
+      "commerceAndSchema": {
+        "isShopifyStore": false,
+        "shopifyProductsJsonOpen": false,
+        "sampleProductsCount": 0,
+        "jsonLdBlocksCount": 0,
+        "schemaTypes": []
+      },
+      "designTokens": {
+        "paletteCount": 12,
+        "topPaletteHex": [
+          {
+            "hex": "#ffffff",
+            "occurrences": 68
+          },
+          {
+            "hex": "#121212",
+            "occurrences": 67
+          },
+          {
+            "hex": "#dcdcdc",
+            "occurrences": 62
+          },
+          {
+            "hex": "#c70000",
+            "occurrences": 60
+          },
+          {
+            "hex": "#f6f6f6",
+            "occurrences": 35
+          },
+          {
+            "hex": "#707070",
+            "occurrences": 35
+          },
+          {
+            "hex": "#ededed",
+            "occurrences": 20
+          },
+          {
+            "hex": "#052962",
+            "occurrences": 18
+          }
+        ],
+        "fonts": [
+          "GH Guardian Headline",
+          "Guardian Egyptian Web",
+          "GuardianTextEgyptian",
+          "Guardian Text Egyptian Web",
+          "GuardianTextSans",
+          "Guardian Text Sans Web"
+        ],
+        "cssCustomPropertiesCount": 565,
+        "semanticTokensSample": [
+          {
+            "name": "--expandingWrapper--background",
+            "value": "#F6F6F6"
+          },
+          {
+            "name": "--expandingWrapper--border",
+            "value": "#121212"
+          },
+          {
+            "name": "--expandingWrapper--collapseBackground",
+            "value": "#FFFFFF"
+          },
+          {
+            "name": "--expandingWrapper--collapseBackgroundHover",
+            "value": "#E5E5E5"
+          },
+          {
+            "name": "--expandingWrapper--expandBackground",
+            "value": "#121212"
+          },
+          {
+            "name": "--expandingWrapper--expandBackgroundHover",
+            "value": "#454545"
+          },
+          {
+            "name": "--tabs--background",
+            "value": "#F6F6F6"
+          },
+          {
+            "name": "--tabs--border",
+            "value": "#999999"
+          },
+          {
+            "name": "--tabs--inactiveBackground",
+            "value": "#DCDCDC"
+          },
+          {
+            "name": "--accordion-background",
+            "value": "#F6F6F6"
+          }
+        ],
+        "borderRadii": []
+      },
+      "summary": {
+        "agenticReadinessScore": 28,
+        "grade": "F",
+        "blocksGptBot": false,
+        "blocksClaudeBot": true,
+        "blocksPerplexityBot": true,
+        "blocksOaiSearchBot": false,
+        "hasLlmsTxt": false,
+        "hasAgenticCommerceOrProtocol": false
+      },
+      "auditedAtUtc": "2026-12-06T02:26:45.236Z"
+    },
+    {
+      "domain": "wired.com",
+      "brand": "WIRED",
+      "segment": "consumer_media_commerce",
+      "featuredTeaser": true,
+      "httpStatus": 200,
+      "latencyMs": 600,
+      "pageTitle": "WIRED - The Latest in Technology, Science, Culture and Business | WIRED",
+      "hasMetaDescription": true,
+      "aiCrawlers": {
+        "robotsTxtPresent": true,
+        "sitemapsCount": 7,
+        "botsBlockedCount": 4,
+        "matrix": {
+          "GPTBot": "allowed",
+          "OAI-SearchBot": "allowed",
+          "ClaudeBot": "blocked",
+          "PerplexityBot": "blocked",
+          "Google-Extended": "blocked",
+          "Applebot-Extended": "blocked"
+        }
+      },
+      "manifests": {
+        "llmsTxtPresent": false,
+        "llmsTxtBytes": 0,
+        "llmsFullTxtPresent": false,
+        "x402Present": false,
+        "a2aAgentCardPresent": false,
+        "ucpPresent": false
+      },
+      "commerceAndSchema": {
+        "isShopifyStore": false,
+        "shopifyProductsJsonOpen": false,
+        "sampleProductsCount": 0,
+        "jsonLdBlocksCount": 0,
+        "schemaTypes": []
+      },
+      "designTokens": {
+        "paletteCount": 0,
+        "topPaletteHex": [],
+        "fonts": [],
+        "cssCustomPropertiesCount": 0,
+        "semanticTokensSample": [],
+        "borderRadii": []
+      },
+      "summary": {
+        "agenticReadinessScore": 23,
+        "grade": "F",
+        "blocksGptBot": false,
+        "blocksClaudeBot": true,
+        "blocksPerplexityBot": true,
+        "blocksOaiSearchBot": false,
+        "hasLlmsTxt": false,
+        "hasAgenticCommerceOrProtocol": false
+      },
+      "auditedAtUtc": "2026-12-06T02:26:45.462Z"
+    },
+    {
+      "domain": "bbc.com",
+      "brand": "BBC",
+      "segment": "consumer_media_commerce",
+      "featuredTeaser": true,
+      "httpStatus": 200,
+      "latencyMs": 288,
+      "pageTitle": "BBC Home | Breaking News, World News, US News, Sports, Business, Innovation, Climate, Culture, Travel, Video &amp; Audio",
+      "hasMetaDescription": true,
+      "aiCrawlers": {
+        "robotsTxtPresent": true,
+        "sitemapsCount": 39,
+        "botsBlockedCount": 6,
+        "matrix": {
+          "GPTBot": "blocked",
+          "OAI-SearchBot": "blocked",
+          "ClaudeBot": "blocked",
+          "PerplexityBot": "blocked",
+          "Google-Extended": "blocked",
+          "Applebot-Extended": "blocked"
+        }
+      },
+      "manifests": {
+        "llmsTxtPresent": false,
+        "llmsTxtBytes": 0,
+        "llmsFullTxtPresent": false,
+        "x402Present": false,
+        "a2aAgentCardPresent": false,
+        "ucpPresent": false
+      },
+      "commerceAndSchema": {
+        "isShopifyStore": false,
+        "shopifyProductsJsonOpen": false,
+        "sampleProductsCount": 0,
+        "jsonLdBlocksCount": 1,
+        "schemaTypes": [
+          "WebPage"
+        ]
+      },
+      "designTokens": {
+        "paletteCount": 12,
+        "topPaletteHex": [
+          {
+            "hex": "#e6e8ea",
+            "occurrences": 33
+          },
+          {
+            "hex": "#000000",
+            "occurrences": 28
+          },
+          {
+            "hex": "#ffffff",
+            "occurrences": 24
+          },
+          {
+            "hex": "#202224",
+            "occurrences": 24
+          },
+          {
+            "hex": "#3a3c3e",
+            "occurrences": 19
+          },
+          {
+            "hex": "#545658",
+            "occurrences": 15
+          },
+          {
+            "hex": "#d2d4d6",
+            "occurrences": 14
+          },
+          {
+            "hex": "#8a8c8e",
+            "occurrences": 7
+          }
+        ],
+        "fonts": [
+          "BBC Reith Sans",
+          "ReithSans",
+          "ReithSerif",
+          "BBC Reith Serif",
+          "Freight Disp Light",
+          "BBCReithSans-fallback",
+          "BBCReithSerif-fallback"
+        ],
+        "cssCustomPropertiesCount": 0,
+        "semanticTokensSample": [],
+        "borderRadii": [
+          "50%"
+        ]
+      },
+      "summary": {
+        "agenticReadinessScore": 20,
+        "grade": "F",
+        "blocksGptBot": true,
+        "blocksClaudeBot": true,
+        "blocksPerplexityBot": true,
+        "blocksOaiSearchBot": true,
+        "hasLlmsTxt": false,
+        "hasAgenticCommerceOrProtocol": false
+      },
+      "auditedAtUtc": "2026-12-06T02:26:45.291Z"
+    },
+    {
+      "domain": "nytimes.com",
+      "brand": "The New York Times",
+      "segment": "consumer_media_commerce",
+      "featuredTeaser": true,
+      "httpStatus": 403,
+      "latencyMs": 295,
+      "pageTitle": null,
+      "hasMetaDescription": false,
+      "aiCrawlers": {
+        "robotsTxtPresent": true,
+        "sitemapsCount": 25,
+        "botsBlockedCount": 6,
+        "matrix": {
+          "GPTBot": "blocked",
+          "OAI-SearchBot": "blocked",
+          "ClaudeBot": "blocked",
+          "PerplexityBot": "blocked",
+          "Google-Extended": "blocked",
+          "Applebot-Extended": "blocked"
+        }
+      },
+      "manifests": {
+        "llmsTxtPresent": false,
+        "llmsTxtBytes": 0,
+        "llmsFullTxtPresent": false,
+        "x402Present": false,
+        "a2aAgentCardPresent": false,
+        "ucpPresent": false
+      },
+      "commerceAndSchema": {
+        "isShopifyStore": false,
+        "shopifyProductsJsonOpen": false,
+        "sampleProductsCount": 0,
+        "jsonLdBlocksCount": 0,
+        "schemaTypes": []
+      },
+      "designTokens": {
+        "paletteCount": 0,
+        "topPaletteHex": [],
+        "fonts": [],
+        "cssCustomPropertiesCount": 0,
+        "semanticTokensSample": [],
+        "borderRadii": []
+      },
+      "summary": {
+        "agenticReadinessScore": 0,
+        "grade": "F",
+        "blocksGptBot": true,
+        "blocksClaudeBot": true,
+        "blocksPerplexityBot": true,
+        "blocksOaiSearchBot": true,
+        "hasLlmsTxt": false,
+        "hasAgenticCommerceOrProtocol": false
+      },
+      "auditedAtUtc": "2026-12-06T02:26:45.056Z"
+    },
+    {
+      "domain": "ikea.com",
+      "brand": "IKEA",
+      "segment": "consumer_media_commerce",
+      "featuredTeaser": false,
+      "httpStatus": 200,
+      "latencyMs": 252,
+      "pageTitle": "Hej! Welcome to IKEA Global",
+      "hasMetaDescription": true,
+      "aiCrawlers": {
+        "robotsTxtPresent": true,
+        "sitemapsCount": 1,
+        "botsBlockedCount": 0,
+        "matrix": {
+          "GPTBot": "allowed",
+          "OAI-SearchBot": "allowed",
+          "ClaudeBot": "allowed",
+          "PerplexityBot": "allowed",
+          "Google-Extended": "allowed",
+          "Applebot-Extended": "allowed"
+        }
+      },
+      "manifests": {
+        "llmsTxtPresent": false,
+        "llmsTxtBytes": 0,
+        "llmsFullTxtPresent": false,
+        "x402Present": false,
+        "a2aAgentCardPresent": false,
+        "ucpPresent": true
+      },
+      "commerceAndSchema": {
+        "isShopifyStore": false,
+        "shopifyProductsJsonOpen": false,
+        "sampleProductsCount": 0,
+        "jsonLdBlocksCount": 1,
+        "schemaTypes": [
+          "Organization"
+        ]
+      },
+      "designTokens": {
+        "paletteCount": 1,
+        "topPaletteHex": [
+          {
+            "hex": "#fffefb",
+            "occurrences": 2
+          }
+        ],
+        "fonts": [
+          "Noto IKEA"
+        ],
+        "cssCustomPropertiesCount": 3,
+        "semanticTokensSample": [
+          {
+            "name": "--ikea-font",
+            "value": "\"Omani Rial\", \"Emirati Dirham\", \"Saudi Riyal\", \"Noto IKEA\", \"Noto Sans JP\", \"Not"
+          },
+          {
+            "name": "--background-color",
+            "value": "#fffefb"
+          },
+          {
+            "name": "--color-background",
+            "value": "#fffefb"
+          }
+        ],
+        "borderRadii": []
+      },
+      "summary": {
+        "agenticReadinessScore": 70,
+        "grade": "B",
+        "blocksGptBot": false,
+        "blocksClaudeBot": false,
+        "blocksPerplexityBot": false,
+        "blocksOaiSearchBot": false,
+        "hasLlmsTxt": false,
+        "hasAgenticCommerceOrProtocol": true
+      },
+      "auditedAtUtc": "2026-12-06T02:26:45.946Z"
+    }
+  ]
+}
