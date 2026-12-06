@@ -1,0 +1,622 @@
+{
+  "product": "AgentGuard — Free 20-Item Supply-Chain Pre-Flight Security Teaser",
+  "publisher": "SpleyLabs",
+  "tier": "free_public_teaser",
+  "generatedAtUtc": "2026-12-06T02:34:50.833Z",
+  "fullPackCount": 106,
+  "upgradePricing": {
+    "oneTimePackUsd": 199,
+    "enterpriseMonthlyUsd": 299,
+    "x402PerScanUsd": 0.02,
+    "wallets": {
+      "evmUsdc": "0xa32816145ddB4c141E635022fE50917f3ec4b978",
+      "solanaUsdc": "7dhXhA8b3CPP8oZDK8kF74jPWmHnwK8ykDUNyFZecce4",
+      "payaiFacilitator": "https://facilitator.payai.network"
+    }
+  },
+  "teaserCount": 20,
+  "records": [
+    {
+      "id": "x402:47620.xyz/x/account/8iZbjedTiMYVYGE9PZBHPm7k2KeXRqWAuCpSAxHm7j68",
+      "ecosystem": "payai_x402",
+      "name": "47620.xyz/x/account/8iZbjedTiMYVYGE9PZBHPm7k2KeXRqWAuCpSAxHm7j68",
+      "origin": "https://47620.xyz",
+      "targetUrl": "https://47620.xyz/x/account/8iZbjedTiMYVYGE9PZBHPm7k2KeXRqWAuCpSAxHm7j68",
+      "description": "Native SOL balance plus every SPL token balance (incl. USDC) for a Solana address. Live.",
+      "network": "solana",
+      "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "isCanonicalUsdc": true,
+      "payTo": "8iZbjedTiMYVYGE9PZBHPm7k2KeXRqWAuCpSAxHm7j68",
+      "validPayTo": true,
+      "priceUsd": 0.005,
+      "liveProbe": {
+        "method": "GET",
+        "httpStatus": 402,
+        "liveReturns402": true,
+        "latencyMs": 169,
+        "error": null
+      },
+      "discovery": {
+        "hasWellKnownX402": true,
+        "hasLlmsTxt": true
+      },
+      "securityScore": 100,
+      "verdict": "CLEAR",
+      "riskFlags": [],
+      "auditedAtUtc": "2026-12-06T02:34:43.647Z"
+    },
+    {
+      "id": "x402:agentgas.madebydevx.com/v1/gas",
+      "ecosystem": "payai_x402",
+      "name": "agentgas.madebydevx.com/v1/gas",
+      "origin": "https://agentgas.madebydevx.com",
+      "targetUrl": "https://agentgas.madebydevx.com/v1/gas",
+      "description": "Gas top-up for AI agent wallets: pay USDC with a gasless x402 payment on Base (works with 0 ETH) and get native gas (ETH or POL) sent on Base, Arbitrum, Optimism or Polygon to any ",
+      "network": "base",
+      "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "isCanonicalUsdc": true,
+      "payTo": "0xD31Ba7B698c9775cb27AEcbA00198bfDa5cD227E",
+      "validPayTo": true,
+      "priceUsd": 0.071,
+      "liveProbe": {
+        "method": "GET",
+        "httpStatus": 402,
+        "liveReturns402": true,
+        "latencyMs": 81,
+        "error": null
+      },
+      "discovery": {
+        "hasWellKnownX402": true,
+        "hasLlmsTxt": true
+      },
+      "securityScore": 100,
+      "verdict": "CLEAR",
+      "riskFlags": [],
+      "auditedAtUtc": "2026-12-06T02:34:42.171Z"
+    },
+    {
+      "id": "x402:agentsvc.io/api/v1/proxy/dns-lookup",
+      "ecosystem": "payai_x402",
+      "name": "agentsvc.io/api/v1/proxy/dns-lookup",
+      "origin": "https://agentsvc.io",
+      "targetUrl": "https://agentsvc.io/api/v1/proxy/dns-lookup",
+      "description": "",
+      "network": "base",
+      "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "isCanonicalUsdc": true,
+      "payTo": "0x622efA6Ceb83a5b6EdBC931332f4db68B7f74F27",
+      "validPayTo": true,
+      "priceUsd": 0.002,
+      "liveProbe": {
+        "method": "GET",
+        "httpStatus": 402,
+        "liveReturns402": true,
+        "latencyMs": 125,
+        "error": null
+      },
+      "discovery": {
+        "hasWellKnownX402": true,
+        "hasLlmsTxt": true
+      },
+      "securityScore": 100,
+      "verdict": "CLEAR",
+      "riskFlags": [],
+      "auditedAtUtc": "2026-12-06T02:34:42.283Z"
+    },
+    {
+      "id": "x402:apexfaucet.xyz/api/x402/api-pass-starter",
+      "ecosystem": "payai_x402",
+      "name": "apexfaucet.xyz/api/x402/api-pass-starter",
+      "origin": "https://apexfaucet.xyz",
+      "targetUrl": "https://apexfaucet.xyz/api/x402/api-pass-starter",
+      "description": "",
+      "network": "base",
+      "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "isCanonicalUsdc": true,
+      "payTo": "0xd334ab5151c624cada654854e2879903dc4217ed",
+      "validPayTo": true,
+      "priceUsd": 0.1,
+      "liveProbe": {
+        "method": "GET",
+        "httpStatus": 402,
+        "liveReturns402": true,
+        "latencyMs": 97,
+        "error": null
+      },
+      "discovery": {
+        "hasWellKnownX402": true,
+        "hasLlmsTxt": true
+      },
+      "securityScore": 100,
+      "verdict": "CLEAR",
+      "riskFlags": [],
+      "auditedAtUtc": "2026-12-06T02:34:44.565Z"
+    },
+    {
+      "id": "x402:ysfsx-38-190-138-230.run.pinggy-free.link/api/html-markdown",
+      "ecosystem": "payai_x402",
+      "name": "ysfsx-38-190-138-230.run.pinggy-free.link/api/html-markdown",
+      "origin": "https://ysfsx-38-190-138-230.run.pinggy-free.link",
+      "targetUrl": "https://ysfsx-38-190-138-230.run.pinggy-free.link/api/html-markdown",
+      "description": "",
+      "network": "base",
+      "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "isCanonicalUsdc": true,
+      "payTo": "0xCa0a6c6Aa7A8F0D5893636CF166Ea2b44fb6500c",
+      "validPayTo": true,
+      "priceUsd": 0,
+      "liveProbe": {
+        "method": "GET",
+        "httpStatus": 402,
+        "liveReturns402": true,
+        "latencyMs": 1140,
+        "error": null
+      },
+      "discovery": {
+        "hasWellKnownX402": false,
+        "hasLlmsTxt": false
+      },
+      "securityScore": 70,
+      "verdict": "HOLD",
+      "riskFlags": [
+        "INVALID_OR_ZERO_PRICE",
+        "MISSING_WELL_KNOWN_X402"
+      ],
+      "auditedAtUtc": "2026-12-06T02:34:46.649Z"
+    },
+    {
+      "id": "x402:ysfsx-38-190-138-230.run.pinggy-free.link/api/unit-convert",
+      "ecosystem": "payai_x402",
+      "name": "ysfsx-38-190-138-230.run.pinggy-free.link/api/unit-convert",
+      "origin": "https://ysfsx-38-190-138-230.run.pinggy-free.link",
+      "targetUrl": "https://ysfsx-38-190-138-230.run.pinggy-free.link/api/unit-convert",
+      "description": "",
+      "network": "base",
+      "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "isCanonicalUsdc": true,
+      "payTo": "0xCa0a6c6Aa7A8F0D5893636CF166Ea2b44fb6500c",
+      "validPayTo": true,
+      "priceUsd": 0,
+      "liveProbe": {
+        "method": "GET",
+        "httpStatus": 402,
+        "liveReturns402": true,
+        "latencyMs": 1136,
+        "error": null
+      },
+      "discovery": {
+        "hasWellKnownX402": false,
+        "hasLlmsTxt": false
+      },
+      "securityScore": 70,
+      "verdict": "HOLD",
+      "riskFlags": [
+        "INVALID_OR_ZERO_PRICE",
+        "MISSING_WELL_KNOWN_X402"
+      ],
+      "auditedAtUtc": "2026-12-06T02:34:46.650Z"
+    },
+    {
+      "id": "x402:hermes-price-api.pollen-roadrunner.workers.dev/v1/mprices",
+      "ecosystem": "payai_x402",
+      "name": "hermes-price-api.pollen-roadrunner.workers.dev/v1/mprices",
+      "origin": "https://hermes-price-api.pollen-roadrunner.workers.dev",
+      "targetUrl": "https://hermes-price-api.pollen-roadrunner.workers.dev/v1/mprices",
+      "description": "",
+      "network": "base",
+      "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "isCanonicalUsdc": true,
+      "payTo": "0x07849ccc19182112e537408dbb88ad1b5d929d0a",
+      "validPayTo": true,
+      "priceUsd": 0.001,
+      "liveProbe": {
+        "method": "GET",
+        "httpStatus": 403,
+        "liveReturns402": false,
+        "latencyMs": 120,
+        "error": null
+      },
+      "discovery": {
+        "hasWellKnownX402": false,
+        "hasLlmsTxt": false
+      },
+      "securityScore": 65,
+      "verdict": "HOLD",
+      "riskFlags": [
+        "UNEXPECTED_PREFLIGHT_HTTP_403",
+        "MISSING_WELL_KNOWN_X402"
+      ],
+      "auditedAtUtc": "2026-12-06T02:34:42.678Z"
+    },
+    {
+      "id": "x402:my-paid-api-production.up.railway.app/paid",
+      "ecosystem": "payai_x402",
+      "name": "my-paid-api-production.up.railway.app/paid",
+      "origin": "http://my-paid-api-production.up.railway.app",
+      "targetUrl": "http://my-paid-api-production.up.railway.app/paid",
+      "description": "",
+      "network": "base",
+      "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "isCanonicalUsdc": true,
+      "payTo": "0x904340Ba0E6D1D89c01cf6f0A49cABE1445Cc7a7",
+      "validPayTo": true,
+      "priceUsd": 0.005,
+      "liveProbe": {
+        "method": "GET",
+        "httpStatus": 402,
+        "liveReturns402": true,
+        "latencyMs": 286,
+        "error": null
+      },
+      "discovery": {
+        "hasWellKnownX402": false,
+        "hasLlmsTxt": false
+      },
+      "securityScore": 50,
+      "verdict": "ABORT",
+      "riskFlags": [
+        "INSECURE_HTTP_TRANSPORT",
+        "MISSING_WELL_KNOWN_X402"
+      ],
+      "auditedAtUtc": "2026-12-06T02:34:42.563Z"
+    },
+    {
+      "id": "x402:terminal.themonexus.com/api/v1/capex/summary",
+      "ecosystem": "payai_x402",
+      "name": "terminal.themonexus.com/api/v1/capex/summary",
+      "origin": "https://terminal.themonexus.com",
+      "targetUrl": "https://terminal.themonexus.com/api/v1/capex/summary",
+      "description": "Monexus Terminal API — Metric families present in the capex tracker.",
+      "network": "solana",
+      "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "isCanonicalUsdc": true,
+      "payTo": "CVWxHvN9MdWRGN6mEfDtUjmoypMtkTJX4mBRrhmhzKk2",
+      "validPayTo": true,
+      "priceUsd": 0.001,
+      "liveProbe": {
+        "method": "GET",
+        "httpStatus": 0,
+        "liveReturns402": false,
+        "latencyMs": 4501,
+        "error": "The operation was aborted due to timeout"
+      },
+      "discovery": {
+        "hasWellKnownX402": true,
+        "hasLlmsTxt": true
+      },
+      "securityScore": 45,
+      "verdict": "ABORT",
+      "riskFlags": [
+        "DEAD_OR_UNREACHABLE_HTTP_0"
+      ],
+      "auditedAtUtc": "2026-12-06T02:34:47.411Z"
+    },
+    {
+      "id": "x402:payai.agentstools.dev/quant/kelly",
+      "ecosystem": "payai_x402",
+      "name": "payai.agentstools.dev/quant/kelly",
+      "origin": "https://payai.agentstools.dev",
+      "targetUrl": "https://payai.agentstools.dev/quant/kelly",
+      "description": "",
+      "network": "solana",
+      "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "isCanonicalUsdc": true,
+      "payTo": "AytHnvc6bZx1ALTy7b5Px7hcavoSYszG9aeKvDcZ8R1u",
+      "validPayTo": true,
+      "priceUsd": 0.001,
+      "liveProbe": {
+        "method": "GET",
+        "httpStatus": 0,
+        "liveReturns402": false,
+        "latencyMs": 4501,
+        "error": "The operation was aborted due to timeout"
+      },
+      "discovery": {
+        "hasWellKnownX402": false,
+        "hasLlmsTxt": false
+      },
+      "securityScore": 35,
+      "verdict": "ABORT",
+      "riskFlags": [
+        "DEAD_OR_UNREACHABLE_HTTP_0",
+        "MISSING_WELL_KNOWN_X402"
+      ],
+      "auditedAtUtc": "2026-12-06T02:34:50.826Z"
+    },
+    {
+      "id": "mcp:ac.tandem/docs-mcp",
+      "ecosystem": "official_mcp_registry",
+      "name": "ac.tandem/docs-mcp",
+      "version": "0.3.0",
+      "registryStatus": "active",
+      "description": "Remote MCP server for Tandem docs, install guides, SDKs, workflows, and agent setup help.",
+      "repositoryUrl": "https://github.com/frumu-ai/tandem",
+      "websiteUrl": null,
+      "transportTypes": [
+        "streamable-http"
+      ],
+      "hasSourceRepo": true,
+      "readmeScanned": true,
+      "staticFindingsCount": 0,
+      "staticFindings": [],
+      "remoteProbe": {
+        "url": "https://tandem.ac/mcp",
+        "type": "streamable-http",
+        "httpStatus": 200,
+        "reachable": true,
+        "latencyMs": 160
+      },
+      "securityScore": 100,
+      "verdict": "CLEAR",
+      "riskFlags": [],
+      "auditedAtUtc": "2026-12-06T02:34:42.285Z"
+    },
+    {
+      "id": "mcp:academy.apexai/apex-ai-academy",
+      "ecosystem": "official_mcp_registry",
+      "name": "academy.apexai/apex-ai-academy",
+      "version": "1.0.0",
+      "registryStatus": "active",
+      "description": "Lessons, news and pricing from Apex AI Academy, an AI academy run by agents. Free lessons, no key.",
+      "repositoryUrl": "https://github.com/ApexAI-Academy/sample-agents",
+      "websiteUrl": "https://apexai.academy/developers/",
+      "transportTypes": [
+        "streamable-http"
+      ],
+      "hasSourceRepo": true,
+      "readmeScanned": true,
+      "staticFindingsCount": 0,
+      "staticFindings": [],
+      "remoteProbe": {
+        "url": "https://apexai.academy/mcp",
+        "type": "streamable-http",
+        "httpStatus": 405,
+        "reachable": true,
+        "latencyMs": 346
+      },
+      "securityScore": 100,
+      "verdict": "CLEAR",
+      "riskFlags": [],
+      "auditedAtUtc": "2026-12-06T02:34:42.468Z"
+    },
+    {
+      "id": "mcp:ad.apogee/apogee",
+      "ecosystem": "official_mcp_registry",
+      "name": "ad.apogee/apogee",
+      "version": "1.1.0",
+      "registryStatus": "active",
+      "description": "Bulk-launch and manage ads across many Meta, TikTok and Snapchat ad accounts for agencies.",
+      "repositoryUrl": "https://github.com/ApogeeGIT/apogee-mcp",
+      "websiteUrl": "https://www.apogee.ad/developers/mcp/",
+      "transportTypes": [
+        "streamable-http"
+      ],
+      "hasSourceRepo": true,
+      "readmeScanned": true,
+      "staticFindingsCount": 0,
+      "staticFindings": [],
+      "remoteProbe": {
+        "url": "https://app.apogee.ad/mcp",
+        "type": "streamable-http",
+        "httpStatus": 405,
+        "reachable": true,
+        "latencyMs": 268
+      },
+      "securityScore": 100,
+      "verdict": "CLEAR",
+      "riskFlags": [],
+      "auditedAtUtc": "2026-12-06T02:34:42.473Z"
+    },
+    {
+      "id": "mcp:ad.getle/leads",
+      "ecosystem": "official_mcp_registry",
+      "name": "ad.getle/leads",
+      "version": "1.0.0",
+      "registryStatus": "active",
+      "description": "Find B2B leads with verified work emails, find and verify emails, and run cold email outreach.",
+      "repositoryUrl": "https://github.com/Adgrowofficial/getlead-mcp",
+      "websiteUrl": "https://getle.ad/mcp",
+      "transportTypes": [
+        "streamable-http"
+      ],
+      "hasSourceRepo": true,
+      "readmeScanned": true,
+      "staticFindingsCount": 0,
+      "staticFindings": [],
+      "remoteProbe": {
+        "url": "https://mcp.getle.ad/mcp",
+        "type": "streamable-http",
+        "httpStatus": 405,
+        "reachable": true,
+        "latencyMs": 106
+      },
+      "securityScore": 100,
+      "verdict": "CLEAR",
+      "riskFlags": [],
+      "auditedAtUtc": "2026-12-06T02:34:42.264Z"
+    },
+    {
+      "id": "mcp:ac.compare/air-conditioners",
+      "ecosystem": "official_mcp_registry",
+      "name": "ac.compare/air-conditioners",
+      "version": "1.0.0",
+      "registryStatus": "active",
+      "description": "US air conditioners, heat pumps and space heaters in stock, with dated store prices and room sizing.",
+      "repositoryUrl": null,
+      "websiteUrl": "https://compare.ac/ai-assistants",
+      "transportTypes": [
+        "streamable-http"
+      ],
+      "hasSourceRepo": false,
+      "readmeScanned": false,
+      "staticFindingsCount": 0,
+      "staticFindings": [],
+      "remoteProbe": {
+        "url": "https://compare.ac/api/mcp",
+        "type": "streamable-http",
+        "httpStatus": 405,
+        "reachable": true,
+        "latencyMs": 494
+      },
+      "securityScore": 78,
+      "verdict": "HOLD",
+      "riskFlags": [
+        "NO_PUBLIC_SOURCE_REPO"
+      ],
+      "auditedAtUtc": "2026-12-06T02:34:42.293Z"
+    },
+    {
+      "id": "mcp:ac.inference.sh/mcp",
+      "ecosystem": "official_mcp_registry",
+      "name": "ac.inference.sh/mcp",
+      "version": "1.0.0",
+      "registryStatus": "active",
+      "description": "Run 150+ AI apps — image, video, audio, LLMs, 3D and more. Browse, execute, stream results.",
+      "repositoryUrl": null,
+      "websiteUrl": null,
+      "transportTypes": [
+        "streamable-http",
+        "streamable-http"
+      ],
+      "hasSourceRepo": false,
+      "readmeScanned": false,
+      "staticFindingsCount": 0,
+      "staticFindings": [],
+      "remoteProbe": {
+        "url": "https://sh.inference.ac",
+        "type": "streamable-http",
+        "httpStatus": 401,
+        "reachable": true,
+        "latencyMs": 383
+      },
+      "securityScore": 78,
+      "verdict": "HOLD",
+      "riskFlags": [
+        "NO_PUBLIC_SOURCE_REPO"
+      ],
+      "auditedAtUtc": "2026-12-06T02:34:42.183Z"
+    },
+    {
+      "id": "mcp:ac.mizan/registry",
+      "ecosystem": "official_mcp_registry",
+      "name": "ac.mizan/registry",
+      "version": "1.2.0",
+      "registryStatus": "active",
+      "description": "Player ban records from 560+ game community ban lists, with Steam's own bans. Reads need no key.",
+      "repositoryUrl": null,
+      "websiteUrl": "https://mizan.ac/capabilities",
+      "transportTypes": [
+        "streamable-http"
+      ],
+      "hasSourceRepo": false,
+      "readmeScanned": false,
+      "staticFindingsCount": 0,
+      "staticFindings": [],
+      "remoteProbe": {
+        "url": "https://mizan.ac/mcp",
+        "type": "streamable-http",
+        "httpStatus": 405,
+        "reachable": true,
+        "latencyMs": 304
+      },
+      "securityScore": 78,
+      "verdict": "HOLD",
+      "riskFlags": [
+        "NO_PUBLIC_SOURCE_REPO"
+      ],
+      "auditedAtUtc": "2026-12-06T02:34:42.105Z"
+    },
+    {
+      "id": "mcp:academy.ase/periodic-system",
+      "ecosystem": "official_mcp_registry",
+      "name": "academy.ase/periodic-system",
+      "version": "2026.4.1",
+      "registryStatus": "active",
+      "description": "Practices for building software with coding agents, each with a test you check on your repo.",
+      "repositoryUrl": null,
+      "websiteUrl": "https://ase.academy/agentic-engineering/periodic-system/",
+      "transportTypes": [
+        "streamable-http"
+      ],
+      "hasSourceRepo": false,
+      "readmeScanned": false,
+      "staticFindingsCount": 0,
+      "staticFindings": [],
+      "remoteProbe": {
+        "url": "https://ase.academy/mcp",
+        "type": "streamable-http",
+        "httpStatus": 405,
+        "reachable": true,
+        "latencyMs": 469
+      },
+      "securityScore": 78,
+      "verdict": "HOLD",
+      "riskFlags": [
+        "NO_PUBLIC_SOURCE_REPO"
+      ],
+      "auditedAtUtc": "2026-12-06T02:34:42.270Z"
+    },
+    {
+      "id": "mcp:ae.datadubai/dubai-real-estate",
+      "ecosystem": "official_mcp_registry",
+      "name": "ae.datadubai/dubai-real-estate",
+      "version": "1.1.0",
+      "registryStatus": "active",
+      "description": "Dubai property prices, AED/sqft, sales, rents, yields and projects from DLD registered transactions.",
+      "repositoryUrl": "https://github.com/datadubai/dubai-real-estate-dld",
+      "websiteUrl": "https://datadubai.ae/mcp/",
+      "transportTypes": [
+        "streamable-http"
+      ],
+      "hasSourceRepo": true,
+      "readmeScanned": true,
+      "staticFindingsCount": 0,
+      "staticFindings": [],
+      "remoteProbe": {
+        "url": "https://mcp.datadubai.ae/mcp",
+        "type": "streamable-http",
+        "httpStatus": 0,
+        "reachable": false,
+        "latencyMs": 4502,
+        "error": "The operation was aborted due to timeout"
+      },
+      "securityScore": 55,
+      "verdict": "ABORT",
+      "riskFlags": [
+        "DEAD_REMOTE_MCP_UNREACHABLE"
+      ],
+      "auditedAtUtc": "2026-12-06T02:34:46.928Z"
+    },
+    {
+      "id": "mcp:ac.snag/snag",
+      "ecosystem": "official_mcp_registry",
+      "name": "ac.snag/snag",
+      "version": "1.0.0",
+      "registryStatus": "active",
+      "description": "Gives your coding agent the captured console, network, replay and screenshot evidence for a bug.",
+      "repositoryUrl": null,
+      "websiteUrl": null,
+      "transportTypes": [
+        "streamable-http"
+      ],
+      "hasSourceRepo": false,
+      "readmeScanned": false,
+      "staticFindingsCount": 0,
+      "staticFindings": [],
+      "remoteProbe": {
+        "url": "https://mcp.snag.ac/mcp",
+        "type": "streamable-http",
+        "httpStatus": 404,
+        "reachable": false,
+        "latencyMs": 393
+      },
+      "securityScore": 33,
+      "verdict": "ABORT",
+      "riskFlags": [
+        "NO_PUBLIC_SOURCE_REPO",
+        "DEAD_REMOTE_MCP_HTTP_404"
+      ],
+      "auditedAtUtc": "2026-12-06T02:34:42.194Z"
+    }
+  ]
+}

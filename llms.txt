@@ -13,5 +13,7 @@
 - [SponsorGraph AI Q4 2026 B2B YouTube Database](https://spleyapp.github.io/spley-mcp-data-apis/datasets/sponsorgraph/): 109 active B2B Tech/AI channels, 54/109 MX-verified contacts/portals, 69 active sponsors (free 25-creator sample)
 - [Agentic-GEO & DESIGN.md Readiness Index](https://spleyapp.github.io/spley-mcp-data-apis/datasets/agentic-geo/): 101 global brands robots.txt AI-crawler matrix, /llms.txt & live DESIGN.md tokens (free 15-brand sample + 5 DESIGN.md sheets)
 
+- [AgentGuard Live MCP & x402 Supply-Chain Security Benchmark](https://spleyapp.github.io/spley-mcp-data-apis/datasets/agentguard/): 106 live PayAI x402 & Official MCP Registry endpoints with deterministic CLEAR/HOLD/ABORT verdicts (free 20-item sample)
+
 ## Direct Zero-KYC USDC Checkout (0% Platform Fee)
 - [Browser-Native Direct-USDC Checkout](https://spleyapp.github.io/spley-mcp-data-apis/pay/): 12 B2B SKUs ($79-$500 USDC on Base, Arbitrum, Polygon, Solana) with live client-side RPC verification
