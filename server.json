@@ -8,13 +8,13 @@
     "url": "https://github.com/spleyapp/spley-mcp-data-apis",
     "source": "github"
   },
-  "version": "1.4.0",
+  "version": "1.4.1",
   "packages": [
     {
       "registryType": "mcpb",
-      "identifier": "https://github.com/spleyapp/spley-mcp-data-apis/releases/download/v1.4.0/spley-mcp-data-apis.mcpb",
-      "version": "1.4.0",
-      "fileSha256": "4e2809d5c87ff4eee37b93797b05e3412ff2bac9b299228d4e45f01d782198e7",
+      "identifier": "https://github.com/spleyapp/spley-mcp-data-apis/releases/download/v1.4.1/spley-mcp-data-apis.mcpb",
+      "version": "1.4.1",
+      "fileSha256": "a9d914470b8b93bf87b76a64d429977f0b1c976693996a08d343be4bbbec6951",
       "transport": {
         "type": "stdio"
       }

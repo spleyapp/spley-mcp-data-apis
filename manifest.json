@@ -1,7 +1,7 @@
 {
   "manifest_version": "0.2",
   "name": "spley-mcp-data-apis",
-  "version": "1.4.0",
+  "version": "1.4.1",
   "description": "Zero-dependency 9-tool local MCP server for YouTube transcripts & RAG chunks, YouTube channel profiles & RSS, Shopify catalogs & installed apps, iOS App Store churn tagging, Greenhouse/Ashby ATS jobs, SEC Form D filings, live PQC/ML-KEM TLS auditing, DESIGN.md extraction, and GEO/agentic readiness audits.",
   "author": {
     "name": "Spley Labs",

@@ -27,7 +27,7 @@ import dns from 'node:dns/promises';
 import readline from 'node:readline';
 import tls from 'node:tls';
 
-const SERVER_INFO = { name: 'spley-mcp-data-apis', version: '1.4.0' };
+const SERVER_INFO = { name: 'spley-mcp-data-apis', version: '1.4.1' };
 const SUPPORTED_PROTOCOLS = new Set(['2025-03-26', '2024-11-05']);
 const DEFAULT_PROTOCOL = '2024-11-05';
 const BROWSER_UA = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36';
@@ -59,8 +59,7 @@ function isPrivateOrReservedIp(rawIp) {
 }
 
 async function assertSafeResolvedHost(rawHost) {
-  assertSafePublicHost(rawHost);
-  const host = String(rawHost || '').trim().toLowerCase().replace(/^\[|\]$/g, '');
+  const host = assertSafePublicHost(rawHost);
   let records;
   try {
     records = await dns.lookup(host, { all: true });
@@ -95,7 +94,7 @@ function assertCompliantLocale(value, label = 'locale') {
 }
 
 function assertSafePublicHost(rawHost) {
-  const host = String(rawHost || '').trim().toLowerCase().replace(/^\[|\]$/g, '');
+  const host = String(rawHost || '').trim().toLowerCase().replace(/^\[|\]$/g, '').replace(/\.+$/, '');
   if (!host || host.includes('/') || host.includes('@') || host.includes(':')) {
     throw new Error(`Invalid hostname: ${rawHost}`);
   }
@@ -105,6 +104,7 @@ function assertSafePublicHost(rawHost) {
   if (SSRF_HOST_RE.test(host) || IPV4_RE.test(host) || IP_EMBEDDED_RE.test(host) || !host.includes('.')) {
     throw new Error(`Blocked non-public or internal host: ${host}`);
   }
+  return host;
 }
 
 function assertSafeUrlInput(raw) {
@@ -412,9 +412,9 @@ async function getYoutubeChannelProfile({ channel, includeLatestVideos = true, m
 }
 
 async function getShopifyCatalog({ domain, limit = 15, detectApps = true }) {
-  const clean = String(domain || '').replace(/^https?:\/\//i, '').replace(/\/.*$/, '').trim().toLowerCase();
-  if (!clean) throw new Error('Provide a Shopify store domain (e.g. allbirds.com)');
-  await assertSafeResolvedHost(clean);
+  const clean = await assertSafeResolvedHost(
+    String(domain || '').replace(/^https?:\/\//i, '').replace(/\/.*$/, '').trim().toLowerCase()
+  );
   const max = Math.min(Math.max(Number(limit) || 15, 1), 50);
 
   const hosts = clean.startsWith('www.') ? [clean, clean.slice(4)] : [clean, `www.${clean}`];
@@ -742,13 +742,14 @@ async function probeDnssecKeys(host) {
 }
 
 async function auditPqcReadiness({ domain, includeDnssec = true }) {
-  const clean = String(domain || '')
-    .trim()
-    .replace(/^https?:\/\//i, '')
-    .replace(/\/.*$/, '')
-    .replace(/:\d+$/, '')
-    .toLowerCase();
-  await assertSafeResolvedHost(clean);
+  const clean = await assertSafeResolvedHost(
+    String(domain || '')
+      .trim()
+      .replace(/^https?:\/\//i, '')
+      .replace(/\/.*$/, '')
+      .replace(/:\d+$/, '')
+      .toLowerCase()
+  );
   const t0 = Date.now();
   const [tlsInfo, dnssec] = await Promise.all([
     probeTlsSocket(clean),
@@ -952,10 +953,12 @@ const AI_CRAWLERS = [
 function parseRobotsAiPolicy(robotsText) {
   const groups = new Map();
   let activeAgents = [];
+  let sawRule = false;
   for (const rawLine of String(robotsText || '').split(/\r?\n/)) {
     const line = rawLine.replace(/#.*$/, '').trim();
     if (!line) {
       activeAgents = [];
+      sawRule = false;
       continue;
     }
     const idx = line.indexOf(':');
@@ -963,10 +966,15 @@ function parseRobotsAiPolicy(robotsText) {
     const key = line.slice(0, idx).trim().toLowerCase();
     const val = line.slice(idx + 1).trim();
     if (key === 'user-agent') {
+      if (sawRule) {
+        activeAgents = [];
+        sawRule = false;
+      }
       const ua = val.toLowerCase();
       if (!groups.has(ua)) groups.set(ua, { allow: [], disallow: [] });
       activeAgents.push(ua);
     } else if ((key === 'allow' || key === 'disallow') && activeAgents.length) {
+      sawRule = true;
       for (const ua of activeAgents) {
         groups.get(ua)[key].push(val);
       }
