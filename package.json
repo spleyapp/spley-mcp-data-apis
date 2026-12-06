@@ -1,0 +1,28 @@
+{
+  "name": "spley-mcp-data-apis",
+  "version": "1.1.0",
+  "description": "Zero-dependency local MCP server & hosted Apify tools for YouTube transcripts, YouTube channel emails, Shopify catalogs, SEC Form D funding, and App Store reviews.",
+  "type": "module",
+  "bin": {
+    "spley-mcp-data-apis": "./index.mjs"
+  },
+  "main": "index.mjs",
+  "scripts": {
+    "start": "node index.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "youtube-transcript",
+    "shopify-scraper",
+    "sec-edgar",
+    "apify",
+    "ai-agents"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/spleyapp/spley-mcp-data-apis.git"
+  },
+  "homepage": "https://apify.com/spleylabs"
+}
