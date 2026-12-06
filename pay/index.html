@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SpleyLabs Direct-USDC Checkout (0% Fee · Zero-KYC · Base &amp; Solana)</title>
+  <style>
+    :root {
+      --bg: #0b0e14;
+      --card: #131823;
+      --border: #242d3f;
+      --text: #e6edf7;
+      --muted: #8b9bb4;
+      --accent: #38bdf8;
+      --ok: #22c55e;
+      --err: #ef4444;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: var(--sans); background: var(--bg); color: var(--text); line-height: 1.5; }
+    .wrap { max-width: 860px; margin: 0 auto; padding: 32px 20px 64px; }
+    h1 { font-size: 1.65rem; margin: 0 0 8px; }
+    .sub { color: var(--muted); margin: 0 0 24px; font-size: 0.95rem; }
+    .badge-row { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 24px; }
+    .badge { font-size: 0.78rem; padding: 4px 10px; border-radius: 999px; border: 1px solid var(--border); background: #101622; color: var(--accent); font-family: var(--mono); }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 20px; margin-bottom: 20px; }
+    .card h2 { font-size: 1.1rem; margin: 0 0 14px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
+    label { display: block; font-size: 0.82rem; color: var(--muted); margin-bottom: 4px; }
+    input, select { width: 100%; padding: 9px 11px; border-radius: 8px; border: 1px solid var(--border); background: #0c1018; color: var(--text); font-size: 0.92rem; }
+    button { cursor: pointer; padding: 10px 16px; border-radius: 8px; border: none; background: var(--accent); color: #05131f; font-weight: 600; font-size: 0.92rem; }
+    button.secondary { background: #1b2434; color: var(--text); border: 1px solid var(--border); }
+    .row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-top: 14px; }
+    .code { font-family: var(--mono); font-size: 0.82rem; background: #090d14; border: 1px solid var(--border); padding: 10px 12px; border-radius: 8px; word-break: break-all; margin: 8px 0; white-space: pre-wrap; }
+    .ok { color: var(--ok); }
+    .err { color: var(--err); }
+    .muted { color: var(--muted); font-size: 0.85rem; }
+    .hidden { display: none; }
+    .fulfill-box { margin-top: 16px; padding: 16px; border-radius: 10px; border: 1px solid #166534; background: #091c12; }
+    .fulfill-box h3 { margin: 0 0 8px; color: var(--ok); font-size: 1rem; }
+    a.uri-btn { display: inline-block; text-decoration: none; padding: 9px 14px; border-radius: 8px; background: #1b2434; border: 1px solid var(--border); color: var(--accent); font-size: 0.88rem; font-weight: 600; }
+    a.cta-btn { display: inline-block; text-decoration: none; padding: 10px 16px; border-radius: 8px; background: var(--ok); color: #041b0d; font-size: 0.92rem; font-weight: 700; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>SpleyLabs Direct-USDC B2B Checkout</h1>
+    <p class="sub">Zero-KYC, zero-custody, 0.00% platform fee self-custody USDC settlement with live client-side Base, Arbitrum, Polygon &amp; Solana Mainnet RPC verification.</p>
+    <div class="badge-row">
+      <span class="badge">0.00% Fee</span>
+      <span class="badge">Zero KYC</span>
+      <span class="badge">Base / Arbitrum / Polygon / Solana USDC</span>
+      <span class="badge">Canonical Contract Anti-Spoof</span>
+      <span class="badge">0% Russia / Belarus Policy</span>
+    </div>
+
+    <div class="card">
+      <h2>1. Generate Deterministic Direct-USDC Invoice</h2>
+      <div class="grid">
+        <div>
+          <label for="sku">Product / SKU</label>
+          <select id="sku"></select>
+        </div>
+        <div>
+          <label for="evmChain">EVM Network</label>
+          <select id="evmChain">
+            <option value="base">Base Mainnet (Chain 8453)</option>
+            <option value="arbitrum">Arbitrum One (Chain 42161)</option>
+            <option value="polygon">Polygon PoS (Chain 137)</option>
+          </select>
+        </div>
+        <div>
+          <label for="buyerOrg">Company / Buyer Name</label>
+          <input id="buyerOrg" type="text" placeholder="Acme Cloud Inc." />
+        </div>
+        <div>
+          <label for="buyerCountry">Country (ISO-2, excl. RU/BY)</label>
+          <input id="buyerCountry" type="text" placeholder="US" maxlength="12" />
+        </div>
+        <div>
+          <label for="buyerEmail">Delivery Email / GitHub Handle (Optional)</label>
+          <input id="buyerEmail" type="text" placeholder="ops@acme.com or @github-user" />
+        </div>
+        <div>
+          <label for="orderRef">Order Reference (Optional)</label>
+          <input id="orderRef" type="text" placeholder="Auto-generated SPL-..." />
+        </div>
+      </div>
+      <div class="row">
+        <button id="genBtn" type="button">Generate Invoice &amp; Payment URIs</button>
+        <span id="genStatus" class="muted"></span>
+      </div>
+    </div>
+
+    <div id="invoiceBox" class="card hidden">
+      <h2>2. Send Exact USDC Amount (Zero Intermediary)</h2>
+      <p id="invSummary" class="muted"></p>
+      <div class="code" id="exactAmtBox"></div>
+      <div class="row">
+        <button id="copyAmtBtn" class="secondary" type="button">Copy Exact Amount</button>
+        <button id="copyMdBtn" class="secondary" type="button">Copy Markdown Invoice</button>
+      </div>
+
+      <h3 style="font-size:0.95rem;margin:16px 0 6px;">Option A — EVM USDC (<span id="evmNetName"></span>)</h3>
+      <div class="code" id="evmDetails"></div>
+      <div class="row">
+        <a id="eip681Link" class="uri-btn" href="#">Open EIP-681 Wallet URI</a>
+        <button id="copyEvmBtn" class="secondary" type="button">Copy EVM Address</button>
+      </div>
+
+      <h3 style="font-size:0.95rem;margin:18px 0 6px;">Option B — Solana Mainnet USDC (SPL)</h3>
+      <div class="code" id="solDetails"></div>
+      <div class="row">
+        <a id="solPayLink" class="uri-btn" href="#">Open Solana Pay URI</a>
+        <button id="copySolBtn" class="secondary" type="button">Copy Solana Address</button>
+      </div>
+      <p class="muted" style="margin-top:8px;">Paying manually from Phantom/Coinbase/Kraken without a Solana Pay memo? No problem — leave the Optional Memo field blank below; your unique micro-penny amount reconciles your order automatically.</p>
+    </div>
+
+    <div class="card">
+      <h2>3. Live On-Chain Settlement Verification &amp; Fulfillment</h2>
+      <p class="muted">Paste your confirmed Base/Arbitrum/Polygon tx hash or finalized Solana signature to verify directly against mainnet RPCs (enforces canonical USDC contract/mint, strict net inflow, confirmations/finality, and invoice timestamp).</p>
+      <div class="grid">
+        <div>
+          <label for="vChain">Settlement Chain</label>
+          <select id="vChain">
+            <option value="base">Base Mainnet</option>
+            <option value="solana">Solana Mainnet</option>
+            <option value="arbitrum">Arbitrum One</option>
+            <option value="polygon">Polygon PoS</option>
+          </select>
+        </div>
+        <div>
+          <label for="vMinUsdc">Expected Minimum USDC</label>
+          <input id="vMinUsdc" type="text" placeholder="79.000000" />
+        </div>
+        <div>
+          <label for="vMemo">Optional Solana Memo (only if paid via Solana Pay URI)</label>
+          <input id="vMemo" type="text" placeholder="Optional: SPL-... (leave blank for manual sends)" />
+        </div>
+      </div>
+      <div style="margin-top:12px;">
+        <label for="vTx">Transaction Hash (0x...) or Solana Signature</label>
+        <input id="vTx" type="text" placeholder="0x... or Base58 Solana signature" />
+      </div>
+      <div class="row">
+        <button id="verifyBtn" type="button">Verify On-Chain Now</button>
+        <span id="verifyStatus" class="muted"></span>
+      </div>
+
+      <div id="fulfillBox" class="fulfill-box hidden">
+        <h3>Payment Verified On-Chain — Claim Instant Delivery</h3>
+        <p id="fulfillText" class="muted" style="color:#bbf7d0;margin:0 0 12px;"></p>
+        <div class="row" style="margin-top:0;">
+          <a id="claimGithubLink" class="cta-btn" href="#" target="_blank" rel="noopener noreferrer">Claim Delivery on GitHub (Prefilled Receipt)</a>
+          <button id="copyReceiptBtn" class="secondary" type="button">Copy Verified JSON Receipt</button>
+        </div>
+        <p class="muted" style="margin:10px 0 0;">Delivery SLA: After opening your prefilled GitHub fulfillment ticket (or posting your verified JSON receipt), full dataset access / private repo invite is provisioned within 4 hours with zero KYC or intermediary fees.</p>
+      </div>
+
+      <pre id="verifyOut" class="code hidden"></pre>
+    </div>
+  </div>
+
+  <script type="module">
+    import { SKU_CATALOG, SPLEY_WALLETS, usdToAtomicUsdc } from "./src/config.mjs";
+    import { createInvoice, renderInvoiceMarkdown } from "./src/invoice.mjs";
+    import { verifyEvmUsdcPayment, verifySolanaUsdcPayment } from "./src/verify.mjs";
+
+    const skuEl = document.getElementById("sku");
+    const params = new URLSearchParams(location.search);
+    for (const item of Object.values(SKU_CATALOG)) {
+      const opt = document.createElement("option");
+      opt.value = item.sku;
+      opt.textContent = `$${item.amountUsd} USDC (${item.billing}) — ${item.title}`;
+      skuEl.appendChild(opt);
+    }
+    if (params.get("sku") && SKU_CATALOG[params.get("sku")]) {
+      skuEl.value = params.get("sku");
+    }
+
+    let currentInv = null;
+    let lastReceipt = null;
+
+    async function copyWithFeedback(btn, text) {
+      if (!text) return;
+      const orig = btn.textContent;
+      try {
+        await navigator.clipboard.writeText(text);
+        btn.textContent = "Copied!";
+        setTimeout(() => { btn.textContent = orig; }, 1600);
+      } catch {
+        btn.textContent = "Copy manually";
+        setTimeout(() => { btn.textContent = orig; }, 1600);
+      }
+    }
+
+    document.getElementById("genBtn").addEventListener("click", () => {
+      const status = document.getElementById("genStatus");
+      status.className = "muted";
+      try {
+        currentInv = createInvoice({
+          sku: skuEl.value,
+          evmChain: document.getElementById("evmChain").value,
+          buyerOrg: document.getElementById("buyerOrg").value.trim() || "Independent Buyer",
+          buyerCountry: document.getElementById("buyerCountry").value.trim(),
+          buyerEmail: document.getElementById("buyerEmail").value.trim(),
+          orderRef: document.getElementById("orderRef").value.trim() || undefined,
+        });
+        document.getElementById("invoiceBox").classList.remove("hidden");
+        document.getElementById("invSummary").textContent =
+          `Invoice ${currentInv.invoiceId} · ${currentInv.title} · Issued ${currentInv.issuedAt}`;
+        document.getElementById("exactAmtBox").textContent =
+          `EXACT AMOUNT DUE: ${currentInv.pricing.exactAmountUsdc} USDC (${currentInv.pricing.exactAmountAtomic} atomic units, includes +${currentInv.pricing.reconciliationMicroUsdc} unique reconciliation tag)`;
+        document.getElementById("evmNetName").textContent = currentInv.paymentRails.evm.network;
+        document.getElementById("evmDetails").textContent =
+          `Recipient: ${currentInv.paymentRails.evm.recipient}\nCanonical USDC: ${currentInv.paymentRails.evm.tokenContract}\nEIP-681 URI: ${currentInv.paymentRails.evm.eip681Uri}`;
+        document.getElementById("eip681Link").href = currentInv.paymentRails.evm.eip681Uri;
+        document.getElementById("solDetails").textContent =
+          `Recipient: ${currentInv.paymentRails.solana.recipient}\nCanonical Mint: ${currentInv.paymentRails.solana.tokenMint}\nSolana Pay Memo: ${currentInv.paymentRails.solana.memo}\nSolana Pay URI: ${currentInv.paymentRails.solana.solanaPayUri}`;
+        document.getElementById("solPayLink").href = currentInv.paymentRails.solana.solanaPayUri;
+        document.getElementById("vMinUsdc").value = currentInv.pricing.exactAmountUsdc;
+        // Leave #vMemo blank by default so manual Phantom/exchange sends without SPL Memo verify cleanly!
+        document.getElementById("vMemo").value = "";
+        document.getElementById("vMemo").placeholder = `Optional: ${currentInv.invoiceId} (only if paid via Solana Pay URI)`;
+        document.getElementById("vChain").value = currentInv.paymentRails.evm.chainKey;
+        status.className = "ok";
+        status.textContent = `Generated ${currentInv.invoiceId}`;
+      } catch (err) {
+        status.className = "err";
+        status.textContent = err.message;
+      }
+    });
+
+    document.getElementById("copyAmtBtn").addEventListener("click", (e) => {
+      if (currentInv) copyWithFeedback(e.currentTarget, currentInv.pricing.exactAmountUsdc);
+    });
+    document.getElementById("copyEvmBtn").addEventListener("click", (e) => {
+      copyWithFeedback(e.currentTarget, SPLEY_WALLETS.evm);
+    });
+    document.getElementById("copySolBtn").addEventListener("click", (e) => {
+      copyWithFeedback(e.currentTarget, SPLEY_WALLETS.solana);
+    });
+    document.getElementById("copyMdBtn").addEventListener("click", (e) => {
+      if (currentInv) copyWithFeedback(e.currentTarget, renderInvoiceMarkdown(currentInv));
+    });
+    document.getElementById("copyReceiptBtn").addEventListener("click", (e) => {
+      if (lastReceipt) copyWithFeedback(e.currentTarget, JSON.stringify(lastReceipt, null, 2));
+    });
+
+    document.getElementById("verifyBtn").addEventListener("click", async () => {
+      const out = document.getElementById("verifyOut");
+      const st = document.getElementById("verifyStatus");
+      const fulfillBox = document.getElementById("fulfillBox");
+      out.classList.remove("hidden");
+      fulfillBox.classList.add("hidden");
+      st.className = "muted";
+      st.textContent = "Querying mainnet RPC...";
+      try {
+        const chain = document.getElementById("vChain").value;
+        const tx = document.getElementById("vTx").value.trim();
+        const minAtomic = usdToAtomicUsdc(document.getElementById("vMinUsdc").value.trim() || "0.000001");
+        const memo = document.getElementById("vMemo").value.trim() || null;
+        const minBlockTimeSec = currentInv ? Math.floor(Date.parse(currentInv.issuedAt) / 1000) - 60 : null;
+        const res = chain === "solana"
+          ? await verifySolanaUsdcPayment({ signature: tx, minAmountAtomic: minAtomic, expectedMemo: memo, minBlockTimeSec })
+          : await verifyEvmUsdcPayment({ txHash: tx, chain, minAmountAtomic: minAtomic, minBlockTimeSec });
+        out.textContent = JSON.stringify(res, null, 2);
+        if (res.verified) {
+          const invId = currentInv?.invoiceId || "DIRECT-USDC";
+          const sku = currentInv?.sku || skuEl.value;
+          const buyerOrg = currentInv?.buyer?.org || document.getElementById("buyerOrg").value.trim() || "Independent Buyer";
+          const buyerContact = currentInv?.buyer?.email || document.getElementById("buyerEmail").value.trim() || "(provide delivery GitHub handle or email)";
+          const txRef = res.txHash || res.signature;
+          lastReceipt = {
+            invoiceId: invId,
+            sku,
+            buyerOrg,
+            buyerContact,
+            chain: res.chain,
+            txRef,
+            receivedUsdc: res.receivedUsdc,
+            explorerUrl: res.explorerUrl,
+            verifiedAt: new Date().toISOString(),
+          };
+          const issueTitle = `[Order Fulfillment] ${invId} — ${sku} (${res.receivedUsdc} USDC on ${res.chain})`;
+          const issueBody = [
+            "### Verified Direct-USDC Order Fulfillment Request",
+            `- **Invoice ID:** \`${invId}\``,
+            `- **SKU:** \`${sku}\``,
+            `- **Buyer:** ${buyerOrg}`,
+            `- **Delivery Contact / GitHub Handle:** ${buyerContact}`,
+            `- **Network:** ${res.chain}`,
+            `- **Amount Verified On-Chain:** \`${res.receivedUsdc} USDC\``,
+            `- **Transaction:** ${res.explorerUrl}`,
+            "",
+            "```json",
+            JSON.stringify(lastReceipt, null, 2),
+            "```",
+          ].join("\n");
+          const ghUrl =
+            "https://github.com/spleyapp/spley-mcp-data-apis/issues/new?" +
+            new URLSearchParams({ title: issueTitle, body: issueBody }).toString();
+          document.getElementById("claimGithubLink").href = ghUrl;
+          document.getElementById("fulfillText").textContent =
+            `Verified ${res.receivedUsdc} USDC on ${res.chain} (${txRef.slice(0, 14)}...) for SKU "${sku}". Click below to submit your prefilled receipt for fulfillment.`;
+          fulfillBox.classList.remove("hidden");
+          st.className = "ok";
+          st.textContent = `VERIFIED (${res.receivedUsdc} USDC)`;
+        } else {
+          st.className = "err";
+          st.textContent = `REJECTED: ${res.reason}`;
+        }
+      } catch (err) {
+        out.textContent = String(err.message || err);
+        st.className = "err";
+        st.textContent = "Verification error";
+      }
+    });
+  </script>
+</body>
+</html>
