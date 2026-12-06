@@ -1,0 +1,1478 @@
+{
+  "product": "ChurnPulse AI — Free 12-App Public Churn Intelligence Teaser",
+  "publisher": "SpleyLabs",
+  "tier": "free_public_teaser",
+  "generatedAtUtc": "2026-12-06T02:45:52.557Z",
+  "fullPackAppsCount": 36,
+  "fullPackReviewsCount": 3240,
+  "upgradePricing": {
+    "monthlyFeedUsd": 149,
+    "checkoutSku": "app-churn-intel-mo",
+    "wallets": {
+      "evmUsdc": "0xa32816145ddB4c141E635022fE50917f3ec4b978",
+      "solanaUsdc": "7dhXhA8b3CPP8oZDK8kF74jPWmHnwK8ykDUNyFZecce4",
+      "payaiFacilitator": "https://facilitator.payai.network"
+    }
+  },
+  "teaserCount": 12,
+  "sampleSwitchQuotes": [
+    {
+      "fromApp": "Microsoft Copilot",
+      "fromSlug": "copilot",
+      "fromSector": "ai_assistants",
+      "toCompetitor": "Gemini",
+      "store": "apple_app_store",
+      "rating": 2,
+      "appVersion": "2.116.2",
+      "publishedAt": "2026-11-23T07:56:28-07:00",
+      "quote": "…doesn’t seem to remember recent conversations and I have to repeat information. I have been switching over to Gemini due to this issue. I asked copilot’s help with an electrical issue I was having with my jeep…"
+    },
+    {
+      "fromApp": "Microsoft Copilot",
+      "fromSlug": "copilot",
+      "fromSector": "ai_assistants",
+      "toCompetitor": "ChatGPT",
+      "store": "apple_app_store",
+      "rating": 1,
+      "appVersion": "2.116.2",
+      "publishedAt": "2026-11-22T23:15:07-07:00",
+      "quote": "Annoying It’s honestly annoying with the limit. Just use ChatGPT it’s better."
+    },
+    {
+      "fromApp": "Grok",
+      "fromSlug": "grok",
+      "fromSector": "ai_assistants",
+      "toCompetitor": "ChatGPT",
+      "store": "google_play",
+      "rating": 1,
+      "appVersion": "1.2.61-release.00",
+      "publishedAt": "2026-12-03T23:49:56.000Z",
+      "quote": "Very disappointing experience. The app failed at basic calculations and repeatedly apologized for its errors instead of fixing them. I switched to ChatGPT, which gave much more accurate answers. Uninstalled."
+    },
+    {
+      "fromApp": "ChatGPT",
+      "fromSlug": "chatgpt",
+      "fromSector": "ai_assistants",
+      "toCompetitor": "Claude",
+      "store": "apple_app_store",
+      "rating": 2,
+      "appVersion": "1.2026.267",
+      "publishedAt": "2026-10-02T11:34:15-07:00",
+      "quote": "…reason I use I use I time out on Claude. So while I’m waiting, I switched to another one and I switched to Claude and it was. A big waste of time. But if fools because sometimes it works, you know if I’m just…"
+    },
+    {
+      "fromApp": "ChatGPT",
+      "fromSlug": "chatgpt",
+      "fromSector": "ai_assistants",
+      "toCompetitor": "Gemini",
+      "store": "apple_app_store",
+      "rating": 2,
+      "appVersion": "1.2026.267",
+      "publishedAt": "2026-10-02T11:34:15-07:00",
+      "quote": "…out of there or talk about something and it has to do something kind of technical forget it I just use Gemini horrified I’m waiting for a Claude to give me more back time because you can’t go From we go from Cl…"
+    },
+    {
+      "fromApp": "Slack",
+      "fromSlug": "slack",
+      "fromSector": "productivity_saas",
+      "toCompetitor": "Microsoft Teams",
+      "store": "apple_app_store",
+      "rating": 1,
+      "appVersion": "26.11.30",
+      "publishedAt": "2026-12-01T06:45:48-07:00",
+      "quote": "Hated it! Glitchy and cumbersome. Not a fan. MS Teams is so much better"
+    },
+    {
+      "fromApp": "1Password",
+      "fromSlug": "1password",
+      "fromSector": "productivity_saas",
+      "toCompetitor": "Bitwarden",
+      "store": "apple_app_store",
+      "rating": 1,
+      "appVersion": "8.12.46",
+      "publishedAt": "2026-11-22T22:17:33-07:00",
+      "quote": "…out and they switched to a subscription model and are forcing us early users to pay a monthly fee? Not happy with greedy companies. I’m switching to Bitwarden and it’s completely free to use. Bye 1Password."
+    },
+    {
+      "fromApp": "1Password",
+      "fromSlug": "1password",
+      "fromSector": "productivity_saas",
+      "toCompetitor": "Bitwarden",
+      "store": "google_play",
+      "rating": 1,
+      "appVersion": "8.12.46",
+      "publishedAt": "2026-11-28T00:39:32.000Z",
+      "quote": "No Dark theme option ... poor anesthetics customization ... switching to Bitwarden"
+    },
+    {
+      "fromApp": "Zoom",
+      "fromSlug": "zoom",
+      "fromSector": "productivity_saas",
+      "toCompetitor": "Google Meet",
+      "store": "google_play",
+      "rating": 2,
+      "appVersion": "7.2.5.45052",
+      "publishedAt": "2026-12-01T08:48:55.000Z",
+      "quote": "Google meet is way better"
+    },
+    {
+      "fromApp": "Todoist",
+      "fromSlug": "todoist",
+      "fromSector": "productivity_saas",
+      "toCompetitor": "Apple Notes",
+      "store": "apple_app_store",
+      "rating": 2,
+      "appVersion": "26.5.8",
+      "publishedAt": "2026-05-12T19:37:02-07:00",
+      "quote": "…read in Deep Work alone! What’s up with all that? I just want a nice easy, clean “To do list” lol…..this app is WAY to complicated for imbeciles like me I guess.lol I’m sticking with Apple Notes & Reminders."
+    },
+    {
+      "fromApp": "Proton Mail",
+      "fromSlug": "proton-mail",
+      "fromSector": "productivity_saas",
+      "toCompetitor": "Tuta Mail",
+      "store": "apple_app_store",
+      "rating": 1,
+      "appVersion": "7.12.0",
+      "publishedAt": "2026-11-13T10:59:06-07:00",
+      "quote": "…that quickly changed when it was not my Gmail or Yahoo Mail accounts getting leaked on the dark web but my proton mail service. And then the price kept going up and up. I am making the switch to Tuta good bye"
+    },
+    {
+      "fromApp": "Proton Mail",
+      "fromSlug": "proton-mail",
+      "fromSector": "productivity_saas",
+      "toCompetitor": "Tuta Mail",
+      "store": "apple_app_store",
+      "rating": 1,
+      "appVersion": "7.11.9",
+      "publishedAt": "2026-10-30T12:20:35-07:00",
+      "quote": "…about how they need to use ai. Ai is the antithesis of secure. I no longer trust proton. Switched to tuta. CEO should resign and new CEO should recommit to not using ai for a security focused suite of apps"
+    }
+  ],
+  "apps": [
+    {
+      "slug": "chatgpt",
+      "appName": "ChatGPT",
+      "sector": "ai_assistants",
+      "featuredTeaser": true,
+      "appleId": "6448311069",
+      "googleId": "com.openai.chatgpt",
+      "iosMeta": {
+        "storeRating": 4.82,
+        "ratingsCount": 12871017,
+        "currentVersion": "1.2026.328"
+      },
+      "sampleCounts": {
+        "totalLowStarAnalyzed": 90,
+        "iosLowStarCount": 45,
+        "googlePlayLowStarCount": 45,
+        "oneStarCount": 60,
+        "twoStarCount": 30
+      },
+      "churnSignals": {
+        "churnUrgencyScore": 31,
+        "explicitCancelUninstallCount": 6,
+        "explicitCancelUninstallPct": 6.7,
+        "competitorSwitchQuotesCount": 2,
+        "topPainCategory": "billing_subscription",
+        "topPainPct": 10,
+        "painCounts": {
+          "billing_subscription": 9,
+          "crash_freeze": 1,
+          "login_auth": 1,
+          "ads_paywall": 1,
+          "ai_quality_limits": 2,
+          "slow_performance": 3,
+          "sync_data_loss": 0,
+          "customer_support": 1,
+          "ui_ux": 2,
+          "audio_voice": 2,
+          "feature_request": 1
+        },
+        "painSharePct": {
+          "billing_subscription": 10,
+          "crash_freeze": 1.1,
+          "login_auth": 1.1,
+          "ads_paywall": 1.1,
+          "ai_quality_limits": 2.2,
+          "slow_performance": 3.3,
+          "sync_data_loss": 0,
+          "customer_support": 1.1,
+          "ui_ux": 2.2,
+          "audio_voice": 2.2,
+          "feature_request": 1.1
+        },
+        "topRegressingVersion": {
+          "store": "google_play",
+          "version": "1.2026.328",
+          "lowStarCount": 31,
+          "crashCount": 1
+        }
+      },
+      "verbatimProof": {
+        "billingLeaks": [
+          {
+            "store": "apple_app_store",
+            "rating": 2,
+            "version": "1.2026.202",
+            "publishedAt": "2026-07-30T09:19:30-07:00",
+            "quote": "It’s driving me nuts. — I use this app often and pay for the $20 membership. I love ChatGPT and use it for many different things. However, so many changes have been made while I’ve used it that it’s a"
+          },
+          {
+            "store": "apple_app_store",
+            "rating": 1,
+            "version": "1.2026.153",
+            "publishedAt": "2026-06-13T02:23:24-07:00",
+            "quote": "Used to be great, terrible now — ChatGPT used to be great but that pretty much ended after version 5.1. Now it feels like a waste of my money and I actually just cancelled my subscription all together"
+          },
+          {
+            "store": "apple_app_store",
+            "rating": 1,
+            "version": "1.2025.031",
+            "publishedAt": "2025-02-08T20:11:42-07:00",
+            "quote": "Terrible — This app is absolutely terrible at offering any kind of free services. When you try to create any kind of image with this app, you are obligated to never making any kind of mistake. Let’s s"
+          }
+        ],
+        "crashReports": [
+          {
+            "store": "google_play",
+            "rating": 1,
+            "version": "1.2026.328",
+            "publishedAt": "2026-12-05T02:26:17.000Z",
+            "quote": "new update nothing but issues keeps force closing crashing on chats not updating loved it but now testing patience, even webpage can play up on chats"
+          }
+        ],
+        "switchQuotes": [
+          {
+            "fromApp": "ChatGPT",
+            "fromSlug": "chatgpt",
+            "fromSector": "ai_assistants",
+            "toCompetitor": "Claude",
+            "store": "apple_app_store",
+            "rating": 2,
+            "appVersion": "1.2026.267",
+            "publishedAt": "2026-10-02T11:34:15-07:00",
+            "quote": "…reason I use I use I time out on Claude. So while I’m waiting, I switched to another one and I switched to Claude and it was. A big waste of time. But if fools because sometimes it works, you know if I’m just…"
+          },
+          {
+            "fromApp": "ChatGPT",
+            "fromSlug": "chatgpt",
+            "fromSector": "ai_assistants",
+            "toCompetitor": "Gemini",
+            "store": "apple_app_store",
+            "rating": 2,
+            "appVersion": "1.2026.267",
+            "publishedAt": "2026-10-02T11:34:15-07:00",
+            "quote": "…out of there or talk about something and it has to do something kind of technical forget it I just use Gemini horrified I’m waiting for a Claude to give me more back time because you can’t go From we go from Cl…"
+          }
+        ]
+      },
+      "auditedAtUtc": "2026-12-06T02:45:50.254Z"
+    },
+    {
+      "slug": "perplexity",
+      "appName": "Perplexity",
+      "sector": "ai_assistants",
+      "featuredTeaser": true,
+      "appleId": "1668000334",
+      "googleId": "ai.perplexity.app.android",
+      "iosMeta": {
+        "storeRating": 4.82,
+        "ratingsCount": 532730,
+        "currentVersion": "26.47.0"
+      },
+      "sampleCounts": {
+        "totalLowStarAnalyzed": 90,
+        "iosLowStarCount": 45,
+        "googlePlayLowStarCount": 45,
+        "oneStarCount": 65,
+        "twoStarCount": 25
+      },
+      "churnSignals": {
+        "churnUrgencyScore": 27,
+        "explicitCancelUninstallCount": 4,
+        "explicitCancelUninstallPct": 4.4,
+        "competitorSwitchQuotesCount": 0,
+        "topPainCategory": "billing_subscription",
+        "topPainPct": 18.9,
+        "painCounts": {
+          "billing_subscription": 17,
+          "crash_freeze": 0,
+          "login_auth": 0,
+          "ads_paywall": 7,
+          "ai_quality_limits": 2,
+          "slow_performance": 2,
+          "sync_data_loss": 0,
+          "customer_support": 1,
+          "ui_ux": 0,
+          "audio_voice": 0,
+          "feature_request": 0
+        },
+        "painSharePct": {
+          "billing_subscription": 18.9,
+          "crash_freeze": 0,
+          "login_auth": 0,
+          "ads_paywall": 7.8,
+          "ai_quality_limits": 2.2,
+          "slow_performance": 2.2,
+          "sync_data_loss": 0,
+          "customer_support": 1.1,
+          "ui_ux": 0,
+          "audio_voice": 0,
+          "feature_request": 0
+        },
+        "topRegressingVersion": {
+          "store": "apple_app_store",
+          "version": "26.46.0",
+          "lowStarCount": 16,
+          "crashCount": 0
+        }
+      },
+      "verbatimProof": {
+        "billingLeaks": [
+          {
+            "store": "apple_app_store",
+            "rating": 1,
+            "version": "26.47.0",
+            "publishedAt": "2026-12-01T14:01:51-07:00",
+            "quote": "Greedy company — Have never seen a greedy company like this. My spouse was on a trial subscription for a year through promo , but never used perplexity at all, and after trial period got charged for 3"
+          },
+          {
+            "store": "apple_app_store",
+            "rating": 2,
+            "version": "26.47.0",
+            "publishedAt": "2026-12-01T09:10:38-07:00",
+            "quote": "Wanting more now — I’ve had this app for over 2 years . It’s doing less and less for a top subscription.Now it wants over 2000 a year for what i was getting for free 2 years ago. My last subscription "
+          },
+          {
+            "store": "apple_app_store",
+            "rating": 1,
+            "version": "26.47.0",
+            "publishedAt": "2026-11-30T21:57:27-07:00",
+            "quote": "Charging after canceling — Make sure you cancel and took a screenshot. I didn’t renew a yearly membership and they just started to Renew every month. Do not recommend scammers."
+          }
+        ],
+        "crashReports": [],
+        "switchQuotes": []
+      },
+      "auditedAtUtc": "2026-12-06T02:45:49.380Z"
+    },
+    {
+      "slug": "claude",
+      "appName": "Claude",
+      "sector": "ai_assistants",
+      "featuredTeaser": true,
+      "appleId": "6473753684",
+      "googleId": "com.anthropic.claude",
+      "iosMeta": {
+        "storeRating": 4.74,
+        "ratingsCount": 354280,
+        "currentVersion": "1.261204.19"
+      },
+      "sampleCounts": {
+        "totalLowStarAnalyzed": 90,
+        "iosLowStarCount": 45,
+        "googlePlayLowStarCount": 45,
+        "oneStarCount": 72,
+        "twoStarCount": 18
+      },
+      "churnSignals": {
+        "churnUrgencyScore": 26,
+        "explicitCancelUninstallCount": 6,
+        "explicitCancelUninstallPct": 6.7,
+        "competitorSwitchQuotesCount": 0,
+        "topPainCategory": "billing_subscription",
+        "topPainPct": 15.6,
+        "painCounts": {
+          "billing_subscription": 14,
+          "crash_freeze": 0,
+          "login_auth": 1,
+          "ads_paywall": 0,
+          "ai_quality_limits": 2,
+          "slow_performance": 0,
+          "sync_data_loss": 2,
+          "customer_support": 3,
+          "ui_ux": 4,
+          "audio_voice": 1,
+          "feature_request": 0
+        },
+        "painSharePct": {
+          "billing_subscription": 15.6,
+          "crash_freeze": 0,
+          "login_auth": 1.1,
+          "ads_paywall": 0,
+          "ai_quality_limits": 2.2,
+          "slow_performance": 0,
+          "sync_data_loss": 2.2,
+          "customer_support": 3.3,
+          "ui_ux": 4.4,
+          "audio_voice": 1.1,
+          "feature_request": 0
+        },
+        "topRegressingVersion": {
+          "store": "apple_app_store",
+          "version": "1.261123.51",
+          "lowStarCount": 18,
+          "crashCount": 0
+        }
+      },
+      "verbatimProof": {
+        "billingLeaks": [
+          {
+            "store": "apple_app_store",
+            "rating": 1,
+            "version": "1.261202.19",
+            "publishedAt": "2026-12-03T18:41:41-07:00",
+            "quote": "Consistency — Consistency has been a huge issue. I do a lot of role-plays with characters and story, plotting and stuff I only moved to this app from ChatGPT because I’ve heard it’s been consistent an"
+          },
+          {
+            "store": "apple_app_store",
+            "rating": 1,
+            "version": "1.261130.19",
+            "publishedAt": "2026-12-02T10:50:03-07:00",
+            "quote": "Russophobes — I was blocked 5 minutes after paying for a Pro subscription."
+          },
+          {
+            "store": "apple_app_store",
+            "rating": 1,
+            "version": "1.261123.51",
+            "publishedAt": "2026-11-30T19:57:46-07:00",
+            "quote": "Responses are bad — I have been using it from the beginning and I never found Calude model this unintelligent. People can pay less money and get good model. This company is tripping. I'm absolutely di"
+          }
+        ],
+        "crashReports": [],
+        "switchQuotes": []
+      },
+      "auditedAtUtc": "2026-12-06T02:45:49.494Z"
+    },
+    {
+      "slug": "gemini",
+      "appName": "Google Gemini",
+      "sector": "ai_assistants",
+      "featuredTeaser": true,
+      "appleId": "6477489729",
+      "googleId": "com.google.android.apps.bard",
+      "iosMeta": {
+        "storeRating": 4.73,
+        "ratingsCount": 2488504,
+        "currentVersion": "1.2026.4770304"
+      },
+      "sampleCounts": {
+        "totalLowStarAnalyzed": 90,
+        "iosLowStarCount": 45,
+        "googlePlayLowStarCount": 45,
+        "oneStarCount": 66,
+        "twoStarCount": 24
+      },
+      "churnSignals": {
+        "churnUrgencyScore": 21,
+        "explicitCancelUninstallCount": 3,
+        "explicitCancelUninstallPct": 3.3,
+        "competitorSwitchQuotesCount": 0,
+        "topPainCategory": "billing_subscription",
+        "topPainPct": 10,
+        "painCounts": {
+          "billing_subscription": 9,
+          "crash_freeze": 5,
+          "login_auth": 0,
+          "ads_paywall": 0,
+          "ai_quality_limits": 3,
+          "slow_performance": 4,
+          "sync_data_loss": 1,
+          "customer_support": 0,
+          "ui_ux": 5,
+          "audio_voice": 3,
+          "feature_request": 0
+        },
+        "painSharePct": {
+          "billing_subscription": 10,
+          "crash_freeze": 5.6,
+          "login_auth": 0,
+          "ads_paywall": 0,
+          "ai_quality_limits": 3.3,
+          "slow_performance": 4.4,
+          "sync_data_loss": 1.1,
+          "customer_support": 0,
+          "ui_ux": 5.6,
+          "audio_voice": 3.3,
+          "feature_request": 0
+        },
+        "topRegressingVersion": {
+          "store": "google_play",
+          "version": "1.0.1029085851",
+          "lowStarCount": 24,
+          "crashCount": 0
+        }
+      },
+      "verbatimProof": {
+        "billingLeaks": [
+          {
+            "store": "apple_app_store",
+            "rating": 1,
+            "version": "1.2026.4770304",
+            "publishedAt": "2026-12-03T22:07:34-07:00",
+            "quote": "Use Free App Only… This is why… (fixed review) — People are reporting all over the internet about paying for Gemini pro and reporting that Google treats their paid pro like the same limitation on free"
+          },
+          {
+            "store": "apple_app_store",
+            "rating": 2,
+            "version": "1.2026.4262206",
+            "publishedAt": "2026-11-03T12:32:48-07:00",
+            "quote": "Creates the most sophisticated AI software in history. Can’t fix UX defects to make it usable. — Gemini would be an amazing tool, truly revolutionary… if we could actually use it. As it stands now I c"
+          },
+          {
+            "store": "apple_app_store",
+            "rating": 1,
+            "version": "1.2026.1870008",
+            "publishedAt": "2026-05-14T13:54:55-07:00",
+            "quote": "Bad — I am submitting this feedback to report a series of disastrous UX/UI regressions in the recent update. First, the account avatar in the top right corner now disappears entirely whenever a chat w"
+          }
+        ],
+        "crashReports": [
+          {
+            "store": "apple_app_store",
+            "rating": 2,
+            "version": "1.2026.4262206",
+            "publishedAt": "2026-11-03T12:32:48-07:00",
+            "quote": "Creates the most sophisticated AI software in history. Can’t fix UX defects to make it usable. — Gemini would be an amazing tool, truly revolutionary… if we could actually use it. As it stands now I c"
+          },
+          {
+            "store": "apple_app_store",
+            "rating": 1,
+            "version": "1.2026.0470003",
+            "publishedAt": "2026-02-06T16:37:19-07:00",
+            "quote": "Marketing vs Reality: Why Gemini is a Regression in Dictation and Voice Tech — Google’s marketing of Gemini as an integrated AI experience is a fundamental misrepresentation of the software's actual s"
+          },
+          {
+            "store": "apple_app_store",
+            "rating": 1,
+            "version": "1.2025.4670004",
+            "publishedAt": "2025-11-28T00:45:50-07:00",
+            "quote": "1-Star Review - Disappointing and Overly Restrictive — I was excited to try Gemini as a powerful AI assistant, but I’ve been deeply disappointed by how heavily censored and ideologically biased it is."
+          }
+        ],
+        "switchQuotes": []
+      },
+      "auditedAtUtc": "2026-12-06T02:45:50.137Z"
+    },
+    {
+      "slug": "1password",
+      "appName": "1Password",
+      "sector": "productivity_saas",
+      "featuredTeaser": true,
+      "appleId": "1511601750",
+      "googleId": "com.onepassword.android",
+      "iosMeta": {
+        "storeRating": 4.66,
+        "ratingsCount": 48499,
+        "currentVersion": "8.12.48"
+      },
+      "sampleCounts": {
+        "totalLowStarAnalyzed": 90,
+        "iosLowStarCount": 45,
+        "googlePlayLowStarCount": 45,
+        "oneStarCount": 69,
+        "twoStarCount": 21
+      },
+      "churnSignals": {
+        "churnUrgencyScore": 66,
+        "explicitCancelUninstallCount": 5,
+        "explicitCancelUninstallPct": 5.6,
+        "competitorSwitchQuotesCount": 2,
+        "topPainCategory": "login_auth",
+        "topPainPct": 33.3,
+        "painCounts": {
+          "billing_subscription": 17,
+          "crash_freeze": 6,
+          "login_auth": 30,
+          "ads_paywall": 1,
+          "ai_quality_limits": 0,
+          "slow_performance": 1,
+          "sync_data_loss": 1,
+          "customer_support": 8,
+          "ui_ux": 2,
+          "audio_voice": 0,
+          "feature_request": 0
+        },
+        "painSharePct": {
+          "billing_subscription": 18.9,
+          "crash_freeze": 6.7,
+          "login_auth": 33.3,
+          "ads_paywall": 1.1,
+          "ai_quality_limits": 0,
+          "slow_performance": 1.1,
+          "sync_data_loss": 1.1,
+          "customer_support": 8.9,
+          "ui_ux": 2.2,
+          "audio_voice": 0,
+          "feature_request": 0
+        },
+        "topRegressingVersion": {
+          "store": "apple_app_store",
+          "version": "8.12.46",
+          "lowStarCount": 22,
+          "crashCount": 1
+        }
+      },
+      "verbatimProof": {
+        "billingLeaks": [
+          {
+            "store": "apple_app_store",
+            "rating": 2,
+            "version": "8.12.48",
+            "publishedAt": "2026-12-04T09:39:48-07:00",
+            "quote": "Honestly…. — I kept hearing such great things about 1Password. After years of being mildly frustrated with Apple’s own password manager (often not prompting me to use a password, not easily suggesting"
+          },
+          {
+            "store": "apple_app_store",
+            "rating": 1,
+            "version": "8.12.48",
+            "publishedAt": "2026-12-04T09:29:52-07:00",
+            "quote": "No support - charged the wrong amount — I was offered a 40% discount at checkout, however they charged me the full amount. No one from support has answered me for a week."
+          },
+          {
+            "store": "apple_app_store",
+            "rating": 1,
+            "version": "8.12.48",
+            "publishedAt": "2026-12-04T01:30:16-07:00",
+            "quote": "App ok, price…another story — I’ve been using 1Password since 2014, when I purchased my first license key. A few years later, I had to purchase another license for 1Password 4. And now, are you forcin"
+          }
+        ],
+        "crashReports": [
+          {
+            "store": "apple_app_store",
+            "rating": 1,
+            "version": "8.12.46",
+            "publishedAt": "2026-11-24T12:09:53-07:00",
+            "quote": "Terrible customer service — I was using 1password 7, which I purchased when it was pay once, have it for life. They said they were discontinuing support for version seven, but if I upgraded to eight, "
+          },
+          {
+            "store": "apple_app_store",
+            "rating": 1,
+            "version": "8.12.44",
+            "publishedAt": "2026-11-17T07:46:15-07:00",
+            "quote": "15-Year Customer: Support Ignoring Basic Questions, Hostile in Actions — 1Password user since 2010. The app used to be one of my favorites, but it's gotten more complicated and harder to use while the"
+          },
+          {
+            "store": "apple_app_store",
+            "rating": 1,
+            "version": "8.12.44",
+            "publishedAt": "2026-11-14T00:57:44-07:00",
+            "quote": "Nearly unusable on iphone duo — you can't see your vaults, it just shows a Done button. and it's not updating with newly added passwords on other devices"
+          }
+        ],
+        "switchQuotes": [
+          {
+            "fromApp": "1Password",
+            "fromSlug": "1password",
+            "fromSector": "productivity_saas",
+            "toCompetitor": "Bitwarden",
+            "store": "apple_app_store",
+            "rating": 1,
+            "appVersion": "8.12.46",
+            "publishedAt": "2026-11-22T22:17:33-07:00",
+            "quote": "…out and they switched to a subscription model and are forcing us early users to pay a monthly fee? Not happy with greedy companies. I’m switching to Bitwarden and it’s completely free to use. Bye 1Password."
+          },
+          {
+            "fromApp": "1Password",
+            "fromSlug": "1password",
+            "fromSector": "productivity_saas",
+            "toCompetitor": "Bitwarden",
+            "store": "google_play",
+            "rating": 1,
+            "appVersion": "8.12.46",
+            "publishedAt": "2026-11-28T00:39:32.000Z",
+            "quote": "No Dark theme option ... poor anesthetics customization ... switching to Bitwarden"
+          }
+        ]
+      },
+      "auditedAtUtc": "2026-12-06T02:45:50.569Z"
+    },
+    {
+      "slug": "notion",
+      "appName": "Notion",
+      "sector": "productivity_saas",
+      "featuredTeaser": true,
+      "appleId": "1232780281",
+      "googleId": "notion.id",
+      "iosMeta": {
+        "storeRating": 4.77,
+        "ratingsCount": 90859,
+        "currentVersion": "1.7.358"
+      },
+      "sampleCounts": {
+        "totalLowStarAnalyzed": 90,
+        "iosLowStarCount": 45,
+        "googlePlayLowStarCount": 45,
+        "oneStarCount": 66,
+        "twoStarCount": 24
+      },
+      "churnSignals": {
+        "churnUrgencyScore": 32,
+        "explicitCancelUninstallCount": 2,
+        "explicitCancelUninstallPct": 2.2,
+        "competitorSwitchQuotesCount": 0,
+        "topPainCategory": "crash_freeze",
+        "topPainPct": 27.8,
+        "painCounts": {
+          "billing_subscription": 3,
+          "crash_freeze": 25,
+          "login_auth": 9,
+          "ads_paywall": 0,
+          "ai_quality_limits": 0,
+          "slow_performance": 8,
+          "sync_data_loss": 1,
+          "customer_support": 3,
+          "ui_ux": 3,
+          "audio_voice": 0,
+          "feature_request": 0
+        },
+        "painSharePct": {
+          "billing_subscription": 3.3,
+          "crash_freeze": 27.8,
+          "login_auth": 10,
+          "ads_paywall": 0,
+          "ai_quality_limits": 0,
+          "slow_performance": 8.9,
+          "sync_data_loss": 1.1,
+          "customer_support": 3.3,
+          "ui_ux": 3.3,
+          "audio_voice": 0,
+          "feature_request": 0
+        },
+        "topRegressingVersion": {
+          "store": "google_play",
+          "version": "0.6.4324",
+          "lowStarCount": 30,
+          "crashCount": 10
+        }
+      },
+      "verbatimProof": {
+        "billingLeaks": [
+          {
+            "store": "apple_app_store",
+            "rating": 1,
+            "version": "1.7.356",
+            "publishedAt": "2026-11-29T12:10:37-07:00",
+            "quote": "Worst costumer service ai is not even working to solve a problem. — I purchased a $119.99 annual Notion Plus subscription for my grandfather on September 30. Less than two months later, he is being as"
+          },
+          {
+            "store": "apple_app_store",
+            "rating": 1,
+            "version": "1.7.356",
+            "publishedAt": "2026-11-29T12:07:57-07:00",
+            "quote": "Horrible customer support and service ! — Ridiculous Subscription System and Horrible Customer Support! On September 30, I purchased a yearly Notion Plus subscription for my grandfather for $119.99. W"
+          },
+          {
+            "store": "apple_app_store",
+            "rating": 1,
+            "version": "1.7.356",
+            "publishedAt": "2026-11-28T11:28:10-07:00",
+            "quote": "A waste of money — I am sharing my honest experience to warn other users before subscribing. When I tried to use Notion AI, the app prompted me to upgrade to the Plus plan ($11.99/month). Immediately "
+          }
+        ],
+        "crashReports": [
+          {
+            "store": "apple_app_store",
+            "rating": 1,
+            "version": "1.7.357",
+            "publishedAt": "2026-12-03T07:35:35-07:00",
+            "quote": "New Update Is Unusable — Where did notion go?"
+          },
+          {
+            "store": "apple_app_store",
+            "rating": 1,
+            "version": "1.7.357",
+            "publishedAt": "2026-12-02T14:39:32-07:00",
+            "quote": "Least intuitive app for an iPad — This app is genuinely unusable when using an iPad paired with an Apple Pencil. Every single thing I try and write down somehow formats itself in the oddest possible w"
+          },
+          {
+            "store": "apple_app_store",
+            "rating": 2,
+            "version": "1.7.356",
+            "publishedAt": "2026-11-30T20:46:24-07:00",
+            "quote": "Huge font — It’s practically unusable with how large the fonts are on pages. Even when all the settings are set to small text both on iPhone and page settings."
+          }
+        ],
+        "switchQuotes": []
+      },
+      "auditedAtUtc": "2026-12-06T02:45:50.482Z"
+    },
+    {
+      "slug": "slack",
+      "appName": "Slack",
+      "sector": "productivity_saas",
+      "featuredTeaser": true,
+      "appleId": "618783545",
+      "googleId": "com.Slack",
+      "iosMeta": {
+        "storeRating": 4.15,
+        "ratingsCount": 56538,
+        "currentVersion": "26.12.10"
+      },
+      "sampleCounts": {
+        "totalLowStarAnalyzed": 90,
+        "iosLowStarCount": 45,
+        "googlePlayLowStarCount": 45,
+        "oneStarCount": 67,
+        "twoStarCount": 23
+      },
+      "churnSignals": {
+        "churnUrgencyScore": 29,
+        "explicitCancelUninstallCount": 0,
+        "explicitCancelUninstallPct": 0,
+        "competitorSwitchQuotesCount": 1,
+        "topPainCategory": "ui_ux",
+        "topPainPct": 11.1,
+        "painCounts": {
+          "billing_subscription": 1,
+          "crash_freeze": 1,
+          "login_auth": 9,
+          "ads_paywall": 0,
+          "ai_quality_limits": 1,
+          "slow_performance": 1,
+          "sync_data_loss": 0,
+          "customer_support": 0,
+          "ui_ux": 10,
+          "audio_voice": 0,
+          "feature_request": 2
+        },
+        "painSharePct": {
+          "billing_subscription": 1.1,
+          "crash_freeze": 1.1,
+          "login_auth": 10,
+          "ads_paywall": 0,
+          "ai_quality_limits": 1.1,
+          "slow_performance": 1.1,
+          "sync_data_loss": 0,
+          "customer_support": 0,
+          "ui_ux": 11.1,
+          "audio_voice": 0,
+          "feature_request": 2.2
+        },
+        "topRegressingVersion": {
+          "store": "apple_app_store",
+          "version": "26.11.20",
+          "lowStarCount": 22,
+          "crashCount": 1
+        }
+      },
+      "verbatimProof": {
+        "billingLeaks": [
+          {
+            "store": "apple_app_store",
+            "rating": 1,
+            "version": "26.11.20",
+            "publishedAt": "2026-11-18T12:51:29-07:00",
+            "quote": "worst user identity management ever — can’tunderstand why user identity, channel management, free / pro credentials and billing management is so convoluted"
+          }
+        ],
+        "crashReports": [
+          {
+            "store": "apple_app_store",
+            "rating": 1,
+            "version": "26.11.20",
+            "publishedAt": "2026-11-19T18:03:06-07:00",
+            "quote": "UI gets worse all the time — I used to like Slack a lot, but usability has really declined. They keep changing the user interface, adding and moving buttons. Worse, because I'm in several workspaces, "
+          }
+        ],
+        "switchQuotes": [
+          {
+            "fromApp": "Slack",
+            "fromSlug": "slack",
+            "fromSector": "productivity_saas",
+            "toCompetitor": "Microsoft Teams",
+            "store": "apple_app_store",
+            "rating": 1,
+            "appVersion": "26.11.30",
+            "publishedAt": "2026-12-01T06:45:48-07:00",
+            "quote": "Hated it! Glitchy and cumbersome. Not a fan. MS Teams is so much better"
+          }
+        ]
+      },
+      "auditedAtUtc": "2026-12-06T02:45:50.545Z"
+    },
+    {
+      "slug": "duolingo",
+      "appName": "Duolingo",
+      "sector": "productivity_saas",
+      "featuredTeaser": true,
+      "appleId": "570060128",
+      "googleId": "com.duolingo",
+      "iosMeta": {
+        "storeRating": 4.72,
+        "ratingsCount": 5662674,
+        "currentVersion": "7.150.1"
+      },
+      "sampleCounts": {
+        "totalLowStarAnalyzed": 90,
+        "iosLowStarCount": 45,
+        "googlePlayLowStarCount": 45,
+        "oneStarCount": 67,
+        "twoStarCount": 23
+      },
+      "churnSignals": {
+        "churnUrgencyScore": 26,
+        "explicitCancelUninstallCount": 6,
+        "explicitCancelUninstallPct": 6.7,
+        "competitorSwitchQuotesCount": 0,
+        "topPainCategory": "billing_subscription",
+        "topPainPct": 11.1,
+        "painCounts": {
+          "billing_subscription": 10,
+          "crash_freeze": 6,
+          "login_auth": 1,
+          "ads_paywall": 3,
+          "ai_quality_limits": 1,
+          "slow_performance": 0,
+          "sync_data_loss": 0,
+          "customer_support": 1,
+          "ui_ux": 1,
+          "audio_voice": 1,
+          "feature_request": 2
+        },
+        "painSharePct": {
+          "billing_subscription": 11.1,
+          "crash_freeze": 6.7,
+          "login_auth": 1.1,
+          "ads_paywall": 3.3,
+          "ai_quality_limits": 1.1,
+          "slow_performance": 0,
+          "sync_data_loss": 0,
+          "customer_support": 1.1,
+          "ui_ux": 1.1,
+          "audio_voice": 1.1,
+          "feature_request": 2.2
+        },
+        "topRegressingVersion": {
+          "store": "apple_app_store",
+          "version": "7.150.1",
+          "lowStarCount": 33,
+          "crashCount": 2
+        }
+      },
+      "verbatimProof": {
+        "billingLeaks": [
+          {
+            "store": "apple_app_store",
+            "rating": 1,
+            "version": "7.150.1",
+            "publishedAt": "2026-12-04T07:35:33-07:00",
+            "quote": "Crashing — The app is crashing before I can even get into it. I pay the yearly subscription and it’s now been two days of it crashing and I can’t get in."
+          },
+          {
+            "store": "apple_app_store",
+            "rating": 1,
+            "version": "7.150.1",
+            "publishedAt": "2026-12-04T07:07:50-07:00",
+            "quote": "These ads … — Some of the ads are a scam… and rude"
+          },
+          {
+            "store": "apple_app_store",
+            "rating": 1,
+            "version": "7.150.1",
+            "publishedAt": "2026-12-04T04:52:07-07:00",
+            "quote": "Once was great, now Increasing cost even with promise they wouldn't & that's not all! — I have been using Duolingo for 6ish years and had Super for since 2024 when they promised a price that would nev"
+          }
+        ],
+        "crashReports": [
+          {
+            "store": "apple_app_store",
+            "rating": 2,
+            "version": "7.150.1",
+            "publishedAt": "2026-12-04T07:55:12-07:00",
+            "quote": "😭 — After the update, the app won’t open anymore. It keeps crashing as soon as I try to launch it."
+          },
+          {
+            "store": "apple_app_store",
+            "rating": 1,
+            "version": "7.150.1",
+            "publishedAt": "2026-12-04T07:35:33-07:00",
+            "quote": "Crashing — The app is crashing before I can even get into it. I pay the yearly subscription and it’s now been two days of it crashing and I can’t get in."
+          },
+          {
+            "store": "apple_app_store",
+            "rating": 1,
+            "version": "7.150.0",
+            "publishedAt": "2026-12-03T20:00:33-07:00",
+            "quote": "7.150.0 Crashes on launch — Don’t do this update! It won’t run now."
+          }
+        ],
+        "switchQuotes": []
+      },
+      "auditedAtUtc": "2026-12-06T02:45:50.732Z"
+    },
+    {
+      "slug": "robinhood",
+      "appName": "Robinhood",
+      "sector": "fintech_crypto",
+      "featuredTeaser": true,
+      "appleId": "938003185",
+      "googleId": "com.robinhood.android",
+      "iosMeta": {
+        "storeRating": 4.3,
+        "ratingsCount": 4940652,
+        "currentVersion": "2026.48.0"
+      },
+      "sampleCounts": {
+        "totalLowStarAnalyzed": 90,
+        "iosLowStarCount": 45,
+        "googlePlayLowStarCount": 45,
+        "oneStarCount": 76,
+        "twoStarCount": 14
+      },
+      "churnSignals": {
+        "churnUrgencyScore": 50,
+        "explicitCancelUninstallCount": 3,
+        "explicitCancelUninstallPct": 3.3,
+        "competitorSwitchQuotesCount": 3,
+        "topPainCategory": "crash_freeze",
+        "topPainPct": 11.1,
+        "painCounts": {
+          "billing_subscription": 6,
+          "crash_freeze": 10,
+          "login_auth": 5,
+          "ads_paywall": 0,
+          "ai_quality_limits": 1,
+          "slow_performance": 6,
+          "sync_data_loss": 1,
+          "customer_support": 8,
+          "ui_ux": 6,
+          "audio_voice": 1,
+          "feature_request": 0
+        },
+        "painSharePct": {
+          "billing_subscription": 6.7,
+          "crash_freeze": 11.1,
+          "login_auth": 5.6,
+          "ads_paywall": 0,
+          "ai_quality_limits": 1.1,
+          "slow_performance": 6.7,
+          "sync_data_loss": 1.1,
+          "customer_support": 8.9,
+          "ui_ux": 6.7,
+          "audio_voice": 1.1,
+          "feature_request": 0
+        },
+        "topRegressingVersion": {
+          "store": "apple_app_store",
+          "version": "2026.47.0",
+          "lowStarCount": 26,
+          "crashCount": 4
+        }
+      },
+      "verbatimProof": {
+        "billingLeaks": [
+          {
+            "store": "apple_app_store",
+            "rating": 1,
+            "version": "2026.48.0",
+            "publishedAt": "2026-12-04T10:56:26-07:00",
+            "quote": "Scam — Complete scam if your not controlling the market don’t waste your money."
+          },
+          {
+            "store": "apple_app_store",
+            "rating": 1,
+            "version": "2026.48.0",
+            "publishedAt": "2026-12-03T06:13:58-07:00",
+            "quote": "Scamming — I made an account wanting to learn how to trade and such and as of recent I have wanted to not because of personal situations so I wanted to get the money I put in (even if I lost some) bac"
+          },
+          {
+            "store": "apple_app_store",
+            "rating": 1,
+            "version": "2026.47.0",
+            "publishedAt": "2026-11-28T11:27:34-07:00",
+            "quote": "Scam exchange — When u transfer crypto from foreign exchange to Robinhood they block your account! No reversal! Or help!"
+          }
+        ],
+        "crashReports": [
+          {
+            "store": "apple_app_store",
+            "rating": 1,
+            "version": "2026.47.0",
+            "publishedAt": "2026-11-28T09:03:06-07:00",
+            "quote": "App is very laggy — The app started lagging soo much recently. Almost unusable."
+          },
+          {
+            "store": "apple_app_store",
+            "rating": 1,
+            "version": "2026.47.0",
+            "publishedAt": "2026-11-25T20:44:47-07:00",
+            "quote": "Crash on startup — The app is crashing immediately on startup and the website doesn’t have live support."
+          },
+          {
+            "store": "apple_app_store",
+            "rating": 1,
+            "version": "2026.47.0",
+            "publishedAt": "2026-11-25T10:03:00-07:00",
+            "quote": "Laggy freezing and crashing — After one of the recent updates, I can hardly use this anymore on my iPhone. It’s so laggy that it freezes up and constantly is crashing. I’ll be in the middle of a trade"
+          }
+        ],
+        "switchQuotes": [
+          {
+            "fromApp": "Robinhood",
+            "fromSlug": "robinhood",
+            "fromSector": "fintech_crypto",
+            "toCompetitor": "Charles Schwab",
+            "store": "apple_app_store",
+            "rating": 1,
+            "appVersion": "2026.47.0",
+            "publishedAt": "2026-11-24T18:52:13-07:00",
+            "quote": "…doesn’t offer tax lot selection or Lowest Cost/LIFO in Roth IRAs (only taxable accounts). This makes it hard to trade when need use. Until they add it for IRAs, I’m moving to Schwab/Thinkorswim where it works."
+          },
+          {
+            "fromApp": "Robinhood",
+            "fromSlug": "robinhood",
+            "fromSector": "fintech_crypto",
+            "toCompetitor": "Webull",
+            "store": "google_play",
+            "rating": 1,
+            "appVersion": "2026.47.2",
+            "publishedAt": "2026-12-01T16:27:50.000Z",
+            "quote": "…recovering, app has bugs portfolio transfer error, weekly deposit frequency not recognizing weekly set for cash $ promo, just poorly QA'd features, adding to AI agent bug - switched to WeBull app which worked"
+          },
+          {
+            "fromApp": "Robinhood",
+            "fromSlug": "robinhood",
+            "fromSector": "fintech_crypto",
+            "toCompetitor": "Charles Schwab",
+            "store": "google_play",
+            "rating": 1,
+            "appVersion": "2026.46.4",
+            "publishedAt": "2026-11-25T16:17:28.000Z",
+            "quote": "…accounts). This makes it hard to trade the way I need to. Until they add it for IRAs, I’m moving to Schwab/Thinkorswim where it works. Even though IRAs have no tax impact, defaulting to FIFO still limits tradin…"
+          }
+        ]
+      },
+      "auditedAtUtc": "2026-12-06T02:45:51.098Z"
+    },
+    {
+      "slug": "coinbase",
+      "appName": "Coinbase",
+      "sector": "fintech_crypto",
+      "featuredTeaser": true,
+      "appleId": "886427730",
+      "googleId": "com.coinbase.android",
+      "iosMeta": {
+        "storeRating": 4.68,
+        "ratingsCount": 1798142,
+        "currentVersion": "14.46.27"
+      },
+      "sampleCounts": {
+        "totalLowStarAnalyzed": 90,
+        "iosLowStarCount": 45,
+        "googlePlayLowStarCount": 45,
+        "oneStarCount": 73,
+        "twoStarCount": 17
+      },
+      "churnSignals": {
+        "churnUrgencyScore": 47,
+        "explicitCancelUninstallCount": 7,
+        "explicitCancelUninstallPct": 7.8,
+        "competitorSwitchQuotesCount": 0,
+        "topPainCategory": "billing_subscription",
+        "topPainPct": 25.6,
+        "painCounts": {
+          "billing_subscription": 23,
+          "crash_freeze": 7,
+          "login_auth": 9,
+          "ads_paywall": 0,
+          "ai_quality_limits": 1,
+          "slow_performance": 6,
+          "sync_data_loss": 1,
+          "customer_support": 19,
+          "ui_ux": 8,
+          "audio_voice": 1,
+          "feature_request": 1
+        },
+        "painSharePct": {
+          "billing_subscription": 25.6,
+          "crash_freeze": 7.8,
+          "login_auth": 10,
+          "ads_paywall": 0,
+          "ai_quality_limits": 1.1,
+          "slow_performance": 6.7,
+          "sync_data_loss": 1.1,
+          "customer_support": 21.1,
+          "ui_ux": 8.9,
+          "audio_voice": 1.1,
+          "feature_request": 1.1
+        },
+        "topRegressingVersion": {
+          "store": "google_play",
+          "version": "14.44.17",
+          "lowStarCount": 22,
+          "crashCount": 3
+        }
+      },
+      "verbatimProof": {
+        "billingLeaks": [
+          {
+            "store": "apple_app_store",
+            "rating": 1,
+            "version": "12.40.5",
+            "publishedAt": "2024-10-21T19:53:25-07:00",
+            "quote": "Used for years but has gone to crap — I use Coinbase for about three years and was happy with their service until halfway through this year. I don’t know what has changed with it. They’ve just got eno"
+          },
+          {
+            "store": "apple_app_store",
+            "rating": 1,
+            "version": "14.24.32",
+            "publishedAt": "2026-06-28T12:08:40-07:00",
+            "quote": "Terrible experience — I created my account a few weeks ago and deposited money to buy crypto and stake it. I did try MANY times to verify my staking account but it wouldnt verify saying my info wasnt "
+          },
+          {
+            "store": "apple_app_store",
+            "rating": 2,
+            "version": "12.29.5",
+            "publishedAt": "2024-08-12T03:46:13-07:00",
+            "quote": "mediocre interface, non-competitive fees, and really BAD Lightning — The fact that toggling a switch to the (free) Advanced Trader mode will cut your fees significantly reveals how confusing the Coinb"
+          }
+        ],
+        "crashReports": [
+          {
+            "store": "apple_app_store",
+            "rating": 1,
+            "version": "3.0.9",
+            "publishedAt": "2017-12-05T21:53:48-07:00",
+            "quote": "Biggest scam of a company... — Below is what I use to think of this company, but after connecting my bank account with them and entrusting them with a considerable amount of my income and alt-coins, t"
+          },
+          {
+            "store": "apple_app_store",
+            "rating": 1,
+            "version": "12.27.4",
+            "publishedAt": "2024-07-28T13:07:17-07:00",
+            "quote": "This service is a joke — Was trying to sign up just now, and it would tell me that my number is used on a different account. Yeah, I’ve had signed up many years ago when this service came out just to "
+          },
+          {
+            "store": "apple_app_store",
+            "rating": 1,
+            "version": "3.1.15",
+            "publishedAt": "2018-08-16T20:13:27-07:00",
+            "quote": "Decent but deceptive — All very fast and professional, right up until you try to cut your losses. Bought bitcoin with the intention of selling it a few days later for a (tiny) profit as more of an exp"
+          }
+        ],
+        "switchQuotes": []
+      },
+      "auditedAtUtc": "2026-12-06T02:45:51.412Z"
+    },
+    {
+      "slug": "phantom",
+      "appName": "Phantom",
+      "sector": "fintech_crypto",
+      "featuredTeaser": true,
+      "appleId": "1598432977",
+      "googleId": "app.phantom",
+      "iosMeta": {
+        "storeRating": 4.78,
+        "ratingsCount": 64332,
+        "currentVersion": "26.44.0"
+      },
+      "sampleCounts": {
+        "totalLowStarAnalyzed": 90,
+        "iosLowStarCount": 45,
+        "googlePlayLowStarCount": 45,
+        "oneStarCount": 69,
+        "twoStarCount": 21
+      },
+      "churnSignals": {
+        "churnUrgencyScore": 24,
+        "explicitCancelUninstallCount": 1,
+        "explicitCancelUninstallPct": 1.1,
+        "competitorSwitchQuotesCount": 1,
+        "topPainCategory": "billing_subscription",
+        "topPainPct": 11.1,
+        "painCounts": {
+          "billing_subscription": 10,
+          "crash_freeze": 1,
+          "login_auth": 4,
+          "ads_paywall": 0,
+          "ai_quality_limits": 0,
+          "slow_performance": 4,
+          "sync_data_loss": 3,
+          "customer_support": 1,
+          "ui_ux": 10,
+          "audio_voice": 0,
+          "feature_request": 1
+        },
+        "painSharePct": {
+          "billing_subscription": 11.1,
+          "crash_freeze": 1.1,
+          "login_auth": 4.4,
+          "ads_paywall": 0,
+          "ai_quality_limits": 0,
+          "slow_performance": 4.4,
+          "sync_data_loss": 3.3,
+          "customer_support": 1.1,
+          "ui_ux": 11.1,
+          "audio_voice": 0,
+          "feature_request": 1.1
+        },
+        "topRegressingVersion": {
+          "store": "apple_app_store",
+          "version": "26.26.0",
+          "lowStarCount": 7,
+          "crashCount": 0
+        }
+      },
+      "verbatimProof": {
+        "billingLeaks": [
+          {
+            "store": "apple_app_store",
+            "rating": 1,
+            "version": "26.38.1",
+            "publishedAt": "2026-11-08T07:58:24-07:00",
+            "quote": "Cash deposit problems — this is the second time i have an issue with depositing cash vja stripe on my phantom wallet, for some reason i made a purchase (charged through bank, processed through stripe)"
+          },
+          {
+            "store": "apple_app_store",
+            "rating": 1,
+            "version": "26.34.0",
+            "publishedAt": "2026-10-25T23:36:09-07:00",
+            "quote": "Does not tender to Fidelity — This app took my money when J transferred to Fidelity account. It's a scam"
+          },
+          {
+            "store": "apple_app_store",
+            "rating": 1,
+            "version": "25.30.0",
+            "publishedAt": "2026-09-23T05:59:48-07:00",
+            "quote": "need ios 16+ to update — what a scam"
+          }
+        ],
+        "crashReports": [
+          {
+            "store": "apple_app_store",
+            "rating": 1,
+            "version": "26.38.1",
+            "publishedAt": "2026-11-08T18:05:49-07:00",
+            "quote": "“User” Interface is Ironicallt Unusable — The constant updates to the UI have made the app unusable. The app needs a major roll back, including going back to the four icons along the bottom which incl"
+          }
+        ],
+        "switchQuotes": [
+          {
+            "fromApp": "Phantom",
+            "fromSlug": "phantom",
+            "fromSector": "fintech_crypto",
+            "toCompetitor": "MetaMask",
+            "store": "apple_app_store",
+            "rating": 1,
+            "appVersion": "26.34.0",
+            "publishedAt": "2026-10-21T07:02:40-07:00",
+            "quote": "Randomly locks funds About once a week I can never get my funds out. I can’t swap due to “low liquidity” in the ethereum market 😭 coinbase and metamask is way better"
+          }
+        ]
+      },
+      "auditedAtUtc": "2026-12-06T02:45:51.360Z"
+    },
+    {
+      "slug": "metamask",
+      "appName": "MetaMask",
+      "sector": "fintech_crypto",
+      "featuredTeaser": true,
+      "appleId": "1438144202",
+      "googleId": "io.metamask",
+      "iosMeta": {
+        "storeRating": 4.74,
+        "ratingsCount": 76962,
+        "currentVersion": "8.22.0"
+      },
+      "sampleCounts": {
+        "totalLowStarAnalyzed": 90,
+        "iosLowStarCount": 45,
+        "googlePlayLowStarCount": 45,
+        "oneStarCount": 69,
+        "twoStarCount": 21
+      },
+      "churnSignals": {
+        "churnUrgencyScore": 22,
+        "explicitCancelUninstallCount": 1,
+        "explicitCancelUninstallPct": 1.1,
+        "competitorSwitchQuotesCount": 0,
+        "topPainCategory": "login_auth",
+        "topPainPct": 12.2,
+        "painCounts": {
+          "billing_subscription": 6,
+          "crash_freeze": 5,
+          "login_auth": 11,
+          "ads_paywall": 0,
+          "ai_quality_limits": 0,
+          "slow_performance": 2,
+          "sync_data_loss": 1,
+          "customer_support": 0,
+          "ui_ux": 4,
+          "audio_voice": 0,
+          "feature_request": 1
+        },
+        "painSharePct": {
+          "billing_subscription": 6.7,
+          "crash_freeze": 5.6,
+          "login_auth": 12.2,
+          "ads_paywall": 0,
+          "ai_quality_limits": 0,
+          "slow_performance": 2.2,
+          "sync_data_loss": 1.1,
+          "customer_support": 0,
+          "ui_ux": 4.4,
+          "audio_voice": 0,
+          "feature_request": 1.1
+        },
+        "topRegressingVersion": {
+          "store": "google_play",
+          "version": "8.18.0",
+          "lowStarCount": 9,
+          "crashCount": 1
+        }
+      },
+      "verbatimProof": {
+        "billingLeaks": [
+          {
+            "store": "apple_app_store",
+            "rating": 1,
+            "version": "8.22.0",
+            "publishedAt": "2026-12-03T12:34:31-07:00",
+            "quote": "Pulsechain — Their Fears call it a scam but it’s the first blockchain to defeat the SEC"
+          },
+          {
+            "store": "apple_app_store",
+            "rating": 1,
+            "version": "8.12.0",
+            "publishedAt": "2026-09-25T22:07:27-07:00",
+            "quote": "hideen fee — Misleading gas fee estimation! The app shows one gas fee amount on the confirmation screen, but actually deducts a significantly higher amount from my wallet after the transaction goes th"
+          },
+          {
+            "store": "apple_app_store",
+            "rating": 1,
+            "version": "8.2.0",
+            "publishedAt": "2026-07-14T14:51:09-07:00",
+            "quote": "Have I ever — Never have I been able to use digital currency it’s all a scam"
+          }
+        ],
+        "crashReports": [
+          {
+            "store": "apple_app_store",
+            "rating": 1,
+            "version": "8.7.0",
+            "publishedAt": "2026-08-20T20:14:11-07:00",
+            "quote": "Always freeze — Can't do anything after launch the app, for at least halt minutes"
+          },
+          {
+            "store": "apple_app_store",
+            "rating": 1,
+            "version": "7.74.0",
+            "publishedAt": "2026-05-02T12:47:28-07:00",
+            "quote": "latest update break everything — Now I can’t connect web3 or sign everything(connection error), plus the app just froze quite a while on opening"
+          },
+          {
+            "store": "apple_app_store",
+            "rating": 1,
+            "version": "7.69.0",
+            "publishedAt": "2026-03-17T13:21:37-07:00",
+            "quote": "Keeps crashing now — App keeps crashing a second after opening following this latest patch. Please fix."
+          }
+        ],
+        "switchQuotes": []
+      },
+      "auditedAtUtc": "2026-12-06T02:45:51.263Z"
+    }
+  ]
+}

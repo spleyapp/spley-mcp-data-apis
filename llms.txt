@@ -5,10 +5,12 @@
 ## Live MCP & Automation Repos
 - [Spley MCP Data APIs (GitHub)](https://github.com/spleyapp/spley-mcp-data-apis): Local zero-key stdio MCP server + Apify remote Streamable HTTP connector (`io.github.spleyapp/spley-mcp-data-apis`)
 - [Glama MCP Connector](https://glama.ai/mcp/connectors/io.github.spleyapp/spley-mcp-data-apis): Verified connector schemas and health score
-- [n8n AI Data Workflows (GitHub)](https://github.com/spleyapp/n8n-ai-data-workflows): 12 verified n8n Code v2 automation templates
+- [n8n AI Data Workflows (GitHub)](https://github.com/spleyapp/n8n-ai-data-workflows): 16 verified n8n Code v2 automation templates
 - [Spley x402 Data API (GitHub)](https://github.com/spleyapp/spley-x402-data-api): Self-hostable HTTP 402 Solana/Base USDC API gateway (Cloudflare Workers, Deno, Docker)
 
 ## Free Verified B2B Dataset Samples (Dec 2026)
+- [Unified B2B Data Storefront (All 5 Products)](https://spleyapp.github.io/spley-mcp-data-apis/datasets/): Browse all 5 verified empirical B2B intelligence products (3,697 live records) with free samples and 14 Direct-USDC SKUs
+- [ChurnPulse AI Dual-Store App Churn & Switch-Intent Intelligence](https://spleyapp.github.io/spley-mcp-data-apis/datasets/churnpulse/): 36 AI/SaaS/Fintech apps, 3,240 live 1-2 star iOS & Google Play reviews, 19 verbatim App -> Rival switch quotes (free 12-app sample)
 - [PQC-Radar Top-105 Enterprise Scorecard](https://spleyapp.github.io/spley-mcp-data-apis/datasets/pqc-radar/): Live Node 24 TLS ML-KEM, P-256 cert & DNSSEC Alg 13 audit (free 20-domain sample)
 - [SponsorGraph AI Q4 2026 B2B YouTube Database](https://spleyapp.github.io/spley-mcp-data-apis/datasets/sponsorgraph/): 109 active B2B Tech/AI channels, 54/109 MX-verified contacts/portals, 69 active sponsors (free 25-creator sample)
 - [Agentic-GEO & DESIGN.md Readiness Index](https://spleyapp.github.io/spley-mcp-data-apis/datasets/agentic-geo/): 101 global brands robots.txt AI-crawler matrix, /llms.txt & live DESIGN.md tokens (free 15-brand sample + 5 DESIGN.md sheets)
@@ -16,4 +18,4 @@
 - [AgentGuard Live MCP & x402 Supply-Chain Security Benchmark](https://spleyapp.github.io/spley-mcp-data-apis/datasets/agentguard/): 106 live PayAI x402 & Official MCP Registry endpoints with deterministic CLEAR/HOLD/ABORT verdicts (free 20-item sample)
 
 ## Direct Zero-KYC USDC Checkout (0% Platform Fee)
-- [Browser-Native Direct-USDC Checkout](https://spleyapp.github.io/spley-mcp-data-apis/pay/): 12 B2B SKUs ($79-$500 USDC on Base, Arbitrum, Polygon, Solana) with live client-side RPC verification
+- [Browser-Native Direct-USDC Checkout](https://spleyapp.github.io/spley-mcp-data-apis/pay/): 14 B2B SKUs ($79-$500 USDC on Base, Arbitrum, Polygon, Solana) with live client-side RPC verification
