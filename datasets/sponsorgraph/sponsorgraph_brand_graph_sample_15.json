@@ -1,0 +1,814 @@
+{
+  "product": "SponsorGraph AI — Free Public Sample (Top 15 Active B2B Tech YouTube Sponsor Brands)",
+  "publisher": "SpleyLabs",
+  "tier": "free_public_sample",
+  "generatedAtUtc": "2026-12-06T02:19:57.011Z",
+  "fullGraphBrandsCount": 69,
+  "sampleCount": 15,
+  "brands": [
+    {
+      "brand": "Hostinger",
+      "domain": "hostinger.com",
+      "category": "hosting_cloud",
+      "creatorsSponsoredCount": 11,
+      "totalSponsoredVideosDetected": 32,
+      "combinedCreatorSubscribers": 15091500,
+      "combinedMedianVideoReach": 2794183,
+      "latestSponsoredDate": "2026-12-05T14:10:40+00:00",
+      "verticalsTargeted": [
+        "cloud_devops_security",
+        "ai_llms_research",
+        "devtools_engineering",
+        "ai_agents_automation"
+      ],
+      "promoCodesObserved": [
+        "WESROTH",
+        "AIFOUNDATIONS",
+        "FIRESHIP",
+        "DAVEVPS",
+        "DAVID",
+        "MERVINPRAISON"
+      ],
+      "creators": [
+        {
+          "channelId": "UCsBjURrPoezykLs9EqgamOA",
+          "channelName": "Fireship",
+          "handle": "@Fireship",
+          "primaryVertical": "ai_llms_research",
+          "subscribers": 4350000,
+          "medianLongFormViews": 1972098,
+          "occurrencesInRecentVideos": 1,
+          "latestSponsoredDate": "2026-11-27T16:08:25+00:00",
+          "promoCode": "FIRESHIP",
+          "sponsorUrl": "https://hostinger.com/fireship",
+          "evidenceVideoUrl": "https://www.youtube.com/watch?v=sPGzM3ktJVE",
+          "evidenceSnippet": "Get 67% off VPS hosting with Hostinger's Black Friday sale. Use code FIRESHIP for an extra discount - https://hostinger.com/fireship"
+        },
+        {
+          "channelId": "UC9x0AN7BWHpCDHSm9NiJFJQ",
+          "channelName": "NetworkChuck",
+          "handle": "@NetworkChuck",
+          "primaryVertical": "cloud_devops_security",
+          "subscribers": 5490000,
+          "medianLongFormViews": 351802,
+          "occurrencesInRecentVideos": 2,
+          "latestSponsoredDate": "2026-11-28T00:26:16+00:00",
+          "promoCode": null,
+          "sponsorUrl": null,
+          "evidenceVideoUrl": "https://www.youtube.com/watch?v=_rUMZwo_bY0",
+          "evidenceSnippet": "**Sponsored by Hostinger"
+        },
+        {
+          "channelId": "UCqcbQf6yw5KzRoDDcZ_wBSw",
+          "channelName": "Wes Roth",
+          "handle": "@WesRoth",
+          "primaryVertical": "ai_llms_research",
+          "subscribers": 337000,
+          "medianLongFormViews": 177195,
+          "occurrencesInRecentVideos": 1,
+          "latestSponsoredDate": "2026-11-21T10:02:45+00:00",
+          "promoCode": "WESROTH",
+          "sponsorUrl": "https://www.hostinger.com/wesrothvps",
+          "evidenceVideoUrl": "https://www.youtube.com/watch?v=AxQE_ash8b8",
+          "evidenceSnippet": "Build and run your own AI projects on Hostinger: https://www.hostinger.com/wesrothvps"
+        },
+        {
+          "channelId": "UCWQaM7SpSECp9FELz-cHzuQ",
+          "channelName": "Dreams of Code",
+          "handle": "@dreamsofcode",
+          "primaryVertical": "devtools_engineering",
+          "subscribers": 211000,
+          "medianLongFormViews": 90176,
+          "occurrencesInRecentVideos": 5,
+          "latestSponsoredDate": "2026-11-03T16:00:25+00:00",
+          "promoCode": null,
+          "sponsorUrl": "https://hostinger.com/dreamsofcode",
+          "evidenceVideoUrl": "https://www.youtube.com/watch?v=zCzQ88aXV4g",
+          "evidenceSnippet": "To get your own VPS instance running NixOS, then head on over to https://hostinger.com/dreamsofcode and use DREAMSOFCODE to save 10% off."
+        },
+        {
+          "channelId": "UCPGrgwfbkjTIgPoOh2q1BAg",
+          "channelName": "David Ondrej",
+          "handle": "@DavidOndrej",
+          "primaryVertical": "ai_agents_automation",
+          "subscribers": 428000,
+          "medianLongFormViews": 59159,
+          "occurrencesInRecentVideos": 1,
+          "latestSponsoredDate": "2026-11-25T23:15:09+00:00",
+          "promoCode": "DAVID",
+          "sponsorUrl": "https://hostinger.com/davidondrej",
+          "evidenceVideoUrl": "https://www.youtube.com/watch?v=6kadyV1GkcE",
+          "evidenceSnippet": "Get Your Own VPS: https://hostinger.com/davidondrej"
+        },
+        {
+          "channelId": "UC2ojq-nuP8ceeHqiroeKhBA",
+          "channelName": "Nate Herk | AI Automation",
+          "handle": "@nateherk",
+          "primaryVertical": "ai_llms_research",
+          "subscribers": 1160000,
+          "medianLongFormViews": 42648,
+          "occurrencesInRecentVideos": 7,
+          "latestSponsoredDate": "2026-12-05T14:10:40+00:00",
+          "promoCode": null,
+          "sponsorUrl": "https://www.hostinger.com/vps/claude-code-hosting",
+          "evidenceVideoUrl": "https://www.youtube.com/watch?v=M7DZS0WnrGA",
+          "evidenceSnippet": "Code NATEHERK for 10% off VPS (annual plan): https://www.hostinger.com/vps/claude-code-hosting"
+        },
+        {
+          "channelId": "UC4JX40jDee_tINbkjycV4Sg",
+          "channelName": "Tech With Tim",
+          "handle": "@TechWithTim",
+          "primaryVertical": "devtools_engineering",
+          "subscribers": 2130000,
+          "medianLongFormViews": 42268,
+          "occurrencesInRecentVideos": 6,
+          "latestSponsoredDate": "2026-12-04T20:00:07+00:00",
+          "promoCode": null,
+          "sponsorUrl": "https://www.hostinger.com/techwithtim",
+          "evidenceVideoUrl": "https://www.youtube.com/watch?v=KaHryxOAMzY",
+          "evidenceSnippet": "Openclaw setup: https://www.hostinger.com/techwithtim"
+        },
+        {
+          "channelId": "UCn8ujwUInbJkBhffxqAPBVQ",
+          "channelName": "Dave Ebbelaar",
+          "handle": "@daveebbelaar",
+          "primaryVertical": "devtools_engineering",
+          "subscribers": 313000,
+          "medianLongFormViews": 22662,
+          "occurrencesInRecentVideos": 2,
+          "latestSponsoredDate": "2026-10-30T17:13:44+00:00",
+          "promoCode": "DAVEVPS",
+          "sponsorUrl": "https://hostinger.com/davevps",
+          "evidenceVideoUrl": "https://www.youtube.com/watch?v=XzjSx7u9mGw",
+          "evidenceSnippet": "💻 Grab the Hostinger Black Friday Deal: https://hostinger.com/davevps"
+        },
+        {
+          "channelId": "UCWZwfV3ICOt3uEPpW6hYK4g",
+          "channelName": "AI Foundations",
+          "handle": "@ai-foundations",
+          "primaryVertical": "ai_llms_research",
+          "subscribers": 377000,
+          "medianLongFormViews": 20697,
+          "occurrencesInRecentVideos": 4,
+          "latestSponsoredDate": "2026-11-28T18:25:59+00:00",
+          "promoCode": "AIFOUNDATIONS",
+          "sponsorUrl": "https://hostinger.com/aifoundations",
+          "evidenceVideoUrl": "https://www.youtube.com/watch?v=MJRxwfBTShg",
+          "evidenceSnippet": "Keep your AI agent online 24/7 with Hostinger: https://hostinger.com/aifoundations"
+        },
+        {
+          "channelId": "UCCZDt7MuC3Hzs6IH4xODLBw",
+          "channelName": "NahamSec",
+          "handle": "@NahamSec",
+          "primaryVertical": "ai_agents_automation",
+          "subscribers": 213000,
+          "medianLongFormViews": 14153,
+          "occurrencesInRecentVideos": 2,
+          "latestSponsoredDate": "2026-10-26T12:45:31+00:00",
+          "promoCode": null,
+          "sponsorUrl": "https://hostinger.com/nahamsecvps",
+          "evidenceVideoUrl": "https://www.youtube.com/watch?v=CRkFArW5jAI",
+          "evidenceSnippet": "Get your own server with 10% OFF using my code NAHAMSEC on https://hostinger.com/nahamsecvps"
+        },
+        {
+          "channelId": "UCWTyktbw5JYoSBduu8LsBgQ",
+          "channelName": "Mervin Praison",
+          "handle": "@MervinPraison",
+          "primaryVertical": "ai_llms_research",
+          "subscribers": 82500,
+          "medianLongFormViews": 1325,
+          "occurrencesInRecentVideos": 1,
+          "latestSponsoredDate": "2026-11-26T14:08:06+00:00",
+          "promoCode": "MERVINPRAISON",
+          "sponsorUrl": "https://hostinger.com/MERVINPRAISON",
+          "evidenceVideoUrl": "https://www.youtube.com/watch?v=B0_ZhxbkEoY",
+          "evidenceSnippet": "🎁 Get 10% off Hostinger VPS with code MERVINPRAISON 👉 https://hostinger.com/MERVINPRAISON"
+        }
+      ]
+    },
+    {
+      "brand": "CodeRabbit",
+      "domain": "coderabbit.ai",
+      "category": "ai_devtools",
+      "creatorsSponsoredCount": 4,
+      "totalSponsoredVideosDetected": 4,
+      "combinedCreatorSubscribers": 1483000,
+      "combinedMedianVideoReach": 325262,
+      "latestSponsoredDate": "2026-09-30T14:00:05+00:00",
+      "verticalsTargeted": [
+        "cloud_devops_security",
+        "devtools_engineering"
+      ],
+      "promoCodesObserved": [],
+      "creators": [
+        {
+          "channelId": "UCg6gPGh8HU2U01vaFCAsvmQ",
+          "channelName": "Chris Titus Tech",
+          "handle": "@ChrisTitusTech",
+          "primaryVertical": "cloud_devops_security",
+          "subscribers": 784000,
+          "medianLongFormViews": 192831,
+          "occurrencesInRecentVideos": 1,
+          "latestSponsoredDate": "2026-09-25T11:15:16+00:00",
+          "promoCode": null,
+          "sponsorUrl": null,
+          "evidenceVideoUrl": "https://www.youtube.com/watch?v=-8GmPlhzN9I",
+          "evidenceSnippet": "Thanks to CodeRabbit for sponsoring this video."
+        },
+        {
+          "channelId": "UCWQaM7SpSECp9FELz-cHzuQ",
+          "channelName": "Dreams of Code",
+          "handle": "@dreamsofcode",
+          "primaryVertical": "devtools_engineering",
+          "subscribers": 211000,
+          "medianLongFormViews": 90176,
+          "occurrencesInRecentVideos": 1,
+          "latestSponsoredDate": "2026-08-16T15:00:10+00:00",
+          "promoCode": null,
+          "sponsorUrl": null,
+          "evidenceVideoUrl": "https://www.youtube.com/watch?v=bzYziksDslU",
+          "evidenceSnippet": "A section of this video was sponsored by CodeRabbit."
+        },
+        {
+          "channelId": "UCZNhwA1B5YqiY1nLzmM0ZRg",
+          "channelName": "Christian Lempa",
+          "handle": "@christianlempa",
+          "primaryVertical": "cloud_devops_security",
+          "subscribers": 278000,
+          "medianLongFormViews": 36364,
+          "occurrencesInRecentVideos": 1,
+          "latestSponsoredDate": "2026-09-30T14:00:05+00:00",
+          "promoCode": null,
+          "sponsorUrl": "https://coderabbit.link/ad-christian-lempa-001",
+          "evidenceVideoUrl": "https://www.youtube.com/watch?v=RB9k-S4DfPI",
+          "evidenceSnippet": "Thanks to CodeRabbit for sponsoring this video. CodeRabbit Review helps you work through AI-generated pull requests with Change Stack and in-context review tools: https://coderabbi"
+        },
+        {
+          "channelId": "UC6vRUjYqDuoUsYsku86Lrsw",
+          "channelName": "Jack Herrington",
+          "handle": "@jherr",
+          "primaryVertical": "devtools_engineering",
+          "subscribers": 210000,
+          "medianLongFormViews": 5891,
+          "occurrencesInRecentVideos": 1,
+          "latestSponsoredDate": "2026-05-14T14:12:18+00:00",
+          "promoCode": null,
+          "sponsorUrl": null,
+          "evidenceVideoUrl": "https://www.youtube.com/watch?v=r8Qnbx6jsMg",
+          "evidenceSnippet": "This video is sponsored by Coderabbit. Thank you to them for sponsoring both the channel and TanStack."
+        }
+      ]
+    },
+    {
+      "brand": "Crusoe",
+      "domain": "crusoecloud.com",
+      "category": "ai_infra",
+      "creatorsSponsoredCount": 3,
+      "totalSponsoredVideosDetected": 7,
+      "combinedCreatorSubscribers": 1935000,
+      "combinedMedianVideoReach": 745529,
+      "latestSponsoredDate": "2026-11-24T23:43:18+00:00",
+      "verticalsTargeted": [
+        "ai_llms_research"
+      ],
+      "promoCodesObserved": [],
+      "creators": [
+        {
+          "channelId": "UC2UXDak6o7rBm23k3Vv5dww",
+          "channelName": "Tina Huang",
+          "handle": "@TinaHuang1",
+          "primaryVertical": "ai_llms_research",
+          "subscribers": 1390000,
+          "medianLongFormViews": 606133,
+          "occurrencesInRecentVideos": 2,
+          "latestSponsoredDate": "2026-10-19T12:59:11+00:00",
+          "promoCode": null,
+          "sponsorUrl": "https://console.crusoecloud.com/request-foundry?utm_source=tinahuang&utm_medium=influencer&utm_campaign=mi-su-credits",
+          "evidenceVideoUrl": "https://www.youtube.com/watch?v=mn0agTT8lG8",
+          "evidenceSnippet": "Claim your free $5 on Crusoe Intelligence Foundry today 👉https://console.crusoecloud.com/request-foundry?utm_source=tinahuang&utm_medium=influencer&utm_campaign=mi-su-credits"
+        },
+        {
+          "channelId": "UCgfe2ooZD3VJPB6aJAnuQng",
+          "channelName": "bycloud",
+          "handle": "@bycloudAI",
+          "primaryVertical": "ai_llms_research",
+          "subscribers": 240000,
+          "medianLongFormViews": 123180,
+          "occurrencesInRecentVideos": 3,
+          "latestSponsoredDate": "2026-11-18T17:26:52+00:00",
+          "promoCode": null,
+          "sponsorUrl": "https://console.crusoecloud.com/request-foundry?utm_source=bycloud&utm_medium=influencer&utm_campaign=mi-su-credits",
+          "evidenceVideoUrl": "https://www.youtube.com/watch?v=w-VsGPEivyU",
+          "evidenceSnippet": "Check out Crusoe Intelligence Foundry that made inference & finetuning much easier, with $5 in free credits on sign-up: https://console.crusoecloud.com/request-foundry?utm_source=b"
+        },
+        {
+          "channelId": "UC5Wz4fFacYuON6IKbhSa7Zw",
+          "channelName": "MattVidPro",
+          "handle": "@MattVidPro",
+          "primaryVertical": "ai_llms_research",
+          "subscribers": 305000,
+          "medianLongFormViews": 16216,
+          "occurrencesInRecentVideos": 2,
+          "latestSponsoredDate": "2026-11-24T23:43:18+00:00",
+          "promoCode": null,
+          "sponsorUrl": "https://console.crusoecloud.com/request-foundry?utm_source=mattvidpro&utm_medium=influencer&utm_campaign=mi-su-credits",
+          "evidenceVideoUrl": "https://www.youtube.com/watch?v=xC_TV3yuoSE",
+          "evidenceSnippet": "Thanks to Crusoe for sponsoring. Try Crusoe Intelligence Foundry and get $5 in free credits when you create a new account."
+        }
+      ]
+    },
+    {
+      "brand": "OpenRouter",
+      "domain": "openrouter.ai",
+      "category": "ai_infra",
+      "creatorsSponsoredCount": 3,
+      "totalSponsoredVideosDetected": 3,
+      "combinedCreatorSubscribers": 4961000,
+      "combinedMedianVideoReach": 2011556,
+      "latestSponsoredDate": "2026-11-28T18:25:59+00:00",
+      "verticalsTargeted": [
+        "ai_llms_research",
+        "ai_agents_automation"
+      ],
+      "promoCodesObserved": [],
+      "creators": [
+        {
+          "channelId": "UCsBjURrPoezykLs9EqgamOA",
+          "channelName": "Fireship",
+          "handle": "@Fireship",
+          "primaryVertical": "ai_llms_research",
+          "subscribers": 4350000,
+          "medianLongFormViews": 1972098,
+          "occurrencesInRecentVideos": 1,
+          "latestSponsoredDate": "2026-11-16T20:18:59+00:00",
+          "promoCode": null,
+          "sponsorUrl": "https://openrouter.ai/?utm_source=fireship&utm_medium=video&utm_campaign=2026-11_dev-sponsorships&utm_content=description",
+          "evidenceVideoUrl": "https://www.youtube.com/watch?v=ytmawkPTP24",
+          "evidenceSnippet": "OpenRouter gives you one API for every AI model that routes and governs every request, so your AI is better, faster, and cheaper. Try it free: https://openrouter.ai/?utm_source=fir"
+        },
+        {
+          "channelId": "UCWZwfV3ICOt3uEPpW6hYK4g",
+          "channelName": "AI Foundations",
+          "handle": "@ai-foundations",
+          "primaryVertical": "ai_llms_research",
+          "subscribers": 377000,
+          "medianLongFormViews": 20697,
+          "occurrencesInRecentVideos": 1,
+          "latestSponsoredDate": "2026-11-28T18:25:59+00:00",
+          "promoCode": null,
+          "sponsorUrl": "https://openrouter.ai",
+          "evidenceVideoUrl": "https://www.youtube.com/watch?v=MJRxwfBTShg",
+          "evidenceSnippet": "🧠 OpenRouter, the AI brain for your agent (not sponsored): https://openrouter.ai"
+        },
+        {
+          "channelId": "UCMwVTLZIRRUyyVrkjDpn4pA",
+          "channelName": "Cole Medin",
+          "handle": "@ColeMedin",
+          "primaryVertical": "ai_agents_automation",
+          "subscribers": 234000,
+          "medianLongFormViews": 18761,
+          "occurrencesInRecentVideos": 1,
+          "latestSponsoredDate": "2026-11-19T01:00:01+00:00",
+          "promoCode": null,
+          "sponsorUrl": null,
+          "evidenceVideoUrl": "https://www.youtube.com/watch?v=a90pZ1DSyls",
+          "evidenceSnippet": "This video is sponsored by OpenRouter. Thank you to OpenRouter for partnering on this one!"
+        }
+      ]
+    },
+    {
+      "brand": "WorkOS",
+      "domain": "workos.com",
+      "category": "devtools_infra",
+      "creatorsSponsoredCount": 2,
+      "totalSponsoredVideosDetected": 4,
+      "combinedCreatorSubscribers": 1246000,
+      "combinedMedianVideoReach": 240469,
+      "latestSponsoredDate": "2026-11-29T13:30:28+00:00",
+      "verticalsTargeted": [
+        "ai_llms_research",
+        "devtools_engineering"
+      ],
+      "promoCodesObserved": [],
+      "creators": [
+        {
+          "channelId": "UCbRP3c757lWg9M-U7TyEkXA",
+          "channelName": "Theo - t3․gg",
+          "handle": "@theo",
+          "primaryVertical": "ai_llms_research",
+          "subscribers": 588000,
+          "medianLongFormViews": 238164,
+          "occurrencesInRecentVideos": 2,
+          "latestSponsoredDate": "2026-11-20T15:40:19+00:00",
+          "promoCode": null,
+          "sponsorUrl": "https://soydev.link/workos",
+          "evidenceVideoUrl": "https://www.youtube.com/watch?v=HQlk9RGx2dk",
+          "evidenceSnippet": "Thanks to WorkOS for sponsoring! Check them out here: https://soydev.link/workos"
+        },
+        {
+          "channelId": "UC6t1O76G0jYXOAoYCm153dA",
+          "channelName": "Lenny's Podcast",
+          "handle": "@LennysPodcast",
+          "primaryVertical": "devtools_engineering",
+          "subscribers": 658000,
+          "medianLongFormViews": 123291,
+          "occurrencesInRecentVideos": 2,
+          "latestSponsoredDate": "2026-11-29T13:30:28+00:00",
+          "promoCode": null,
+          "sponsorUrl": "https://workos.com/lenny",
+          "evidenceVideoUrl": "https://www.youtube.com/watch?v=izuAcwXLDso",
+          "evidenceSnippet": "WorkOS—Make your app enterprise-ready, with SSO, SCIM, RBAC, and more: https://workos.com/lenny"
+        }
+      ]
+    },
+    {
+      "brand": "Infisical",
+      "domain": "infisical.com",
+      "category": "security_privacy",
+      "creatorsSponsoredCount": 2,
+      "totalSponsoredVideosDetected": 3,
+      "combinedCreatorSubscribers": 377200,
+      "combinedMedianVideoReach": 43007,
+      "latestSponsoredDate": "2026-11-10T15:00:40+00:00",
+      "verticalsTargeted": [
+        "cloud_devops_security"
+      ],
+      "promoCodesObserved": [],
+      "creators": [
+        {
+          "channelId": "UCZNhwA1B5YqiY1nLzmM0ZRg",
+          "channelName": "Christian Lempa",
+          "handle": "@christianlempa",
+          "primaryVertical": "cloud_devops_security",
+          "subscribers": 278000,
+          "medianLongFormViews": 36364,
+          "occurrencesInRecentVideos": 1,
+          "latestSponsoredDate": "2026-11-10T15:00:40+00:00",
+          "promoCode": null,
+          "sponsorUrl": "https://infisical.com/?utm_source=youtube&utm_medium=paid&utm_campaign=christianlempa",
+          "evidenceVideoUrl": "https://www.youtube.com/watch?v=WFyJ-xyJ58M",
+          "evidenceSnippet": "Thanks to Infisical for sponsoring this video. Get started for free or book a demo: https://infisical.com/?utm_source=youtube&utm_medium=paid&utm_campaign=christianlempa"
+        },
+        {
+          "channelId": "UCfz8x0lVzJpb_dgWm9kPVrw",
+          "channelName": "DevOps & AI Toolkit",
+          "handle": "@DevOpsToolkit",
+          "primaryVertical": "cloud_devops_security",
+          "subscribers": 99200,
+          "medianLongFormViews": 6643,
+          "occurrencesInRecentVideos": 2,
+          "latestSponsoredDate": "2026-09-07T16:00:00+00:00",
+          "promoCode": null,
+          "sponsorUrl": "https://infisical.com/?utm_source=youtube&utm_medium=paid&utm_campaign=devops_toolkit_review_ai_written_code",
+          "evidenceVideoUrl": "https://www.youtube.com/watch?v=LbxQqAuQ4Xk",
+          "evidenceSnippet": "🔗 https://infisical.com/?utm_source=youtube&utm_medium=paid&utm_campaign=devops_toolkit_review_ai_written_code"
+        }
+      ]
+    },
+    {
+      "brand": "ThreatLocker",
+      "domain": "threatlocker.com",
+      "category": "security_privacy",
+      "creatorsSponsoredCount": 2,
+      "totalSponsoredVideosDetected": 2,
+      "combinedCreatorSubscribers": 8620000,
+      "combinedMedianVideoReach": 500885,
+      "latestSponsoredDate": "2026-11-20T17:25:28+00:00",
+      "verticalsTargeted": [
+        "cloud_devops_security"
+      ],
+      "promoCodesObserved": [],
+      "creators": [
+        {
+          "channelId": "UC9x0AN7BWHpCDHSm9NiJFJQ",
+          "channelName": "NetworkChuck",
+          "handle": "@NetworkChuck",
+          "primaryVertical": "cloud_devops_security",
+          "subscribers": 5490000,
+          "medianLongFormViews": 351802,
+          "occurrencesInRecentVideos": 1,
+          "latestSponsoredDate": "2026-11-20T17:25:28+00:00",
+          "promoCode": null,
+          "sponsorUrl": null,
+          "evidenceVideoUrl": "https://www.youtube.com/watch?v=mU8WKII1gpk",
+          "evidenceSnippet": "**Sponsored by ThreatLocker, Coveron and Bitdefender"
+        },
+        {
+          "channelId": "UCP7WmQ_U4GB3K51Od9QvM0w",
+          "channelName": "David Bombal",
+          "handle": "@davidbombal",
+          "primaryVertical": "cloud_devops_security",
+          "subscribers": 3130000,
+          "medianLongFormViews": 149083,
+          "occurrencesInRecentVideos": 1,
+          "latestSponsoredDate": "2026-10-23T14:00:20+00:00",
+          "promoCode": null,
+          "sponsorUrl": "https://www.threatlocker.com/davidbombal",
+          "evidenceVideoUrl": "https://www.youtube.com/watch?v=KU2UONdNl1Y",
+          "evidenceSnippet": "Big thanks to ThreatLocker for sponsoring my trip to Black Hat USA 2026 and also for sponsoring this video. To start your free trial with ThreatLocker please use the following link"
+        }
+      ]
+    },
+    {
+      "brand": "Proton VPN",
+      "domain": "protonvpn.com",
+      "category": "security_privacy",
+      "creatorsSponsoredCount": 2,
+      "totalSponsoredVideosDetected": 2,
+      "combinedCreatorSubscribers": 3408000,
+      "combinedMedianVideoReach": 185447,
+      "latestSponsoredDate": "2026-12-01T15:00:25+00:00",
+      "verticalsTargeted": [
+        "cloud_devops_security"
+      ],
+      "promoCodesObserved": [],
+      "creators": [
+        {
+          "channelId": "UCP7WmQ_U4GB3K51Od9QvM0w",
+          "channelName": "David Bombal",
+          "handle": "@davidbombal",
+          "primaryVertical": "cloud_devops_security",
+          "subscribers": 3130000,
+          "medianLongFormViews": 149083,
+          "occurrencesInRecentVideos": 1,
+          "latestSponsoredDate": "2026-11-08T15:00:14+00:00",
+          "promoCode": null,
+          "sponsorUrl": "https://protonvpn.com/davidbombal",
+          "evidenceVideoUrl": "https://www.youtube.com/watch?v=o_19eye8L9o",
+          "evidenceSnippet": "Big thanks to Proton VPN for sponsoring this video. To get a 75% discount on Proton VPN this Black Friday month, please use the following link: https://protonvpn.com/davidbombal"
+        },
+        {
+          "channelId": "UCZNhwA1B5YqiY1nLzmM0ZRg",
+          "channelName": "Christian Lempa",
+          "handle": "@christianlempa",
+          "primaryVertical": "cloud_devops_security",
+          "subscribers": 278000,
+          "medianLongFormViews": 36364,
+          "occurrencesInRecentVideos": 1,
+          "latestSponsoredDate": "2026-12-01T15:00:25+00:00",
+          "promoCode": null,
+          "sponsorUrl": "https://protonvpn.com/christianlempa",
+          "evidenceVideoUrl": "https://www.youtube.com/watch?v=Yj8T5V5uKTI",
+          "evidenceSnippet": "Thanks to Proton VPN for sponsoring this video! Get up to 70% off at https://protonvpn.com/christianlempa - with a 30-day money-back guarantee."
+        }
+      ]
+    },
+    {
+      "brand": "Tailscale",
+      "domain": "tailscale.com",
+      "category": "devtools_infra",
+      "creatorsSponsoredCount": 2,
+      "totalSponsoredVideosDetected": 2,
+      "combinedCreatorSubscribers": 1721000,
+      "combinedMedianVideoReach": 181419,
+      "latestSponsoredDate": "2026-09-02T14:07:08+00:00",
+      "verticalsTargeted": [
+        "devtools_engineering",
+        "cloud_devops_security"
+      ],
+      "promoCodesObserved": [
+        "DREAMSOFCODE",
+        "NANA"
+      ],
+      "creators": [
+        {
+          "channelId": "UCdngmbVKX1Tgre699-XLlUA",
+          "channelName": "TechWorld with Nana",
+          "handle": "@TechWorldwithNana",
+          "primaryVertical": "cloud_devops_security",
+          "subscribers": 1510000,
+          "medianLongFormViews": 91243,
+          "occurrencesInRecentVideos": 1,
+          "latestSponsoredDate": "2026-09-02T14:07:08+00:00",
+          "promoCode": "NANA",
+          "sponsorUrl": "https://tailscale.com/techworldwithnana",
+          "evidenceVideoUrl": "https://www.youtube.com/watch?v=oblaHqULUHk",
+          "evidenceSnippet": "👉 When you start building real DevOps projects, one of the first practical challenges is securely connecting your infrastructure. Tailscale makes this embarrassingly simple — no o"
+        },
+        {
+          "channelId": "UCWQaM7SpSECp9FELz-cHzuQ",
+          "channelName": "Dreams of Code",
+          "handle": "@dreamsofcode",
+          "primaryVertical": "devtools_engineering",
+          "subscribers": 211000,
+          "medianLongFormViews": 90176,
+          "occurrencesInRecentVideos": 1,
+          "latestSponsoredDate": "2026-05-19T15:00:44+00:00",
+          "promoCode": "DREAMSOFCODE",
+          "sponsorUrl": "https://tailscale.com/dreamsofcode",
+          "evidenceVideoUrl": "https://www.youtube.com/watch?v=WkpEuogh3OY",
+          "evidenceSnippet": "Get started for free at https://tailscale.com/dreamsofcode - the personal plan is always free. And if you want to bring Tailscale to work, use code DREAMSOFCODE for 3 free months o"
+        }
+      ]
+    },
+    {
+      "brand": "Runway",
+      "domain": "runwayml.com",
+      "category": "ai_saas",
+      "creatorsSponsoredCount": 2,
+      "totalSponsoredVideosDetected": 2,
+      "combinedCreatorSubscribers": 1845000,
+      "combinedMedianVideoReach": 53850,
+      "latestSponsoredDate": "2026-11-16T11:33:04+00:00",
+      "verticalsTargeted": [
+        "ai_llms_research"
+      ],
+      "promoCodesObserved": [],
+      "creators": [
+        {
+          "channelId": "UCNU_lfiiWBdtULKOw6X0Dig",
+          "channelName": "Krish Naik",
+          "handle": "@krishnaik06",
+          "primaryVertical": "ai_llms_research",
+          "subscribers": 1540000,
+          "medianLongFormViews": 37634,
+          "occurrencesInRecentVideos": 1,
+          "latestSponsoredDate": "2026-11-16T11:33:04+00:00",
+          "promoCode": null,
+          "sponsorUrl": "https://app.runwayml.com/?utm_source=tiktok&utm_medium=influencer&utm_campaign=runway_sept&utm_content=krishnaik06",
+          "evidenceVideoUrl": "https://www.youtube.com/watch?v=XVOzK_CaoD4",
+          "evidenceSnippet": "Try out Runway now and get 50% discount:-https://app.runwayml.com/?utm_source=tiktok&utm_medium=influencer&utm_campaign=runway_sept&utm_content=krishnaik06"
+        },
+        {
+          "channelId": "UC5Wz4fFacYuON6IKbhSa7Zw",
+          "channelName": "MattVidPro",
+          "handle": "@MattVidPro",
+          "primaryVertical": "ai_llms_research",
+          "subscribers": 305000,
+          "medianLongFormViews": 16216,
+          "occurrencesInRecentVideos": 1,
+          "latestSponsoredDate": "2026-10-08T22:08:36+00:00",
+          "promoCode": null,
+          "sponsorUrl": "https://app.runwayml.com/?utm_source=youtube&utm_medium=sponsored&utm_campaign=ai-influencer&utm_content=MattVidPro",
+          "evidenceVideoUrl": "https://www.youtube.com/watch?v=COgSlYOwEaI",
+          "evidenceSnippet": "A lot of you asked how I make my over-the-top AI intros, so here's the entire process, start to finish. Today's video is sponsored by Runway! Try making your own intro today: https"
+        }
+      ]
+    },
+    {
+      "brand": "MongoDB",
+      "domain": "mongodb.com",
+      "category": "devtools_infra",
+      "creatorsSponsoredCount": 2,
+      "totalSponsoredVideosDetected": 2,
+      "combinedCreatorSubscribers": 444000,
+      "combinedMedianVideoReach": 24652,
+      "latestSponsoredDate": "2026-11-20T15:14:53+00:00",
+      "verticalsTargeted": [
+        "devtools_engineering",
+        "ai_agents_automation"
+      ],
+      "promoCodesObserved": [],
+      "creators": [
+        {
+          "channelId": "UCMwVTLZIRRUyyVrkjDpn4pA",
+          "channelName": "Cole Medin",
+          "handle": "@ColeMedin",
+          "primaryVertical": "ai_agents_automation",
+          "subscribers": 234000,
+          "medianLongFormViews": 18761,
+          "occurrencesInRecentVideos": 1,
+          "latestSponsoredDate": "2026-11-20T15:14:53+00:00",
+          "promoCode": null,
+          "sponsorUrl": null,
+          "evidenceVideoUrl": "https://www.youtube.com/watch?v=k87Iqft91j8",
+          "evidenceSnippet": "This video is sponsored by MongoDB. Thank you to MongoDB for partnering on this one!"
+        },
+        {
+          "channelId": "UC6vRUjYqDuoUsYsku86Lrsw",
+          "channelName": "Jack Herrington",
+          "handle": "@jherr",
+          "primaryVertical": "devtools_engineering",
+          "subscribers": 210000,
+          "medianLongFormViews": 5891,
+          "occurrencesInRecentVideos": 1,
+          "latestSponsoredDate": "2026-06-08T14:15:55+00:00",
+          "promoCode": null,
+          "sponsorUrl": "https://fandf.co/4vssVPe",
+          "evidenceVideoUrl": "https://www.youtube.com/watch?v=OI5ue0OrHw0",
+          "evidenceSnippet": "This video sponsored by MongoDB - https://fandf.co/4vssVPe"
+        }
+      ]
+    },
+    {
+      "brand": "Solana Foundation",
+      "domain": "solana.org",
+      "category": "crypto_web3",
+      "creatorsSponsoredCount": 1,
+      "totalSponsoredVideosDetected": 6,
+      "combinedCreatorSubscribers": 100000,
+      "combinedMedianVideoReach": 2471,
+      "latestSponsoredDate": "2026-12-05T14:00:36+00:00",
+      "verticalsTargeted": [
+        "crypto_web3_defi"
+      ],
+      "promoCodesObserved": [],
+      "creators": [
+        {
+          "channelId": "UCGXWKlq1Oxr3ddEtmKhAkPg",
+          "channelName": "Real Vision",
+          "handle": "@RealVisionFinance",
+          "primaryVertical": "crypto_web3_defi",
+          "subscribers": 100000,
+          "medianLongFormViews": 2471,
+          "occurrencesInRecentVideos": 6,
+          "latestSponsoredDate": "2026-12-05T14:00:36+00:00",
+          "promoCode": null,
+          "sponsorUrl": null,
+          "evidenceVideoUrl": "https://www.youtube.com/watch?v=Oj-xzkZTXJc",
+          "evidenceSnippet": "Editor’s note: Real Vision partnered with the Solana Foundation for Breakpoint 2026, but we retained full editorial control over which guests to speak to and the content of the int"
+        }
+      ]
+    },
+    {
+      "brand": "Monarch Money",
+      "domain": "monarchmoney.com",
+      "category": "fintech",
+      "creatorsSponsoredCount": 1,
+      "totalSponsoredVideosDetected": 4,
+      "combinedCreatorSubscribers": 511000,
+      "combinedMedianVideoReach": 325657,
+      "latestSponsoredDate": "2026-11-14T17:19:26+00:00",
+      "verticalsTargeted": [
+        "cloud_devops_security"
+      ],
+      "promoCodesObserved": [],
+      "creators": [
+        {
+          "channelId": "UCgdTVe88YVSrOZ9qKumhULQ",
+          "channelName": "Hardware Haven",
+          "handle": "@HardwareHaven",
+          "primaryVertical": "cloud_devops_security",
+          "subscribers": 511000,
+          "medianLongFormViews": 325657,
+          "occurrencesInRecentVideos": 4,
+          "latestSponsoredDate": "2026-11-14T17:19:26+00:00",
+          "promoCode": null,
+          "sponsorUrl": "https://monarchmoney.yt.link/7cgQrWm",
+          "evidenceVideoUrl": "https://www.youtube.com/watch?v=_5Ey1wfRqgM",
+          "evidenceSnippet": "Thanks to Monarch for partnering with me! Start your free trial and get 50% off your first year of total money clarity using my link https://monarchmoney.yt.link/7cgQrWm or code hh"
+        }
+      ]
+    },
+    {
+      "brand": "Anthropic",
+      "domain": "anthropic.com",
+      "category": "ai_platform",
+      "creatorsSponsoredCount": 1,
+      "totalSponsoredVideosDetected": 4,
+      "combinedCreatorSubscribers": 750000,
+      "combinedMedianVideoReach": 84931,
+      "latestSponsoredDate": "2026-11-24T15:42:13+00:00",
+      "verticalsTargeted": [
+        "saas_indie_startups"
+      ],
+      "promoCodesObserved": [],
+      "creators": [
+        {
+          "channelId": "UCPjNBjflYl0-HQtUvOx0Ibw",
+          "channelName": "Greg Isenberg",
+          "handle": "@GregIsenberg",
+          "primaryVertical": "saas_indie_startups",
+          "subscribers": 750000,
+          "medianLongFormViews": 84931,
+          "occurrencesInRecentVideos": 4,
+          "latestSponsoredDate": "2026-11-24T15:42:13+00:00",
+          "promoCode": null,
+          "sponsorUrl": null,
+          "evidenceVideoUrl": "https://www.youtube.com/watch?v=e_QqhvBXihI",
+          "evidenceSnippet": "This episode was made possible thanks to Anthropic (the team behind Claude) for hosting us at Claude Founder house and sponsoring the episode."
+        }
+      ]
+    },
+    {
+      "brand": "Hextree",
+      "domain": "hextree.io",
+      "category": "security_privacy",
+      "creatorsSponsoredCount": 1,
+      "totalSponsoredVideosDetected": 4,
+      "combinedCreatorSubscribers": 950000,
+      "combinedMedianVideoReach": 55262,
+      "latestSponsoredDate": "2026-11-23T15:38:22+00:00",
+      "verticalsTargeted": [
+        "ai_llms_research"
+      ],
+      "promoCodesObserved": [],
+      "creators": [
+        {
+          "channelId": "UClcE-kVhqyiHCcjYwcpfj9w",
+          "channelName": "LiveOverflow",
+          "handle": "@LiveOverflow",
+          "primaryVertical": "ai_llms_research",
+          "subscribers": 950000,
+          "medianLongFormViews": 55262,
+          "occurrencesInRecentVideos": 4,
+          "latestSponsoredDate": "2026-11-23T15:38:22+00:00",
+          "promoCode": null,
+          "sponsorUrl": null,
+          "evidenceVideoUrl": "https://www.youtube.com/watch?v=p0ZlaR-K5Xc",
+          "evidenceSnippet": "This video is sponsored by Hextree.io, our cybersecurity learning platform."
+        }
+      ]
+    }
+  ]
+}

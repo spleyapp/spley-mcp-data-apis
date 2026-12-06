@@ -1,0 +1,3615 @@
+{
+  "product": "SponsorGraph AI — Free Public Sample (25 Verified Creators across 6 B2B Verticals)",
+  "publisher": "SpleyLabs",
+  "tier": "free_public_sample",
+  "generatedAtUtc": "2026-12-06T02:19:57.011Z",
+  "note": "Rows 1-15 are 100% unredacted for independent quality & MX audit. Rows 16-25 preview additional creators with contact emails redacted. Full pack contains all verified creators + reverse brand graph.",
+  "fullPackCreatorsCount": 109,
+  "fullPackActiveBrandsCount": 69,
+  "upgradePricing": {
+    "oneTimeFullPackUsd": 79,
+    "monthlyRefreshedFeedUsd": 149,
+    "x402PerDossierUsd": 0.05,
+    "wallets": {
+      "evmUsdc": "0xa32816145ddB4c141E635022fE50917f3ec4b978",
+      "solanaUsdc": "7dhXhA8b3CPP8oZDK8kF74jPWmHnwK8ykDUNyFZecce4",
+      "payaiFacilitator": "https://facilitator.payai.network"
+    }
+  },
+  "sampleCount": 25,
+  "creators": [
+    {
+      "channelId": "UCOEqiv0-yg_hx0nJiaWJK4Q",
+      "channelName": "Kenny Liao",
+      "handle": "@KennethLiao",
+      "channelUrl": "https://www.youtube.com/channel/UCOEqiv0-yg_hx0nJiaWJK4Q",
+      "handleUrl": "https://www.youtube.com/@KennethLiao",
+      "country": "United States",
+      "joinedDate": "Joined Mar 19, 2025",
+      "primaryVertical": "ai_agents_automation",
+      "verticals": [
+        "ai_agents_automation",
+        "ai_llms_research"
+      ],
+      "discoverySource": "youtube_search:LangGraph AI agents build",
+      "metrics": {
+        "subscribers": 7540,
+        "totalChannelViews": 319779,
+        "videoCount": 28,
+        "recentVideosSampled": 15,
+        "longFormVideosCount": 15,
+        "shortsCount": 0,
+        "medianLongFormViews": 17170,
+        "avgLongFormViews": 17829,
+        "p75LongFormViews": 23216,
+        "medianRecentViews": 17170,
+        "avgRecentViews": 17829,
+        "avgLikeRatePct": 2.44,
+        "viewsToSubsRatioPct": 227.72,
+        "uploadsLast30d": 1,
+        "daysSinceLastUpload": 24
+      },
+      "contactStack": {
+        "contactabilityTier": "B_MX_VERIFIED_BUSINESS_EMAIL",
+        "primaryEmail": "kennyliao@theailaunchpad.io",
+        "primaryEmailRole": "business_general",
+        "primaryEmailMxHost": "aspmx.l.google.com",
+        "verifiedEmailsCount": 1,
+        "verifiedEmails": [
+          {
+            "email": "kennyliao@theailaunchpad.io",
+            "roleType": "business_general",
+            "sources": [
+              "youtube_about",
+              "video_description",
+              "creator_website"
+            ],
+            "mxVerified": true,
+            "mxHost": "aspmx.l.google.com"
+          }
+        ],
+        "sponsorBookingUrls": [],
+        "creatorWebsites": [
+          "https://theailaunchpad.io/newsletter"
+        ],
+        "socialLinks": {
+          "x": null,
+          "github": null,
+          "linkedin": null,
+          "discord": null,
+          "newsletter": "https://theailaunchpad.io/newsletter"
+        }
+      },
+      "sponsorshipIntel": {
+        "acceptsSponsorshipsProven": true,
+        "sponsoredVideosCount": 1,
+        "sponsoredVideoRatioPct": 6.7,
+        "activeSponsorsCount": 1,
+        "activeSponsors": [
+          {
+            "brand": "Brilliant",
+            "domain": "brilliant.org",
+            "category": "edtech_stem",
+            "occurrencesInRecentVideos": 1,
+            "latestSponsoredDate": "2026-02-25T19:09:04+00:00",
+            "promoCode": null,
+            "sponsorUrl": "https://brilliant.org/KennyLiao",
+            "evidenceVideoUrl": "https://www.youtube.com/watch?v=hZAk5zRfXBg",
+            "evidenceVideoTitle": "Claude Code Agent Teams - Everything to Know",
+            "evidenceSnippet": "Learn for free on Brilliant for a full 30 days: https://brilliant.org/KennyLiao . You’ll also get 20% off an annual Premium subscription.",
+            "detectionMethod": "known_sponsor_domain_context"
+          }
+        ],
+        "pricingBasisViews": 17170,
+        "estimatedCpmRangeUsd": [
+          35,
+          55
+        ],
+        "estimatedSponsorshipUsdLow": 600,
+        "estimatedSponsorshipUsdHigh": 950,
+        "estimationModel": "median_recent_longform_views_x_b2b_vertical_cpm_benchmark",
+        "sponsorReadinessScore": 72,
+        "scoreBreakdown": {
+          "reachPts": 14,
+          "recencyPts": 6,
+          "contactPts": 24,
+          "sponsorProofPts": 17,
+          "vitalityPts": 11
+        }
+      },
+      "latestVideoSample": [
+        {
+          "videoId": "YzApQyJQsCU",
+          "title": "Switch Between Claude Code and Codex Without Starting Over",
+          "url": "https://www.youtube.com/watch?v=YzApQyJQsCU",
+          "isShort": false,
+          "publishedAt": "2026-11-11T16:30:30+00:00",
+          "views": 270,
+          "likes": 5
+        },
+        {
+          "videoId": "1hc-lAbSFVE",
+          "title": "Every Concept to Master Claude Code Skills",
+          "url": "https://www.youtube.com/watch?v=1hc-lAbSFVE",
+          "isShort": false,
+          "publishedAt": "2026-03-27T18:31:20+00:00",
+          "views": 2363,
+          "likes": 51
+        },
+        {
+          "videoId": "I1NdVZ6l5CQ",
+          "title": "Claude Code & Cowork Now Run 24/7 — Scheduled Tasks",
+          "url": "https://www.youtube.com/watch?v=I1NdVZ6l5CQ",
+          "isShort": false,
+          "publishedAt": "2026-02-28T07:22:03+00:00",
+          "views": 8671,
+          "likes": 183
+        }
+      ],
+      "scrapedAtUtc": "2026-12-06T02:19:33.812Z",
+      "sampleTier": "free_unredacted_proof"
+    },
+    {
+      "channelId": "UCgfe2ooZD3VJPB6aJAnuQng",
+      "channelName": "bycloud",
+      "handle": "@bycloudAI",
+      "channelUrl": "https://www.youtube.com/channel/UCgfe2ooZD3VJPB6aJAnuQng",
+      "handleUrl": "https://www.youtube.com/@bycloudAI",
+      "country": "United States",
+      "joinedDate": "Joined May 9, 2016",
+      "primaryVertical": "ai_llms_research",
+      "verticals": [
+        "ai_llms_research"
+      ],
+      "discoverySource": "curated_seed",
+      "metrics": {
+        "subscribers": 240000,
+        "totalChannelViews": 28180608,
+        "videoCount": 283,
+        "recentVideosSampled": 15,
+        "longFormVideosCount": 15,
+        "shortsCount": 0,
+        "medianLongFormViews": 123180,
+        "avgLongFormViews": 203204,
+        "p75LongFormViews": 258065,
+        "medianRecentViews": 123180,
+        "avgRecentViews": 203204,
+        "avgLikeRatePct": 1.47,
+        "viewsToSubsRatioPct": 51.32,
+        "uploadsLast30d": 5,
+        "daysSinceLastUpload": 4
+      },
+      "contactStack": {
+        "contactabilityTier": "A_DIRECT_SPONSOR_CONTACT",
+        "primaryEmail": "bycloud@smoothmedia.co",
+        "primaryEmailRole": "talent_agency",
+        "primaryEmailMxHost": "aspmx.l.google.com",
+        "verifiedEmailsCount": 2,
+        "verifiedEmails": [
+          {
+            "email": "bycloud@smoothmedia.co",
+            "roleType": "talent_agency",
+            "sources": [
+              "video_description"
+            ],
+            "mxVerified": true,
+            "mxHost": "aspmx.l.google.com"
+          },
+          {
+            "email": "bycloudai@gmail.com",
+            "roleType": "business_general",
+            "sources": [
+              "video_description"
+            ],
+            "mxVerified": true,
+            "mxHost": "gmail-smtp-in.l.google.com"
+          }
+        ],
+        "sponsorBookingUrls": [],
+        "creatorWebsites": [
+          "https://mail.bycloud.ai/subscribe"
+        ],
+        "socialLinks": {
+          "x": "https://twitter.com/bycloudai",
+          "github": null,
+          "linkedin": null,
+          "discord": "https://discord.gg/NhJZGtH",
+          "newsletter": "https://mail.bycloud.ai/subscribe",
+          "patreon": "https://patreon.com/bycloud"
+        }
+      },
+      "sponsorshipIntel": {
+        "acceptsSponsorshipsProven": true,
+        "sponsoredVideosCount": 5,
+        "sponsoredVideoRatioPct": 33.3,
+        "activeSponsorsCount": 3,
+        "activeSponsors": [
+          {
+            "brand": "Crusoe",
+            "domain": "crusoecloud.com",
+            "category": "ai_infra",
+            "occurrencesInRecentVideos": 3,
+            "latestSponsoredDate": "2026-11-18T17:26:52+00:00",
+            "promoCode": null,
+            "sponsorUrl": "https://console.crusoecloud.com/request-foundry?utm_source=bycloud&utm_medium=influencer&utm_campaign=mi-su-credits",
+            "evidenceVideoUrl": "https://www.youtube.com/watch?v=w-VsGPEivyU",
+            "evidenceVideoTitle": "On-Policy Distillation: LLM's Post-Training Meta of 2026",
+            "evidenceSnippet": "Check out Crusoe Intelligence Foundry that made inference & finetuning much easier, with $5 in free credits on sign-up: https://console.crusoecloud.com/request-foundry?utm_source=b",
+            "detectionMethod": "paid_utm_url"
+          },
+          {
+            "brand": "Verda",
+            "domain": "verda.com",
+            "category": "ai_infra",
+            "occurrencesInRecentVideos": 1,
+            "latestSponsoredDate": "2026-11-22T19:03:18+00:00",
+            "promoCode": null,
+            "sponsorUrl": null,
+            "evidenceVideoUrl": "https://www.youtube.com/watch?v=6RYD6yZVcUY",
+            "evidenceVideoTitle": "The Beginning of the End for AI Tokenization?",
+            "evidenceSnippet": "This video is sponsored by Verda. Verda Inference: frontier open-weight models through one OpenAI compatible API, with Kimi K3.1 Pro and DeepSeek V4.1 Flash live.",
+            "detectionMethod": "explicit_disclosure"
+          },
+          {
+            "brand": "Telnyx",
+            "domain": "telnyx.com",
+            "category": "devtools_infra",
+            "occurrencesInRecentVideos": 1,
+            "latestSponsoredDate": "2026-09-29T16:09:45+00:00",
+            "promoCode": "BYCLOUD25",
+            "sponsorUrl": "https://telnyx.com/sign-up?utm_source=bycloud&utm_medium=influencer&utm_campaign=202609_influencer_voiceai_glm53&utm_content=bycloud_yt_integration",
+            "evidenceVideoUrl": "https://www.youtube.com/watch?v=xP1kjDOisVw",
+            "evidenceVideoTitle": "The Strange Economics of LLM Inference-as-a-Service",
+            "evidenceSnippet": "Try out Telnyx and use code BYCLOUD25 for $25 build credits! https://telnyx.com/sign-up?utm_source=bycloud&utm_medium=influencer&utm_campaign=202609_influencer_voiceai_glm53&utm_co",
+            "detectionMethod": "paid_utm_url"
+          }
+        ],
+        "pricingBasisViews": 123180,
+        "estimatedCpmRangeUsd": [
+          25,
+          45
+        ],
+        "estimatedSponsorshipUsdLow": 3100,
+        "estimatedSponsorshipUsdHigh": 5550,
+        "estimationModel": "median_recent_longform_views_x_b2b_vertical_cpm_benchmark",
+        "sponsorReadinessScore": 96,
+        "scoreBreakdown": {
+          "reachPts": 20,
+          "recencyPts": 10,
+          "contactPts": 30,
+          "sponsorProofPts": 25,
+          "vitalityPts": 11
+        }
+      },
+      "latestVideoSample": [
+        {
+          "videoId": "q-bsIdmYrnM",
+          "title": "The Most Important LLM Optimization Nobody Talks About",
+          "url": "https://www.youtube.com/watch?v=q-bsIdmYrnM",
+          "isShort": false,
+          "publishedAt": "2026-12-01T16:51:23+00:00",
+          "views": 74934,
+          "likes": 1179
+        },
+        {
+          "videoId": "Mcet7uKf_c0",
+          "title": "Microsoft's New MAI 2 Just Challenged the King of Efficiency",
+          "url": "https://www.youtube.com/watch?v=Mcet7uKf_c0",
+          "isShort": false,
+          "publishedAt": "2026-11-25T17:48:14+00:00",
+          "views": 74955,
+          "likes": 1035
+        },
+        {
+          "videoId": "6RYD6yZVcUY",
+          "title": "The Beginning of the End for AI Tokenization?",
+          "url": "https://www.youtube.com/watch?v=6RYD6yZVcUY",
+          "isShort": false,
+          "publishedAt": "2026-11-22T19:03:18+00:00",
+          "views": 209075,
+          "likes": 3060
+        }
+      ],
+      "scrapedAtUtc": "2026-12-06T02:19:33.812Z",
+      "sampleTier": "free_unredacted_proof"
+    },
+    {
+      "channelId": "UCdSsl5RM4Tne4MhDRz2HjWw",
+      "channelName": "Arjay McCandless",
+      "handle": "@arjay_the_dev",
+      "channelUrl": "https://www.youtube.com/channel/UCdSsl5RM4Tne4MhDRz2HjWw",
+      "handleUrl": "https://www.youtube.com/@arjay_the_dev",
+      "country": "United States",
+      "joinedDate": "Joined Aug 20, 2024",
+      "primaryVertical": "devtools_engineering",
+      "verticals": [
+        "devtools_engineering"
+      ],
+      "discoverySource": "youtube_search:software engineering system design",
+      "metrics": {
+        "subscribers": 139000,
+        "totalChannelViews": 51620024,
+        "videoCount": 446,
+        "recentVideosSampled": 15,
+        "longFormVideosCount": 6,
+        "shortsCount": 9,
+        "medianLongFormViews": 60202,
+        "avgLongFormViews": 61029,
+        "p75LongFormViews": 62264,
+        "medianRecentViews": 58140,
+        "avgRecentViews": 88435,
+        "avgLikeRatePct": 2.6,
+        "viewsToSubsRatioPct": 43.31,
+        "uploadsLast30d": 15,
+        "daysSinceLastUpload": 1
+      },
+      "contactStack": {
+        "contactabilityTier": "A_DIRECT_SPONSOR_CONTACT",
+        "primaryEmail": "arjaythedev@pearpop.co",
+        "primaryEmailRole": "business_general",
+        "primaryEmailMxHost": "route1.mx.cloudflare.net",
+        "verifiedEmailsCount": 3,
+        "verifiedEmails": [
+          {
+            "email": "arjaythedev@pearpop.co",
+            "roleType": "business_general",
+            "sources": [
+              "youtube_about",
+              "creator_website"
+            ],
+            "mxVerified": true,
+            "mxHost": "route1.mx.cloudflare.net"
+          },
+          {
+            "email": "arjaythedev@gmail.com",
+            "roleType": "business_general",
+            "sources": [
+              "video_description"
+            ],
+            "mxVerified": true,
+            "mxHost": "gmail-smtp-in.l.google.com"
+          },
+          {
+            "email": "arjaymccandless@gmail.com",
+            "roleType": "business_general",
+            "sources": [
+              "creator_website"
+            ],
+            "mxVerified": true,
+            "mxHost": "gmail-smtp-in.l.google.com"
+          }
+        ],
+        "sponsorBookingUrls": [
+          "https://arjaythedev.com/sponsor"
+        ],
+        "creatorWebsites": [
+          "https://arjaythedev.com"
+        ],
+        "socialLinks": {
+          "x": null,
+          "github": null,
+          "linkedin": null,
+          "discord": null,
+          "newsletter": null,
+          "instagram": "https://instagram.com/arjay_the_dev",
+          "tiktok": "https://tiktok.com/@arjay_mccandless"
+        }
+      },
+      "sponsorshipIntel": {
+        "acceptsSponsorshipsProven": true,
+        "sponsoredVideosCount": 1,
+        "sponsoredVideoRatioPct": 6.7,
+        "activeSponsorsCount": 1,
+        "activeSponsors": [
+          {
+            "brand": "Switch",
+            "domain": "devtoolsacademy.link",
+            "category": "tech_b2b",
+            "occurrencesInRecentVideos": 1,
+            "latestSponsoredDate": "2026-11-17T19:31:09+00:00",
+            "promoCode": null,
+            "sponsorUrl": "https://devtoolsacademy.link/Armc",
+            "evidenceVideoUrl": "https://www.youtube.com/watch?v=wHEs1xUFvDI",
+            "evidenceVideoTitle": "I Asked 16 AI Models to Pick My Tech Stack",
+            "evidenceSnippet": "This video is sponsored by Switch, an open-source tool that brings the AI agents you already use (Claude Code, Codex, Cursor and more) into Slack, Teams or Discord, so your agents ",
+            "detectionMethod": "explicit_disclosure"
+          }
+        ],
+        "pricingBasisViews": 60202,
+        "estimatedCpmRangeUsd": [
+          30,
+          50
+        ],
+        "estimatedSponsorshipUsdLow": 1800,
+        "estimatedSponsorshipUsdHigh": 3000,
+        "estimationModel": "median_recent_longform_views_x_b2b_vertical_cpm_benchmark",
+        "sponsorReadinessScore": 87,
+        "scoreBreakdown": {
+          "reachPts": 17,
+          "recencyPts": 10,
+          "contactPts": 30,
+          "sponsorProofPts": 17,
+          "vitalityPts": 13
+        }
+      },
+      "latestVideoSample": [
+        {
+          "videoId": "FHFhqbF6in0",
+          "title": "What is RSA2048?",
+          "url": "https://www.youtube.com/watch?v=FHFhqbF6in0",
+          "isShort": true,
+          "publishedAt": "2026-12-04T19:50:18+00:00",
+          "views": 30413,
+          "likes": 1309
+        },
+        {
+          "videoId": "F7v1DtQGtjo",
+          "title": "Vertical vs Horizontal Scaling (I tested both on AWS)",
+          "url": "https://www.youtube.com/watch?v=F7v1DtQGtjo",
+          "isShort": false,
+          "publishedAt": "2026-12-01T15:00:07+00:00",
+          "views": 41061,
+          "likes": 746
+        },
+        {
+          "videoId": "HyFoMPjrbuc",
+          "title": "How I'd learn system design in 6 weeks",
+          "url": "https://www.youtube.com/watch?v=HyFoMPjrbuc",
+          "isShort": true,
+          "publishedAt": "2026-11-30T17:10:04+00:00",
+          "views": 36317,
+          "likes": 2005
+        }
+      ],
+      "scrapedAtUtc": "2026-12-06T02:19:33.812Z",
+      "sampleTier": "free_unredacted_proof"
+    },
+    {
+      "channelId": "UCPjNBjflYl0-HQtUvOx0Ibw",
+      "channelName": "Greg Isenberg",
+      "handle": "@GregIsenberg",
+      "channelUrl": "https://www.youtube.com/channel/UCPjNBjflYl0-HQtUvOx0Ibw",
+      "handleUrl": "https://www.youtube.com/@GregIsenberg",
+      "country": "United States",
+      "joinedDate": "Joined Oct 27, 2021",
+      "primaryVertical": "saas_indie_startups",
+      "verticals": [
+        "saas_indie_startups",
+        "ai_llms_research"
+      ],
+      "discoverySource": "curated_seed",
+      "metrics": {
+        "subscribers": 750000,
+        "totalChannelViews": 46000490,
+        "videoCount": 854,
+        "recentVideosSampled": 15,
+        "longFormVideosCount": 4,
+        "shortsCount": 11,
+        "medianLongFormViews": 84931,
+        "avgLongFormViews": 87948,
+        "p75LongFormViews": 93936,
+        "medianRecentViews": 2478,
+        "avgRecentViews": 26712,
+        "avgLikeRatePct": 2.85,
+        "viewsToSubsRatioPct": 11.32,
+        "uploadsLast30d": 15,
+        "daysSinceLastUpload": 0
+      },
+      "contactStack": {
+        "contactabilityTier": "C_WEBSITE_OR_SOCIAL_ONLY",
+        "primaryEmail": null,
+        "primaryEmailRole": null,
+        "primaryEmailMxHost": null,
+        "verifiedEmailsCount": 0,
+        "verifiedEmails": [],
+        "sponsorBookingUrls": [],
+        "creatorWebsites": [
+          "https://gregisenberg.com",
+          "https://ideabrowser.com"
+        ],
+        "socialLinks": {
+          "x": null,
+          "github": null,
+          "linkedin": null,
+          "discord": null,
+          "newsletter": null
+        }
+      },
+      "sponsorshipIntel": {
+        "acceptsSponsorshipsProven": true,
+        "sponsoredVideosCount": 4,
+        "sponsoredVideoRatioPct": 26.7,
+        "activeSponsorsCount": 1,
+        "activeSponsors": [
+          {
+            "brand": "Anthropic",
+            "domain": "anthropic.com",
+            "category": "ai_platform",
+            "occurrencesInRecentVideos": 4,
+            "latestSponsoredDate": "2026-11-24T15:42:13+00:00",
+            "promoCode": null,
+            "sponsorUrl": null,
+            "evidenceVideoUrl": "https://www.youtube.com/watch?v=e_QqhvBXihI",
+            "evidenceVideoTitle": "Robots vs Self Driving",
+            "evidenceSnippet": "This episode was made possible thanks to Anthropic (the team behind Claude) for hosting us at Claude Founder house and sponsoring the episode.",
+            "detectionMethod": "explicit_disclosure"
+          }
+        ],
+        "pricingBasisViews": 84931,
+        "estimatedCpmRangeUsd": [
+          35,
+          55
+        ],
+        "estimatedSponsorshipUsdLow": 2950,
+        "estimatedSponsorshipUsdHigh": 4650,
+        "estimationModel": "median_recent_longform_views_x_b2b_vertical_cpm_benchmark",
+        "sponsorReadinessScore": 65,
+        "scoreBreakdown": {
+          "reachPts": 17,
+          "recencyPts": 10,
+          "contactPts": 10,
+          "sponsorProofPts": 17,
+          "vitalityPts": 11
+        }
+      },
+      "latestVideoSample": [
+        {
+          "videoId": "spxFUe6mCTw",
+          "title": "The Voice AI Tech Stack Explained",
+          "url": "https://www.youtube.com/watch?v=spxFUe6mCTw",
+          "isShort": true,
+          "publishedAt": "2026-12-05T21:00:14+00:00",
+          "views": 383,
+          "likes": 19
+        },
+        {
+          "videoId": "-cYYlhQEg8Q",
+          "title": "3 Ways to Build Voice Agents",
+          "url": "https://www.youtube.com/watch?v=-cYYlhQEg8Q",
+          "isShort": true,
+          "publishedAt": "2026-12-05T18:00:36+00:00",
+          "views": 805,
+          "likes": 40
+        },
+        {
+          "videoId": "MOhOTv1oG6o",
+          "title": "4 Steps to selling Voice Agents",
+          "url": "https://www.youtube.com/watch?v=MOhOTv1oG6o",
+          "isShort": true,
+          "publishedAt": "2026-12-05T15:00:00+00:00",
+          "views": 731,
+          "likes": 32
+        }
+      ],
+      "scrapedAtUtc": "2026-12-06T02:19:33.812Z",
+      "sampleTier": "free_unredacted_proof"
+    },
+    {
+      "channelId": "UC9x0AN7BWHpCDHSm9NiJFJQ",
+      "channelName": "NetworkChuck",
+      "handle": "@NetworkChuck",
+      "channelUrl": "https://www.youtube.com/channel/UC9x0AN7BWHpCDHSm9NiJFJQ",
+      "handleUrl": "https://www.youtube.com/@NetworkChuck",
+      "country": "United States",
+      "joinedDate": "Joined Apr 27, 2014",
+      "primaryVertical": "cloud_devops_security",
+      "verticals": [
+        "cloud_devops_security",
+        "ai_agents_automation"
+      ],
+      "discoverySource": "curated_seed",
+      "metrics": {
+        "subscribers": 5490000,
+        "totalChannelViews": 458411839,
+        "videoCount": 653,
+        "recentVideosSampled": 15,
+        "longFormVideosCount": 7,
+        "shortsCount": 8,
+        "medianLongFormViews": 351802,
+        "avgLongFormViews": 443213,
+        "p75LongFormViews": 486997,
+        "medianRecentViews": 154484,
+        "avgRecentViews": 247623,
+        "avgLikeRatePct": 2.67,
+        "viewsToSubsRatioPct": 6.41,
+        "uploadsLast30d": 15,
+        "daysSinceLastUpload": 0
+      },
+      "contactStack": {
+        "contactabilityTier": "A_DIRECT_SPONSOR_CONTACT",
+        "primaryEmail": "sponsor@networkchuck.com",
+        "primaryEmailRole": "sponsor_direct",
+        "primaryEmailMxHost": "aspmx.l.google.com",
+        "verifiedEmailsCount": 2,
+        "verifiedEmails": [
+          {
+            "email": "sponsor@networkchuck.com",
+            "roleType": "sponsor_direct",
+            "sources": [
+              "creator_website"
+            ],
+            "mxVerified": true,
+            "mxHost": "aspmx.l.google.com"
+          },
+          {
+            "email": "chuck@networkchuck.com",
+            "roleType": "business_general",
+            "sources": [
+              "youtube_about"
+            ],
+            "mxVerified": true,
+            "mxHost": "aspmx.l.google.com"
+          }
+        ],
+        "sponsorBookingUrls": [],
+        "creatorWebsites": [
+          "https://networkchuck.com",
+          "https://ntck.co/more"
+        ],
+        "socialLinks": {
+          "x": "https://twitter.com/networkchuck",
+          "github": null,
+          "linkedin": null,
+          "discord": null,
+          "newsletter": null,
+          "instagram": "https://instagram.com/networkchuck",
+          "twitch": "https://twitch.tv/networkchuck"
+        }
+      },
+      "sponsorshipIntel": {
+        "acceptsSponsorshipsProven": true,
+        "sponsoredVideosCount": 12,
+        "sponsoredVideoRatioPct": 80,
+        "activeSponsorsCount": 9,
+        "activeSponsors": [
+          {
+            "brand": "Boson",
+            "domain": "boson.com",
+            "category": "edtech_dev",
+            "occurrencesInRecentVideos": 3,
+            "latestSponsoredDate": "2026-12-04T21:15:01+00:00",
+            "promoCode": null,
+            "sponsorUrl": "https://ntck.co/bosonnetsim",
+            "evidenceVideoUrl": "https://www.youtube.com/watch?v=CQKLEqgf9GQ",
+            "evidenceVideoTitle": "3 CCNA Questions Most People Get Wrong",
+            "evidenceSnippet": "#ad Thanks to Boson for sponsoring!",
+            "detectionMethod": "explicit_disclosure"
+          },
+          {
+            "brand": "Hostinger",
+            "domain": "hostinger.com",
+            "category": "hosting_cloud",
+            "occurrencesInRecentVideos": 2,
+            "latestSponsoredDate": "2026-11-28T00:26:16+00:00",
+            "promoCode": null,
+            "sponsorUrl": null,
+            "evidenceVideoUrl": "https://www.youtube.com/watch?v=_rUMZwo_bY0",
+            "evidenceVideoTitle": "you need to try Nod RIGHT NOW!! (n8n's open-source AI agent)",
+            "evidenceSnippet": "**Sponsored by Hostinger",
+            "detectionMethod": "explicit_disclosure"
+          },
+          {
+            "brand": "Docker",
+            "domain": "docker.com",
+            "category": "devtools_infra",
+            "occurrencesInRecentVideos": 1,
+            "latestSponsoredDate": "2026-12-05T23:16:09+00:00",
+            "promoCode": null,
+            "sponsorUrl": null,
+            "evidenceVideoUrl": "https://www.youtube.com/watch?v=lOqIh3iZy6U",
+            "evidenceVideoTitle": "Docker made a VM?? (Docker Sandboxes)",
+            "evidenceSnippet": "**Sponsored by Docker",
+            "detectionMethod": "explicit_disclosure"
+          },
+          {
+            "brand": "Bitdefender",
+            "domain": "bitdefender.com",
+            "category": "security_privacy",
+            "occurrencesInRecentVideos": 1,
+            "latestSponsoredDate": "2026-12-05T14:30:28+00:00",
+            "promoCode": null,
+            "sponsorUrl": null,
+            "evidenceVideoUrl": "https://www.youtube.com/watch?v=kCZQqDtu0J0",
+            "evidenceVideoTitle": "I Deepfaked Myself in 20 Minutes",
+            "evidenceSnippet": "#ad Thanks to Bitdefender for sponsoring!",
+            "detectionMethod": "explicit_disclosure"
+          },
+          {
+            "brand": "n8n",
+            "domain": "n8n.io",
+            "category": "ai_automation",
+            "occurrencesInRecentVideos": 1,
+            "latestSponsoredDate": "2026-12-02T18:30:23+00:00",
+            "promoCode": null,
+            "sponsorUrl": null,
+            "evidenceVideoUrl": "https://www.youtube.com/watch?v=s4Fh_ETx6wE",
+            "evidenceVideoTitle": "n8n Just Made an AI Agent (and It's Open Source)",
+            "evidenceSnippet": "#ad Thanks to n8n for sponsoring!",
+            "detectionMethod": "explicit_disclosure"
+          },
+          {
+            "brand": "TryHackMe",
+            "domain": "tryhackme.com",
+            "category": "security_privacy",
+            "occurrencesInRecentVideos": 1,
+            "latestSponsoredDate": "2026-12-01T15:50:02+00:00",
+            "promoCode": "DAY1",
+            "sponsorUrl": "https://tryhackme.com/aocday1",
+            "evidenceVideoUrl": "https://www.youtube.com/watch?v=QabsECDD8ZM",
+            "evidenceVideoTitle": "You need to start hacking RIGHT NOW! (it's free) — DAY 1 TryHackMe 2026",
+            "evidenceSnippet": "Advent of Cyber 2026 is live! Join free here 👉 https://tryhackme.com/aocday1",
+            "detectionMethod": "known_sponsor_domain_context"
+          },
+          {
+            "brand": "Incogni",
+            "domain": "incogni.com",
+            "category": "security_privacy",
+            "occurrencesInRecentVideos": 1,
+            "latestSponsoredDate": "2026-12-01T02:33:16+00:00",
+            "promoCode": "CHUCKDEAL",
+            "sponsorUrl": "https://incogni.com/chuckdeal",
+            "evidenceVideoUrl": "https://www.youtube.com/watch?v=qiE3QlP8YDc",
+            "evidenceVideoTitle": "Skylight Calendar? I Built My Own (and It's Better)",
+            "evidenceSnippet": "Take your personal data back with Incogni! Use code CHUCKDEAL at the link below and get 60% off an annual plan: https://incogni.com/chuckdeal",
+            "detectionMethod": "known_sponsor_domain_context"
+          },
+          {
+            "brand": "Twingate",
+            "domain": "twingate.com",
+            "category": "security_privacy",
+            "occurrencesInRecentVideos": 1,
+            "latestSponsoredDate": "2026-11-25T14:45:27+00:00",
+            "promoCode": null,
+            "sponsorUrl": null,
+            "evidenceVideoUrl": "https://www.youtube.com/watch?v=Z9q4S0Phq_Q",
+            "evidenceVideoTitle": "you need to self-host Google Photos RIGHT NOW!!",
+            "evidenceSnippet": "**Sponsored by Twingate",
+            "detectionMethod": "explicit_disclosure"
+          },
+          {
+            "brand": "ThreatLocker",
+            "domain": "threatlocker.com",
+            "category": "security_privacy",
+            "occurrencesInRecentVideos": 1,
+            "latestSponsoredDate": "2026-11-20T17:25:28+00:00",
+            "promoCode": null,
+            "sponsorUrl": null,
+            "evidenceVideoUrl": "https://www.youtube.com/watch?v=mU8WKII1gpk",
+            "evidenceVideoTitle": "How to Actually Code with AI (ft. Matt Pocock)",
+            "evidenceSnippet": "**Sponsored by ThreatLocker, Coveron and Bitdefender",
+            "detectionMethod": "explicit_disclosure"
+          }
+        ],
+        "pricingBasisViews": 351802,
+        "estimatedCpmRangeUsd": [
+          30,
+          50
+        ],
+        "estimatedSponsorshipUsdLow": 10550,
+        "estimatedSponsorshipUsdHigh": 17600,
+        "estimationModel": "median_recent_longform_views_x_b2b_vertical_cpm_benchmark",
+        "sponsorReadinessScore": 94,
+        "scoreBreakdown": {
+          "reachPts": 20,
+          "recencyPts": 10,
+          "contactPts": 30,
+          "sponsorProofPts": 25,
+          "vitalityPts": 9
+        }
+      },
+      "latestVideoSample": [
+        {
+          "videoId": "lOqIh3iZy6U",
+          "title": "Docker made a VM?? (Docker Sandboxes)",
+          "url": "https://www.youtube.com/watch?v=lOqIh3iZy6U",
+          "isShort": false,
+          "publishedAt": "2026-12-05T23:16:09+00:00",
+          "views": 34700,
+          "likes": 1157
+        },
+        {
+          "videoId": "kCZQqDtu0J0",
+          "title": "I Deepfaked Myself in 20 Minutes",
+          "url": "https://www.youtube.com/watch?v=kCZQqDtu0J0",
+          "isShort": true,
+          "publishedAt": "2026-12-05T14:30:28+00:00",
+          "views": 18937,
+          "likes": 1342
+        },
+        {
+          "videoId": "CQKLEqgf9GQ",
+          "title": "3 CCNA Questions Most People Get Wrong",
+          "url": "https://www.youtube.com/watch?v=CQKLEqgf9GQ",
+          "isShort": true,
+          "publishedAt": "2026-12-04T21:15:01+00:00",
+          "views": 14296,
+          "likes": 616
+        }
+      ],
+      "scrapedAtUtc": "2026-12-06T02:19:33.812Z",
+      "sampleTier": "free_unredacted_proof"
+    },
+    {
+      "channelId": "UCGXWKlq1Oxr3ddEtmKhAkPg",
+      "channelName": "Real Vision",
+      "handle": "@RealVisionFinance",
+      "channelUrl": "https://www.youtube.com/channel/UCGXWKlq1Oxr3ddEtmKhAkPg",
+      "handleUrl": "https://www.youtube.com/@RealVisionFinance",
+      "country": "United States",
+      "joinedDate": "Joined Jan 6, 2021",
+      "primaryVertical": "crypto_web3_defi",
+      "verticals": [
+        "crypto_web3_defi"
+      ],
+      "discoverySource": "curated_seed",
+      "metrics": {
+        "subscribers": 100000,
+        "totalChannelViews": 59175258,
+        "videoCount": 1573,
+        "recentVideosSampled": 15,
+        "longFormVideosCount": 10,
+        "shortsCount": 5,
+        "medianLongFormViews": 2471,
+        "avgLongFormViews": 5440,
+        "p75LongFormViews": 2577,
+        "medianRecentViews": 1708,
+        "avgRecentViews": 3906,
+        "avgLikeRatePct": 1.25,
+        "viewsToSubsRatioPct": 2.47,
+        "uploadsLast30d": 15,
+        "daysSinceLastUpload": 1
+      },
+      "contactStack": {
+        "contactabilityTier": "A_DIRECT_SPONSOR_CONTACT",
+        "primaryEmail": "partnerships@realvision.com",
+        "primaryEmailRole": "sponsor_direct",
+        "primaryEmailMxHost": "realvision-com.mail.protection.outlook.com",
+        "verifiedEmailsCount": 1,
+        "verifiedEmails": [
+          {
+            "email": "partnerships@realvision.com",
+            "roleType": "sponsor_direct",
+            "sources": [
+              "video_description"
+            ],
+            "mxVerified": true,
+            "mxHost": "realvision-com.mail.protection.outlook.com"
+          }
+        ],
+        "sponsorBookingUrls": [],
+        "creatorWebsites": [
+          "https://app.realvision.com/?utm_medium=social&utm_source=youtube&utm_campaign=bio"
+        ],
+        "socialLinks": {
+          "x": null,
+          "github": null,
+          "linkedin": null,
+          "discord": null,
+          "newsletter": null
+        }
+      },
+      "sponsorshipIntel": {
+        "acceptsSponsorshipsProven": true,
+        "sponsoredVideosCount": 9,
+        "sponsoredVideoRatioPct": 60,
+        "activeSponsorsCount": 3,
+        "activeSponsors": [
+          {
+            "brand": "Solana Foundation",
+            "domain": "solana.org",
+            "category": "crypto_web3",
+            "occurrencesInRecentVideos": 6,
+            "latestSponsoredDate": "2026-12-05T14:00:36+00:00",
+            "promoCode": null,
+            "sponsorUrl": null,
+            "evidenceVideoUrl": "https://www.youtube.com/watch?v=Oj-xzkZTXJc",
+            "evidenceVideoTitle": "Why Candy Digital Is Betting on Solana | The CEO Tad Smith at Breakpoint 2026 in London",
+            "evidenceSnippet": "Editor’s note: Real Vision partnered with the Solana Foundation for Breakpoint 2026, but we retained full editorial control over which guests to speak to and the content of the int",
+            "detectionMethod": "explicit_disclosure"
+          },
+          {
+            "brand": "SABCOR INDEX",
+            "domain": "sabcor.co",
+            "category": "tech_b2b",
+            "occurrencesInRecentVideos": 3,
+            "latestSponsoredDate": "2026-12-03T12:45:07+00:00",
+            "promoCode": null,
+            "sponsorUrl": "https://join.sabcor.co/",
+            "evidenceVideoUrl": "https://www.youtube.com/watch?v=Dhc2crxSucE",
+            "evidenceVideoTitle": "Is the Fed Losing Control of Its Messaging?",
+            "evidenceSnippet": "This episode is brought to you by SABCOR INDEX, the geopolitical intelligence platform for traders and investors. Import your portfolio, and My Exposure alerts you when a world eve",
+            "detectionMethod": "explicit_disclosure"
+          },
+          {
+            "brand": "Kalshi",
+            "domain": null,
+            "category": "tech_b2b",
+            "occurrencesInRecentVideos": 1,
+            "latestSponsoredDate": "2026-11-30T15:43:05+00:00",
+            "promoCode": null,
+            "sponsorUrl": null,
+            "evidenceVideoUrl": "https://www.youtube.com/watch?v=JLqXdi3yxxA",
+            "evidenceVideoTitle": "When Will the Macro Setup Turn Bullish? with Andreas Steno & Mikkel Rosenvold | Macro Mondays",
+            "evidenceSnippet": "Sponsored by Kalshi: sign up at kalshi.com/r/steno with the code Steno and get $25 when you trade $25 (not for Danish residents).",
+            "detectionMethod": "explicit_disclosure"
+          }
+        ],
+        "pricingBasisViews": 2471,
+        "estimatedCpmRangeUsd": [
+          30,
+          50
+        ],
+        "estimatedSponsorshipUsdLow": 250,
+        "estimatedSponsorshipUsdHigh": 450,
+        "estimationModel": "median_recent_longform_views_x_b2b_vertical_cpm_benchmark",
+        "sponsorReadinessScore": 75,
+        "scoreBreakdown": {
+          "reachPts": 6,
+          "recencyPts": 10,
+          "contactPts": 30,
+          "sponsorProofPts": 25,
+          "vitalityPts": 4
+        }
+      },
+      "latestVideoSample": [
+        {
+          "videoId": "Oj-xzkZTXJc",
+          "title": "Why Candy Digital Is Betting on Solana | The CEO Tad Smith at Breakpoint 2026 in London",
+          "url": "https://www.youtube.com/watch?v=Oj-xzkZTXJc",
+          "isShort": false,
+          "publishedAt": "2026-12-05T14:00:36+00:00",
+          "views": 711,
+          "likes": 6
+        },
+        {
+          "videoId": "GTmH2yYPGYY",
+          "title": "Why Solana Is The Most Undervalued Asset Right Now",
+          "url": "https://www.youtube.com/watch?v=GTmH2yYPGYY",
+          "isShort": true,
+          "publishedAt": "2026-12-04T22:00:15+00:00",
+          "views": 1708,
+          "likes": 14
+        },
+        {
+          "videoId": "U1umooJM0rc",
+          "title": "NEAR’s Illia Polosukhin: AI Will Need Blockchain at Breakpoint 2026 in London",
+          "url": "https://www.youtube.com/watch?v=U1umooJM0rc",
+          "isShort": false,
+          "publishedAt": "2026-12-03T13:00:20+00:00",
+          "views": 1247,
+          "likes": 17
+        }
+      ],
+      "scrapedAtUtc": "2026-12-06T02:19:33.812Z",
+      "sampleTier": "free_unredacted_proof"
+    },
+    {
+      "channelId": "UCCZDt7MuC3Hzs6IH4xODLBw",
+      "channelName": "NahamSec",
+      "handle": "@NahamSec",
+      "channelUrl": "https://www.youtube.com/channel/UCCZDt7MuC3Hzs6IH4xODLBw",
+      "handleUrl": "https://www.youtube.com/@NahamSec",
+      "country": "United States",
+      "joinedDate": "Joined Feb 3, 2014",
+      "primaryVertical": "ai_agents_automation",
+      "verticals": [
+        "ai_agents_automation",
+        "cloud_devops_security"
+      ],
+      "discoverySource": "curated_seed",
+      "metrics": {
+        "subscribers": 213000,
+        "totalChannelViews": 10089466,
+        "videoCount": 527,
+        "recentVideosSampled": 15,
+        "longFormVideosCount": 8,
+        "shortsCount": 7,
+        "medianLongFormViews": 14153,
+        "avgLongFormViews": 15974,
+        "p75LongFormViews": 18632,
+        "medianRecentViews": 7973,
+        "avgRecentViews": 10832,
+        "avgLikeRatePct": 2.87,
+        "viewsToSubsRatioPct": 6.64,
+        "uploadsLast30d": 4,
+        "daysSinceLastUpload": 3
+      },
+      "contactStack": {
+        "contactabilityTier": "B_MX_VERIFIED_BUSINESS_EMAIL",
+        "primaryEmail": "info@criticalthinkingpodcast.io",
+        "primaryEmailRole": "business_general",
+        "primaryEmailMxHost": "aspmx.l.google.com",
+        "verifiedEmailsCount": 1,
+        "verifiedEmails": [
+          {
+            "email": "info@criticalthinkingpodcast.io",
+            "roleType": "business_general",
+            "sources": [
+              "video_description"
+            ],
+            "mxVerified": true,
+            "mxHost": "aspmx.l.google.com"
+          }
+        ],
+        "sponsorBookingUrls": [],
+        "creatorWebsites": [
+          "https://twich.tv/nahamsec",
+          "https://nahamsec.com"
+        ],
+        "socialLinks": {
+          "x": "https://twitter.com/nahamsec",
+          "github": null,
+          "linkedin": null,
+          "discord": null,
+          "newsletter": null,
+          "instagram": "https://instagram.com/nahamsec"
+        }
+      },
+      "sponsorshipIntel": {
+        "acceptsSponsorshipsProven": true,
+        "sponsoredVideosCount": 2,
+        "sponsoredVideoRatioPct": 13.3,
+        "activeSponsorsCount": 1,
+        "activeSponsors": [
+          {
+            "brand": "Hostinger",
+            "domain": "hostinger.com",
+            "category": "hosting_cloud",
+            "occurrencesInRecentVideos": 2,
+            "latestSponsoredDate": "2026-10-26T12:45:31+00:00",
+            "promoCode": null,
+            "sponsorUrl": "https://hostinger.com/nahamsecvps",
+            "evidenceVideoUrl": "https://www.youtube.com/watch?v=CRkFArW5jAI",
+            "evidenceVideoTitle": "My $250 AI Hackbot Ran 24/7 on a VPS and Missed This",
+            "evidenceSnippet": "Get your own server with 10% OFF using my code NAHAMSEC on https://hostinger.com/nahamsecvps",
+            "detectionMethod": "known_sponsor_domain_context"
+          }
+        ],
+        "pricingBasisViews": 14153,
+        "estimatedCpmRangeUsd": [
+          35,
+          55
+        ],
+        "estimatedSponsorshipUsdLow": 500,
+        "estimatedSponsorshipUsdHigh": 800,
+        "estimationModel": "median_recent_longform_views_x_b2b_vertical_cpm_benchmark",
+        "sponsorReadinessScore": 70,
+        "scoreBreakdown": {
+          "reachPts": 10,
+          "recencyPts": 10,
+          "contactPts": 24,
+          "sponsorProofPts": 17,
+          "vitalityPts": 9
+        }
+      },
+      "latestVideoSample": [
+        {
+          "videoId": "IOv-4OipdBg",
+          "title": "Critical Thinking Podcast Live at Prompt2Pwn | Episode 203 #NahamCon2026",
+          "url": "https://www.youtube.com/watch?v=IOv-4OipdBg",
+          "isShort": false,
+          "publishedAt": "2026-12-03T11:00:07+00:00",
+          "views": 5296,
+          "likes": 108
+        },
+        {
+          "videoId": "3YsX4aAhmQU",
+          "title": "I Tried to Find a Missing Person Using Only His Vacation Photos",
+          "url": "https://www.youtube.com/watch?v=3YsX4aAhmQU",
+          "isShort": false,
+          "publishedAt": "2026-11-24T13:45:36+00:00",
+          "views": 8337,
+          "likes": 112
+        },
+        {
+          "videoId": "cbJs1GPIU50",
+          "title": "Is Cybersecurity Still Worth It in the AI Era?",
+          "url": "https://www.youtube.com/watch?v=cbJs1GPIU50",
+          "isShort": false,
+          "publishedAt": "2026-11-16T13:40:11+00:00",
+          "views": 18632,
+          "likes": 320
+        }
+      ],
+      "scrapedAtUtc": "2026-12-06T02:19:33.812Z",
+      "sampleTier": "free_unredacted_proof"
+    },
+    {
+      "channelId": "UCqcbQf6yw5KzRoDDcZ_wBSw",
+      "channelName": "Wes Roth",
+      "handle": "@WesRoth",
+      "channelUrl": "https://www.youtube.com/channel/UCqcbQf6yw5KzRoDDcZ_wBSw",
+      "handleUrl": "https://www.youtube.com/@WesRoth",
+      "country": "United States",
+      "joinedDate": "Joined May 31, 2020",
+      "primaryVertical": "ai_llms_research",
+      "verticals": [
+        "ai_llms_research"
+      ],
+      "discoverySource": "curated_seed",
+      "metrics": {
+        "subscribers": 337000,
+        "totalChannelViews": 70911370,
+        "videoCount": 900,
+        "recentVideosSampled": 15,
+        "longFormVideosCount": 15,
+        "shortsCount": 0,
+        "medianLongFormViews": 177195,
+        "avgLongFormViews": 157287,
+        "p75LongFormViews": 212209,
+        "medianRecentViews": 177195,
+        "avgRecentViews": 157287,
+        "avgLikeRatePct": 1.32,
+        "viewsToSubsRatioPct": 52.58,
+        "uploadsLast30d": 15,
+        "daysSinceLastUpload": 0
+      },
+      "contactStack": {
+        "contactabilityTier": "A_DIRECT_SPONSOR_CONTACT",
+        "primaryEmail": "wesroth@smoothmedia.co",
+        "primaryEmailRole": "talent_agency",
+        "primaryEmailMxHost": "aspmx.l.google.com",
+        "verifiedEmailsCount": 1,
+        "verifiedEmails": [
+          {
+            "email": "wesroth@smoothmedia.co",
+            "roleType": "talent_agency",
+            "sources": [
+              "youtube_about",
+              "video_description"
+            ],
+            "mxVerified": true,
+            "mxHost": "aspmx.l.google.com"
+          }
+        ],
+        "sponsorBookingUrls": [],
+        "creatorWebsites": [
+          "https://natural20.com"
+        ],
+        "socialLinks": {
+          "x": null,
+          "github": null,
+          "linkedin": null,
+          "discord": null,
+          "newsletter": null
+        }
+      },
+      "sponsorshipIntel": {
+        "acceptsSponsorshipsProven": true,
+        "sponsoredVideosCount": 2,
+        "sponsoredVideoRatioPct": 13.3,
+        "activeSponsorsCount": 2,
+        "activeSponsors": [
+          {
+            "brand": "Manus",
+            "domain": "manus.im",
+            "category": "ai_platform",
+            "occurrencesInRecentVideos": 1,
+            "latestSponsoredDate": "2026-12-05T14:30:08+00:00",
+            "promoCode": null,
+            "sponsorUrl": null,
+            "evidenceVideoUrl": "https://www.youtube.com/watch?v=JPbv050mJhQ",
+            "evidenceVideoTitle": "Manus AI built a FULL game and trailer...",
+            "evidenceSnippet": "This video is sponsored by Manus.",
+            "detectionMethod": "explicit_disclosure"
+          },
+          {
+            "brand": "Hostinger",
+            "domain": "hostinger.com",
+            "category": "hosting_cloud",
+            "occurrencesInRecentVideos": 1,
+            "latestSponsoredDate": "2026-11-21T10:02:45+00:00",
+            "promoCode": "WESROTH",
+            "sponsorUrl": "https://www.hostinger.com/wesrothvps",
+            "evidenceVideoUrl": "https://www.youtube.com/watch?v=AxQE_ash8b8",
+            "evidenceVideoTitle": "AI just BROKE SaaS...",
+            "evidenceSnippet": "Build and run your own AI projects on Hostinger: https://www.hostinger.com/wesrothvps",
+            "detectionMethod": "known_sponsor_domain_context"
+          }
+        ],
+        "pricingBasisViews": 177195,
+        "estimatedCpmRangeUsd": [
+          25,
+          45
+        ],
+        "estimatedSponsorshipUsdLow": 4450,
+        "estimatedSponsorshipUsdHigh": 7950,
+        "estimationModel": "median_recent_longform_views_x_b2b_vertical_cpm_benchmark",
+        "sponsorReadinessScore": 92,
+        "scoreBreakdown": {
+          "reachPts": 20,
+          "recencyPts": 10,
+          "contactPts": 30,
+          "sponsorProofPts": 21,
+          "vitalityPts": 11
+        }
+      },
+      "latestVideoSample": [
+        {
+          "videoId": "JPbv050mJhQ",
+          "title": "Manus AI built a FULL game and trailer...",
+          "url": "https://www.youtube.com/watch?v=JPbv050mJhQ",
+          "isShort": false,
+          "publishedAt": "2026-12-05T14:30:08+00:00",
+          "views": 18481,
+          "likes": 274
+        },
+        {
+          "videoId": "uM1_BbokF6Y",
+          "title": "OpenAI's denies P=BQP  claims",
+          "url": "https://www.youtube.com/watch?v=uM1_BbokF6Y",
+          "isShort": false,
+          "publishedAt": "2026-12-05T10:22:52+00:00",
+          "views": 65286,
+          "likes": 964
+        },
+        {
+          "videoId": "hW-DwhEY8FA",
+          "title": "Anthropic just triggered an EMERGENCY panel...",
+          "url": "https://www.youtube.com/watch?v=hW-DwhEY8FA",
+          "isShort": false,
+          "publishedAt": "2026-11-30T05:31:54+00:00",
+          "views": 313513,
+          "likes": 4011
+        }
+      ],
+      "scrapedAtUtc": "2026-12-06T02:19:33.812Z",
+      "sampleTier": "free_unredacted_proof"
+    },
+    {
+      "channelId": "UCn8ujwUInbJkBhffxqAPBVQ",
+      "channelName": "Dave Ebbelaar",
+      "handle": "@daveebbelaar",
+      "channelUrl": "https://www.youtube.com/channel/UCn8ujwUInbJkBhffxqAPBVQ",
+      "handleUrl": "https://www.youtube.com/@daveebbelaar",
+      "country": "Netherlands",
+      "joinedDate": "Joined Jul 1, 2012",
+      "primaryVertical": "devtools_engineering",
+      "verticals": [
+        "devtools_engineering",
+        "ai_llms_research"
+      ],
+      "discoverySource": "curated_seed",
+      "metrics": {
+        "subscribers": 313000,
+        "totalChannelViews": 12557884,
+        "videoCount": 134,
+        "recentVideosSampled": 15,
+        "longFormVideosCount": 15,
+        "shortsCount": 0,
+        "medianLongFormViews": 22662,
+        "avgLongFormViews": 51352,
+        "p75LongFormViews": 34922,
+        "medianRecentViews": 22662,
+        "avgRecentViews": 51352,
+        "avgLikeRatePct": 1.51,
+        "viewsToSubsRatioPct": 7.24,
+        "uploadsLast30d": 4,
+        "daysSinceLastUpload": 0
+      },
+      "contactStack": {
+        "contactabilityTier": "B_MX_VERIFIED_BUSINESS_EMAIL",
+        "primaryEmail": "info@datalumina.com",
+        "primaryEmailRole": "business_general",
+        "primaryEmailMxHost": "aspmx.l.google.com",
+        "verifiedEmailsCount": 1,
+        "verifiedEmails": [
+          {
+            "email": "info@datalumina.com",
+            "roleType": "business_general",
+            "sources": [
+              "creator_website"
+            ],
+            "mxVerified": true,
+            "mxHost": "aspmx.l.google.com"
+          }
+        ],
+        "sponsorBookingUrls": [],
+        "creatorWebsites": [
+          "https://academy.datalumina.com",
+          "https://get.glaido.com/dave"
+        ],
+        "socialLinks": {
+          "x": null,
+          "github": null,
+          "linkedin": null,
+          "discord": null,
+          "newsletter": null
+        }
+      },
+      "sponsorshipIntel": {
+        "acceptsSponsorshipsProven": true,
+        "sponsoredVideosCount": 2,
+        "sponsoredVideoRatioPct": 13.3,
+        "activeSponsorsCount": 1,
+        "activeSponsors": [
+          {
+            "brand": "Hostinger",
+            "domain": "hostinger.com",
+            "category": "hosting_cloud",
+            "occurrencesInRecentVideos": 2,
+            "latestSponsoredDate": "2026-10-30T17:13:44+00:00",
+            "promoCode": "DAVEVPS",
+            "sponsorUrl": "https://hostinger.com/davevps",
+            "evidenceVideoUrl": "https://www.youtube.com/watch?v=XzjSx7u9mGw",
+            "evidenceVideoTitle": "AI Engineering Full Course - Build and Deploy a Real AI App",
+            "evidenceSnippet": "💻 Grab the Hostinger Black Friday Deal: https://hostinger.com/davevps",
+            "detectionMethod": "known_sponsor_domain_context"
+          }
+        ],
+        "pricingBasisViews": 22662,
+        "estimatedCpmRangeUsd": [
+          30,
+          50
+        ],
+        "estimatedSponsorshipUsdLow": 700,
+        "estimatedSponsorshipUsdHigh": 1150,
+        "estimationModel": "median_recent_longform_views_x_b2b_vertical_cpm_benchmark",
+        "sponsorReadinessScore": 72,
+        "scoreBreakdown": {
+          "reachPts": 14,
+          "recencyPts": 10,
+          "contactPts": 24,
+          "sponsorProofPts": 17,
+          "vitalityPts": 7
+        }
+      },
+      "latestVideoSample": [
+        {
+          "videoId": "Vh-PYa86ZBA",
+          "title": "How to Freelance in Tech Without Quitting Your 9-5",
+          "url": "https://www.youtube.com/watch?v=Vh-PYa86ZBA",
+          "isShort": false,
+          "publishedAt": "2026-12-05T16:52:03+00:00",
+          "views": 4954,
+          "likes": 72
+        },
+        {
+          "videoId": "ayPHxPGLjVc",
+          "title": "6 Boring But In Demand AI Projects That Pay Really Well",
+          "url": "https://www.youtube.com/watch?v=ayPHxPGLjVc",
+          "isShort": false,
+          "publishedAt": "2026-11-23T15:04:58+00:00",
+          "views": 21206,
+          "likes": 362
+        },
+        {
+          "videoId": "ijinE_RBmYc",
+          "title": "Don’t Start Freelancing in Tech Until You Know This",
+          "url": "https://www.youtube.com/watch?v=ijinE_RBmYc",
+          "isShort": false,
+          "publishedAt": "2026-11-13T17:40:39+00:00",
+          "views": 34922,
+          "likes": 238
+        }
+      ],
+      "scrapedAtUtc": "2026-12-06T02:19:33.812Z",
+      "sampleTier": "free_unredacted_proof"
+    },
+    {
+      "channelId": "UCwOILzAcxK5CM2M7oRBuWSg",
+      "channelName": "SaaStr AI",
+      "handle": "@Saastr",
+      "channelUrl": "https://www.youtube.com/channel/UCwOILzAcxK5CM2M7oRBuWSg",
+      "handleUrl": "https://www.youtube.com/@Saastr",
+      "country": "United States",
+      "joinedDate": "Joined Feb 23, 2015",
+      "primaryVertical": "saas_indie_startups",
+      "verticals": [
+        "saas_indie_startups"
+      ],
+      "discoverySource": "curated_seed",
+      "metrics": {
+        "subscribers": 249000,
+        "totalChannelViews": 11401966,
+        "videoCount": 2624,
+        "recentVideosSampled": 15,
+        "longFormVideosCount": 1,
+        "shortsCount": 14,
+        "medianLongFormViews": 10938,
+        "avgLongFormViews": 10938,
+        "p75LongFormViews": 10938,
+        "medianRecentViews": 328,
+        "avgRecentViews": 1082,
+        "avgLikeRatePct": 0.54,
+        "viewsToSubsRatioPct": 0.13,
+        "uploadsLast30d": 15,
+        "daysSinceLastUpload": 0
+      },
+      "contactStack": {
+        "contactabilityTier": "A_DIRECT_SPONSOR_CONTACT",
+        "primaryEmail": null,
+        "primaryEmailRole": null,
+        "primaryEmailMxHost": null,
+        "verifiedEmailsCount": 0,
+        "verifiedEmails": [],
+        "sponsorBookingUrls": [
+          "https://saastrannual.com/sponsors"
+        ],
+        "creatorWebsites": [
+          "https://saastr.ai",
+          "https://saastrannual.com",
+          "https://saastrfund.com"
+        ],
+        "socialLinks": {
+          "x": null,
+          "github": null,
+          "linkedin": null,
+          "discord": null,
+          "newsletter": null
+        }
+      },
+      "sponsorshipIntel": {
+        "acceptsSponsorshipsProven": true,
+        "sponsoredVideosCount": 1,
+        "sponsoredVideoRatioPct": 6.7,
+        "activeSponsorsCount": 1,
+        "activeSponsors": [
+          {
+            "brand": "Northwest Registered Agent",
+            "domain": null,
+            "category": "tech_b2b",
+            "occurrencesInRecentVideos": 1,
+            "latestSponsoredDate": "2026-12-02T14:00:09+00:00",
+            "promoCode": null,
+            "sponsorUrl": null,
+            "evidenceVideoUrl": "https://www.youtube.com/watch?v=SVcgq0OogmU",
+            "evidenceVideoTitle": "The Agents Are Routing Around You. Here's What They Actually Pick. (The Agents #019)",
+            "evidenceSnippet": "This episode is brought to you by Northwest Registered Agent. When you're building a company, the last thing you want to worry about is compliance. Northwest Registered Agent gives",
+            "detectionMethod": "explicit_disclosure"
+          }
+        ],
+        "pricingBasisViews": 328,
+        "estimatedCpmRangeUsd": [
+          35,
+          55
+        ],
+        "estimatedSponsorshipUsdLow": 250,
+        "estimatedSponsorshipUsdHigh": 450,
+        "estimationModel": "median_recent_longform_views_x_b2b_vertical_cpm_benchmark",
+        "sponsorReadinessScore": 65,
+        "scoreBreakdown": {
+          "reachPts": 6,
+          "recencyPts": 10,
+          "contactPts": 30,
+          "sponsorProofPts": 17,
+          "vitalityPts": 2
+        }
+      },
+      "latestVideoSample": [
+        {
+          "videoId": "_LZeS0sHIo8",
+          "title": "Marketing Automation Is Dead",
+          "url": "https://www.youtube.com/watch?v=_LZeS0sHIo8",
+          "isShort": true,
+          "publishedAt": "2026-12-05T18:03:28+00:00",
+          "views": 164,
+          "likes": 2
+        },
+        {
+          "videoId": "4chhSN7QzRQ",
+          "title": "Legacy Cannot Pivot",
+          "url": "https://www.youtube.com/watch?v=4chhSN7QzRQ",
+          "isShort": true,
+          "publishedAt": "2026-12-04T18:04:29+00:00",
+          "views": 390,
+          "likes": 5
+        },
+        {
+          "videoId": "Quv05ZGQ528",
+          "title": "Agents Buy in 30 Seconds",
+          "url": "https://www.youtube.com/watch?v=Quv05ZGQ528",
+          "isShort": true,
+          "publishedAt": "2026-12-03T18:02:36+00:00",
+          "views": 567,
+          "likes": 6
+        }
+      ],
+      "scrapedAtUtc": "2026-12-06T02:19:33.812Z",
+      "sampleTier": "free_unredacted_proof"
+    },
+    {
+      "channelId": "UCP7WmQ_U4GB3K51Od9QvM0w",
+      "channelName": "David Bombal",
+      "handle": "@davidbombal",
+      "channelUrl": "https://www.youtube.com/channel/UCP7WmQ_U4GB3K51Od9QvM0w",
+      "handleUrl": "https://www.youtube.com/@davidbombal",
+      "country": "United Kingdom",
+      "joinedDate": "Joined Feb 6, 2008",
+      "primaryVertical": "cloud_devops_security",
+      "verticals": [
+        "cloud_devops_security"
+      ],
+      "discoverySource": "curated_seed",
+      "metrics": {
+        "subscribers": 3130000,
+        "totalChannelViews": 419792426,
+        "videoCount": 2289,
+        "recentVideosSampled": 15,
+        "longFormVideosCount": 6,
+        "shortsCount": 9,
+        "medianLongFormViews": 149083,
+        "avgLongFormViews": 164228,
+        "p75LongFormViews": 168270,
+        "medianRecentViews": 124993,
+        "avgRecentViews": 149479,
+        "avgLikeRatePct": 1.44,
+        "viewsToSubsRatioPct": 4.76,
+        "uploadsLast30d": 8,
+        "daysSinceLastUpload": 4
+      },
+      "contactStack": {
+        "contactabilityTier": "A_DIRECT_SPONSOR_CONTACT",
+        "primaryEmail": "sponsors@davidbombal.com",
+        "primaryEmailRole": "sponsor_direct",
+        "primaryEmailMxHost": "mx00.ionos.co.uk",
+        "verifiedEmailsCount": 3,
+        "verifiedEmails": [
+          {
+            "email": "sponsors@davidbombal.com",
+            "roleType": "sponsor_direct",
+            "sources": [
+              "video_description"
+            ],
+            "mxVerified": true,
+            "mxHost": "mx00.ionos.co.uk"
+          },
+          {
+            "email": "sales@davidbombal.com",
+            "roleType": "sponsor_direct",
+            "sources": [
+              "creator_website"
+            ],
+            "mxVerified": true,
+            "mxHost": "mx00.ionos.co.uk"
+          },
+          {
+            "email": "support@davidbombal.com",
+            "roleType": "business_general",
+            "sources": [
+              "creator_website"
+            ],
+            "mxVerified": true,
+            "mxHost": "mx00.ionos.co.uk"
+          }
+        ],
+        "sponsorBookingUrls": [],
+        "creatorWebsites": [
+          "https://davidbombal.com"
+        ],
+        "socialLinks": {
+          "x": "https://twitter.com/davidbombal",
+          "github": null,
+          "linkedin": "https://linkedin.com/in/davidbombal",
+          "discord": null,
+          "newsletter": null,
+          "instagram": "https://instagram.com/davidbombal"
+        }
+      },
+      "sponsorshipIntel": {
+        "acceptsSponsorshipsProven": true,
+        "sponsoredVideosCount": 3,
+        "sponsoredVideoRatioPct": 20,
+        "activeSponsorsCount": 3,
+        "activeSponsors": [
+          {
+            "brand": "Proton VPN",
+            "domain": "protonvpn.com",
+            "category": "security_privacy",
+            "occurrencesInRecentVideos": 1,
+            "latestSponsoredDate": "2026-11-08T15:00:14+00:00",
+            "promoCode": null,
+            "sponsorUrl": "https://protonvpn.com/davidbombal",
+            "evidenceVideoUrl": "https://www.youtube.com/watch?v=o_19eye8L9o",
+            "evidenceVideoTitle": "He Invented the USB Rubber Ducky to Fix Printers!",
+            "evidenceSnippet": "Big thanks to Proton VPN for sponsoring this video. To get a 75% discount on Proton VPN this Black Friday month, please use the following link: https://protonvpn.com/davidbombal",
+            "detectionMethod": "known_sponsor_domain_context"
+          },
+          {
+            "brand": "Proton",
+            "domain": "proton.me",
+            "category": "security_privacy",
+            "occurrencesInRecentVideos": 1,
+            "latestSponsoredDate": "2026-11-01T15:00:22+00:00",
+            "promoCode": null,
+            "sponsorUrl": "http://proton.me/drive/davidbombal",
+            "evidenceVideoUrl": "https://www.youtube.com/watch?v=2pFGYJXhnfw",
+            "evidenceVideoTitle": "Your Smart Device Is Tracking You More Than You Think",
+            "evidenceSnippet": "Big thanks to Proton Drive for sponsoring this video. You can use my link http://proton.me/drive/davidbombal to sign up for Proton Drive and get 40% discount.",
+            "detectionMethod": "known_sponsor_domain_context"
+          },
+          {
+            "brand": "ThreatLocker",
+            "domain": "threatlocker.com",
+            "category": "security_privacy",
+            "occurrencesInRecentVideos": 1,
+            "latestSponsoredDate": "2026-10-23T14:00:20+00:00",
+            "promoCode": null,
+            "sponsorUrl": "https://www.threatlocker.com/davidbombal",
+            "evidenceVideoUrl": "https://www.youtube.com/watch?v=KU2UONdNl1Y",
+            "evidenceVideoTitle": "How Police Can Track Your Phone",
+            "evidenceSnippet": "Big thanks to ThreatLocker for sponsoring my trip to Black Hat USA 2026 and also for sponsoring this video. To start your free trial with ThreatLocker please use the following link",
+            "detectionMethod": "known_sponsor_domain_context"
+          }
+        ],
+        "pricingBasisViews": 149083,
+        "estimatedCpmRangeUsd": [
+          30,
+          50
+        ],
+        "estimatedSponsorshipUsdLow": 4450,
+        "estimatedSponsorshipUsdHigh": 7450,
+        "estimationModel": "median_recent_longform_views_x_b2b_vertical_cpm_benchmark",
+        "sponsorReadinessScore": 92,
+        "scoreBreakdown": {
+          "reachPts": 20,
+          "recencyPts": 10,
+          "contactPts": 30,
+          "sponsorProofPts": 25,
+          "vitalityPts": 7
+        }
+      },
+      "latestVideoSample": [
+        {
+          "videoId": "1qBOZInykM0",
+          "title": "VLANs are not enough. You need to isolate all devices.",
+          "url": "https://www.youtube.com/watch?v=1qBOZInykM0",
+          "isShort": false,
+          "publishedAt": "2026-12-01T15:00:16+00:00",
+          "views": 170561,
+          "likes": 695
+        },
+        {
+          "videoId": "qYwcI6rnpYA",
+          "title": "Free AI Security Training? Here’s How",
+          "url": "https://www.youtube.com/watch?v=qYwcI6rnpYA",
+          "isShort": true,
+          "publishedAt": "2026-11-16T15:09:07+00:00",
+          "views": 209854,
+          "likes": 1865
+        },
+        {
+          "videoId": "4MC19u7WFhs",
+          "title": "Why This USB Acts Like a Keyboard",
+          "url": "https://www.youtube.com/watch?v=4MC19u7WFhs",
+          "isShort": true,
+          "publishedAt": "2026-11-15T18:00:24+00:00",
+          "views": 86613,
+          "likes": 2406
+        }
+      ],
+      "scrapedAtUtc": "2026-12-06T02:19:33.812Z",
+      "sampleTier": "free_unredacted_proof"
+    },
+    {
+      "channelId": "UCL0J4MLEdLP0-UyLu0hCktg",
+      "channelName": "The Defiant",
+      "handle": "@TheDefiant",
+      "channelUrl": "https://www.youtube.com/channel/UCL0J4MLEdLP0-UyLu0hCktg",
+      "handleUrl": "https://www.youtube.com/@TheDefiant",
+      "country": "United States",
+      "joinedDate": "Joined Jul 23, 2020",
+      "primaryVertical": "crypto_web3_defi",
+      "verticals": [
+        "crypto_web3_defi"
+      ],
+      "discoverySource": "curated_seed",
+      "metrics": {
+        "subscribers": 130000,
+        "totalChannelViews": 8011232,
+        "videoCount": 1567,
+        "recentVideosSampled": 15,
+        "longFormVideosCount": 12,
+        "shortsCount": 3,
+        "medianLongFormViews": 1083,
+        "avgLongFormViews": 1327,
+        "p75LongFormViews": 1180,
+        "medianRecentViews": 977,
+        "avgRecentViews": 1085,
+        "avgLikeRatePct": 0.71,
+        "viewsToSubsRatioPct": 0.83,
+        "uploadsLast30d": 8,
+        "daysSinceLastUpload": 2
+      },
+      "contactStack": {
+        "contactabilityTier": "A_DIRECT_SPONSOR_CONTACT",
+        "primaryEmail": "sponsors@thedefiant.io",
+        "primaryEmailRole": "sponsor_direct",
+        "primaryEmailMxHost": "aspmx.l.google.com",
+        "verifiedEmailsCount": 2,
+        "verifiedEmails": [
+          {
+            "email": "sponsors@thedefiant.io",
+            "roleType": "sponsor_direct",
+            "sources": [
+              "video_description"
+            ],
+            "mxVerified": true,
+            "mxHost": "aspmx.l.google.com"
+          },
+          {
+            "email": "editorial@thedefiant.io",
+            "roleType": "business_general",
+            "sources": [
+              "video_description"
+            ],
+            "mxVerified": true,
+            "mxHost": "aspmx.l.google.com"
+          }
+        ],
+        "sponsorBookingUrls": [],
+        "creatorWebsites": [
+          "https://thedefiant.io",
+          "https://t.me/DefiantNews"
+        ],
+        "socialLinks": {
+          "x": "https://twitter.com/DefiantNews",
+          "github": null,
+          "linkedin": null,
+          "discord": null,
+          "newsletter": "https://newsletter.thedefiant.io",
+          "instagram": "https://instagram.com/thedefiant.io"
+        }
+      },
+      "sponsorshipIntel": {
+        "acceptsSponsorshipsProven": true,
+        "sponsoredVideosCount": 0,
+        "sponsoredVideoRatioPct": 0,
+        "activeSponsorsCount": 0,
+        "activeSponsors": [],
+        "pricingBasisViews": 1083,
+        "estimatedCpmRangeUsd": [
+          30,
+          50
+        ],
+        "estimatedSponsorshipUsdLow": 250,
+        "estimatedSponsorshipUsdHigh": 450,
+        "estimationModel": "median_recent_longform_views_x_b2b_vertical_cpm_benchmark",
+        "sponsorReadinessScore": 58,
+        "scoreBreakdown": {
+          "reachPts": 6,
+          "recencyPts": 10,
+          "contactPts": 30,
+          "sponsorProofPts": 10,
+          "vitalityPts": 2
+        }
+      },
+      "latestVideoSample": [
+        {
+          "videoId": "5to1rNy4zzM",
+          "title": "Quantum Breaking Crypto? / Lido Launches Lending w.  Muriel Médard &  Izzy Passadis",
+          "url": "https://www.youtube.com/watch?v=5to1rNy4zzM",
+          "isShort": false,
+          "publishedAt": "2026-12-04T05:53:08+00:00",
+          "views": 1180,
+          "likes": 10
+        },
+        {
+          "videoId": "dUp5_q4yUSU",
+          "title": "Anthropic Now Below Its IPO Price. ANT Tokens Face Their First Stress Test",
+          "url": "https://www.youtube.com/watch?v=dUp5_q4yUSU",
+          "isShort": false,
+          "publishedAt": "2026-11-26T05:48:14+00:00",
+          "views": 1076,
+          "likes": 4
+        },
+        {
+          "videoId": "BQJ_NXlJEDI",
+          "title": "Arthur Hayes: The AI Bubble Will Pop, and the Bailout Will Send Bitcoin Flying",
+          "url": "https://www.youtube.com/watch?v=BQJ_NXlJEDI",
+          "isShort": false,
+          "publishedAt": "2026-11-24T21:34:08+00:00",
+          "views": 3979,
+          "likes": 51
+        }
+      ],
+      "scrapedAtUtc": "2026-12-06T02:19:33.812Z",
+      "sampleTier": "free_unredacted_proof"
+    },
+    {
+      "channelId": "UCINkul2kgQYqt4GuD-352DQ",
+      "channelName": "Derek Cheung | AI Agents Automation",
+      "handle": "@derekcheungsa",
+      "channelUrl": "https://www.youtube.com/channel/UCINkul2kgQYqt4GuD-352DQ",
+      "handleUrl": "https://www.youtube.com/@derekcheungsa",
+      "country": "Canada",
+      "joinedDate": "Joined Aug 31, 2022",
+      "primaryVertical": "ai_agents_automation",
+      "verticals": [
+        "ai_agents_automation",
+        "ai_llms_research"
+      ],
+      "discoverySource": "youtube_search:AI coding agents tutorial",
+      "metrics": {
+        "subscribers": 445000,
+        "totalChannelViews": 10163710,
+        "videoCount": 126,
+        "recentVideosSampled": 15,
+        "longFormVideosCount": 10,
+        "shortsCount": 5,
+        "medianLongFormViews": 86700,
+        "avgLongFormViews": 87903,
+        "p75LongFormViews": 94687,
+        "medianRecentViews": 80541,
+        "avgRecentViews": 58756,
+        "avgLikeRatePct": 0.19,
+        "viewsToSubsRatioPct": 19.48,
+        "uploadsLast30d": 6,
+        "daysSinceLastUpload": 5
+      },
+      "contactStack": {
+        "contactabilityTier": "C_WEBSITE_OR_SOCIAL_ONLY",
+        "primaryEmail": null,
+        "primaryEmailRole": null,
+        "primaryEmailMxHost": null,
+        "verifiedEmailsCount": 0,
+        "verifiedEmails": [],
+        "sponsorBookingUrls": [],
+        "creatorWebsites": [],
+        "socialLinks": {
+          "x": "https://twitter.com/derekcheungsa",
+          "github": null,
+          "linkedin": null,
+          "discord": null,
+          "newsletter": null
+        }
+      },
+      "sponsorshipIntel": {
+        "acceptsSponsorshipsProven": true,
+        "sponsoredVideosCount": 4,
+        "sponsoredVideoRatioPct": 26.7,
+        "activeSponsorsCount": 3,
+        "activeSponsors": [
+          {
+            "brand": "Readdy AI",
+            "domain": "readdy.ai",
+            "category": "ai_devtools",
+            "occurrencesInRecentVideos": 2,
+            "latestSponsoredDate": "2026-10-28T00:19:48+00:00",
+            "promoCode": null,
+            "sponsorUrl": "https://readdy.ai/?via=derek",
+            "evidenceVideoUrl": "https://www.youtube.com/watch?v=fJLPnsvzS8Y",
+            "evidenceVideoTitle": "I Built an Entire Agency with One Tool #Shorts",
+            "evidenceSnippet": "🎁 Code DEREK = 20% off (up to 52% with the yearly plan) 👉 https://readdy.ai/?via=derek",
+            "detectionMethod": "known_sponsor_domain_context"
+          },
+          {
+            "brand": "Cleeng",
+            "domain": "cleeng.com",
+            "category": "tech_b2b",
+            "occurrencesInRecentVideos": 1,
+            "latestSponsoredDate": "2026-11-30T22:03:28+00:00",
+            "promoCode": null,
+            "sponsorUrl": "https://cleeng.com?utm_source=YouTube&utm_medium=influencer&utm_campaign=derekcheung",
+            "evidenceVideoUrl": "https://www.youtube.com/watch?v=h4C6WfK3vhg",
+            "evidenceVideoTitle": "I Let Claude Run My Subscription Business (Cleeng MCP Server)",
+            "evidenceSnippet": "Learn more about the Cleeng MCP Server: https://cleeng.com?utm_source=YouTube&utm_medium=influencer&utm_campaign=derekcheung",
+            "detectionMethod": "paid_utm_url"
+          },
+          {
+            "brand": "CapCut",
+            "domain": null,
+            "category": "tech_b2b",
+            "occurrencesInRecentVideos": 1,
+            "latestSponsoredDate": "2026-11-22T14:02:51+00:00",
+            "promoCode": null,
+            "sponsorUrl": null,
+            "evidenceVideoUrl": "https://www.youtube.com/watch?v=FjPtjZfXpW4",
+            "evidenceVideoTitle": "ChatGPT Video Editing: Turn a Long Video into a Short with CapCut",
+            "evidenceSnippet": "Thanks to CapCut for sponsoring this video.",
+            "detectionMethod": "explicit_disclosure"
+          }
+        ],
+        "pricingBasisViews": 86700,
+        "estimatedCpmRangeUsd": [
+          35,
+          55
+        ],
+        "estimatedSponsorshipUsdLow": 3050,
+        "estimatedSponsorshipUsdHigh": 4750,
+        "estimationModel": "median_recent_longform_views_x_b2b_vertical_cpm_benchmark",
+        "sponsorReadinessScore": 69,
+        "scoreBreakdown": {
+          "reachPts": 17,
+          "recencyPts": 10,
+          "contactPts": 10,
+          "sponsorProofPts": 25,
+          "vitalityPts": 7
+        }
+      },
+      "latestVideoSample": [
+        {
+          "videoId": "h4C6WfK3vhg",
+          "title": "I Let Claude Run My Subscription Business (Cleeng MCP Server)",
+          "url": "https://www.youtube.com/watch?v=h4C6WfK3vhg",
+          "isShort": false,
+          "publishedAt": "2026-11-30T22:03:28+00:00",
+          "views": 29423,
+          "likes": 20
+        },
+        {
+          "videoId": "FjPtjZfXpW4",
+          "title": "ChatGPT Video Editing: Turn a Long Video into a Short with CapCut",
+          "url": "https://www.youtube.com/watch?v=FjPtjZfXpW4",
+          "isShort": false,
+          "publishedAt": "2026-11-22T14:02:51+00:00",
+          "views": 86305,
+          "likes": 40
+        },
+        {
+          "videoId": "rAAg3tSGYdY",
+          "title": "I Built a Competitor Price Tracker in n8n + ScrapingBee (Free)",
+          "url": "https://www.youtube.com/watch?v=rAAg3tSGYdY",
+          "isShort": false,
+          "publishedAt": "2026-11-19T12:16:18+00:00",
+          "views": 86024,
+          "likes": 29
+        }
+      ],
+      "scrapedAtUtc": "2026-12-06T02:19:33.812Z",
+      "sampleTier": "free_unredacted_proof"
+    },
+    {
+      "channelId": "UCbY9xX3_jW5c2fjlZVBI4cg",
+      "channelName": "TheAIGRID",
+      "handle": "@TheAiGrid",
+      "channelUrl": "https://www.youtube.com/channel/UCbY9xX3_jW5c2fjlZVBI4cg",
+      "handleUrl": "https://www.youtube.com/@TheAiGrid",
+      "country": "United Kingdom",
+      "joinedDate": "Joined Jan 17, 2023",
+      "primaryVertical": "ai_llms_research",
+      "verticals": [
+        "ai_llms_research"
+      ],
+      "discoverySource": "curated_seed",
+      "metrics": {
+        "subscribers": 419000,
+        "totalChannelViews": 74616226,
+        "videoCount": 1055,
+        "recentVideosSampled": 15,
+        "longFormVideosCount": 14,
+        "shortsCount": 1,
+        "medianLongFormViews": 157560,
+        "avgLongFormViews": 197679,
+        "p75LongFormViews": 199303,
+        "medianRecentViews": 157510,
+        "avgRecentViews": 184643,
+        "avgLikeRatePct": 1.17,
+        "viewsToSubsRatioPct": 37.6,
+        "uploadsLast30d": 15,
+        "daysSinceLastUpload": 3
+      },
+      "contactStack": {
+        "contactabilityTier": "A_DIRECT_SPONSOR_CONTACT",
+        "primaryEmail": "aigrid@faiz.mov",
+        "primaryEmailRole": "talent_agency",
+        "primaryEmailMxHost": "aspmx.l.google.com",
+        "verifiedEmailsCount": 1,
+        "verifiedEmails": [
+          {
+            "email": "aigrid@faiz.mov",
+            "roleType": "talent_agency",
+            "sources": [
+              "youtube_about",
+              "video_description"
+            ],
+            "mxVerified": true,
+            "mxHost": "aspmx.l.google.com"
+          }
+        ],
+        "sponsorBookingUrls": [],
+        "creatorWebsites": [],
+        "socialLinks": {
+          "x": null,
+          "github": null,
+          "linkedin": null,
+          "discord": null,
+          "newsletter": null
+        }
+      },
+      "sponsorshipIntel": {
+        "acceptsSponsorshipsProven": true,
+        "sponsoredVideosCount": 2,
+        "sponsoredVideoRatioPct": 13.3,
+        "activeSponsorsCount": 2,
+        "activeSponsors": [
+          {
+            "brand": "Walter Writes AI",
+            "domain": "walterwrites.ai",
+            "category": "tech_b2b",
+            "occurrencesInRecentVideos": 1,
+            "latestSponsoredDate": "2026-11-20T21:15:04+00:00",
+            "promoCode": null,
+            "sponsorUrl": "https://walterwrites.ai/",
+            "evidenceVideoUrl": "https://www.youtube.com/watch?v=VUazcvYqU30",
+            "evidenceVideoTitle": "This Tool Makes AI Writing Sound Scarily Human",
+            "evidenceSnippet": "#ad Sponsored by Walter Writes AI. Try it free → https://walterwrites.ai/",
+            "detectionMethod": "explicit_disclosure"
+          },
+          {
+            "brand": "Aura",
+            "domain": "aura.com",
+            "category": "security_privacy",
+            "occurrencesInRecentVideos": 1,
+            "latestSponsoredDate": "2026-11-12T19:15:10+00:00",
+            "promoCode": null,
+            "sponsorUrl": "https://app.tryaura.dev/auth/signup?code=THEAIGRID&utm_medium=creator&utm_campaign=launch",
+            "evidenceVideoUrl": "https://www.youtube.com/watch?v=VMraE40YKrU",
+            "evidenceVideoTitle": "Anthropic Just Got a BIG Problem… Gemini 4 Carbon Is Here",
+            "evidenceSnippet": "This video is sponsored by Aura! Ever wished you had an extra pair of hands when developing your game? Aura brings a team of AI agents into Unreal Engine and Unity to help you buil",
+            "detectionMethod": "paid_utm_url"
+          }
+        ],
+        "pricingBasisViews": 157560,
+        "estimatedCpmRangeUsd": [
+          25,
+          45
+        ],
+        "estimatedSponsorshipUsdLow": 3950,
+        "estimatedSponsorshipUsdHigh": 7100,
+        "estimationModel": "median_recent_longform_views_x_b2b_vertical_cpm_benchmark",
+        "sponsorReadinessScore": 90,
+        "scoreBreakdown": {
+          "reachPts": 20,
+          "recencyPts": 10,
+          "contactPts": 30,
+          "sponsorProofPts": 21,
+          "vitalityPts": 9
+        }
+      },
+      "latestVideoSample": [
+        {
+          "videoId": "lR41BPcjxj8",
+          "title": "Claude's New AI Breakthrough Is a Warning for Everyone",
+          "url": "https://www.youtube.com/watch?v=lR41BPcjxj8",
+          "isShort": false,
+          "publishedAt": "2026-12-03T00:30:10+00:00",
+          "views": 157610,
+          "likes": 1440
+        },
+        {
+          "videoId": "buOTDWCIoQg",
+          "title": "What AI Insiders Actually Expect In 2027",
+          "url": "https://www.youtube.com/watch?v=buOTDWCIoQg",
+          "isShort": false,
+          "publishedAt": "2026-11-29T20:00:12+00:00",
+          "views": 424203,
+          "likes": 3889
+        },
+        {
+          "videoId": "IdraRU3BJGk",
+          "title": "How Google Just TOOK OVER The AI Industry (Neon, Hydrogen And Carbon)",
+          "url": "https://www.youtube.com/watch?v=IdraRU3BJGk",
+          "isShort": false,
+          "publishedAt": "2026-11-27T21:15:28+00:00",
+          "views": 91627,
+          "likes": 1204
+        }
+      ],
+      "scrapedAtUtc": "2026-12-06T02:19:33.812Z",
+      "sampleTier": "free_unredacted_proof"
+    },
+    {
+      "channelId": "UCZUyPT9DkJWmS_DzdOi7RIA",
+      "channelName": "Caleb Curry",
+      "handle": "@codebreakthrough",
+      "channelUrl": "https://www.youtube.com/channel/UCZUyPT9DkJWmS_DzdOi7RIA",
+      "handleUrl": "https://www.youtube.com/@codebreakthrough",
+      "country": "United States",
+      "joinedDate": "Joined Aug 18, 2009",
+      "primaryVertical": "devtools_engineering",
+      "verticals": [
+        "devtools_engineering"
+      ],
+      "discoverySource": "youtube_search:Python backend API programming",
+      "metrics": {
+        "subscribers": 749000,
+        "totalChannelViews": 64982298,
+        "videoCount": 1966,
+        "recentVideosSampled": 15,
+        "longFormVideosCount": 9,
+        "shortsCount": 6,
+        "medianLongFormViews": 20896,
+        "avgLongFormViews": 35972,
+        "p75LongFormViews": 52616,
+        "medianRecentViews": 8334,
+        "avgRecentViews": 22640,
+        "avgLikeRatePct": 2.58,
+        "viewsToSubsRatioPct": 2.79,
+        "uploadsLast30d": 15,
+        "daysSinceLastUpload": 0
+      },
+      "contactStack": {
+        "contactabilityTier": "A_DIRECT_SPONSOR_CONTACT",
+        "primaryEmail": "partnerships@calebcurry.com",
+        "primaryEmailRole": "sponsor_direct",
+        "primaryEmailMxHost": "aspmx.l.google.com",
+        "verifiedEmailsCount": 1,
+        "verifiedEmails": [
+          {
+            "email": "partnerships@calebcurry.com",
+            "roleType": "sponsor_direct",
+            "sources": [
+              "youtube_about"
+            ],
+            "mxVerified": true,
+            "mxHost": "aspmx.l.google.com"
+          }
+        ],
+        "sponsorBookingUrls": [],
+        "creatorWebsites": [
+          "https://codebreakthrough.com/free-software-engineering-fundamentals"
+        ],
+        "socialLinks": {
+          "x": null,
+          "github": null,
+          "linkedin": "https://linkedin.com/in/calebcurry",
+          "discord": null,
+          "newsletter": null,
+          "instagram": "https://instagram.com/calebcurry",
+          "tiktok": "https://tiktok.com/@calebcurry"
+        }
+      },
+      "sponsorshipIntel": {
+        "acceptsSponsorshipsProven": true,
+        "sponsoredVideosCount": 0,
+        "sponsoredVideoRatioPct": 0,
+        "activeSponsorsCount": 0,
+        "activeSponsors": [],
+        "pricingBasisViews": 20896,
+        "estimatedCpmRangeUsd": [
+          30,
+          50
+        ],
+        "estimatedSponsorshipUsdLow": 650,
+        "estimatedSponsorshipUsdHigh": 1050,
+        "estimationModel": "median_recent_longform_views_x_b2b_vertical_cpm_benchmark",
+        "sponsorReadinessScore": 70,
+        "scoreBreakdown": {
+          "reachPts": 14,
+          "recencyPts": 10,
+          "contactPts": 30,
+          "sponsorProofPts": 10,
+          "vitalityPts": 6
+        }
+      },
+      "latestVideoSample": [
+        {
+          "videoId": "pFD-njnTbRs",
+          "title": "Code is cheap now...",
+          "url": "https://www.youtube.com/watch?v=pFD-njnTbRs",
+          "isShort": false,
+          "publishedAt": "2026-12-05T17:17:28+00:00",
+          "views": 14086,
+          "likes": 272
+        },
+        {
+          "videoId": "l1X9_4NsnyI",
+          "title": "PostgreSQL Tutorial for Beginners - Full Course (1.5 Hours!)",
+          "url": "https://www.youtube.com/watch?v=l1X9_4NsnyI",
+          "isShort": false,
+          "publishedAt": "2026-12-04T18:06:48+00:00",
+          "views": 8334,
+          "likes": 180
+        },
+        {
+          "videoId": "9jigJQ5y8qg",
+          "title": "Apache Cassandra Database for Beginners - Learn NoSQL (Full Course)",
+          "url": "https://www.youtube.com/watch?v=9jigJQ5y8qg",
+          "isShort": false,
+          "publishedAt": "2026-12-01T18:26:09+00:00",
+          "views": 5161,
+          "likes": 67
+        }
+      ],
+      "scrapedAtUtc": "2026-12-06T02:19:33.812Z",
+      "sampleTier": "free_unredacted_proof"
+    },
+    {
+      "channelId": "UCHoBKQDRkJcOY2BO47q5Ruw",
+      "channelName": "Rob Walling",
+      "handle": "@RobWalling",
+      "channelUrl": "https://www.youtube.com/channel/UCHoBKQDRkJcOY2BO47q5Ruw",
+      "handleUrl": "https://www.youtube.com/@RobWalling",
+      "country": "United States",
+      "joinedDate": "Joined Nov 1, 2019",
+      "primaryVertical": "saas_indie_startups",
+      "verticals": [
+        "saas_indie_startups"
+      ],
+      "discoverySource": "curated_seed",
+      "metrics": {
+        "subscribers": 132000,
+        "totalChannelViews": 7996216,
+        "videoCount": 560,
+        "recentVideosSampled": 15,
+        "longFormVideosCount": 15,
+        "shortsCount": 0,
+        "medianLongFormViews": 14196,
+        "avgLongFormViews": 61265,
+        "p75LongFormViews": 26307,
+        "medianRecentViews": 14196,
+        "avgRecentViews": 61265,
+        "avgLikeRatePct": 1.81,
+        "viewsToSubsRatioPct": 10.75,
+        "uploadsLast30d": 2,
+        "daysSinceLastUpload": 13
+      },
+      "contactStack": {
+        "contactabilityTier": "B_MX_VERIFIED_BUSINESS_EMAIL",
+        "primaryEmail": "tr***@microconf.com",
+        "primaryEmailRole": "business_general",
+        "primaryEmailMxHost": "aspmx.l.google.com",
+        "verifiedEmailsCount": 2,
+        "verifiedEmails": [
+          {
+            "email": "tr***@microconf.com",
+            "roleType": "business_general",
+            "sources": [
+              "video_description"
+            ],
+            "mxVerified": true,
+            "mxHost": "aspmx.l.google.com"
+          },
+          {
+            "email": "su***@microconf.com",
+            "roleType": "business_general",
+            "sources": [
+              "creator_website"
+            ],
+            "mxVerified": true,
+            "mxHost": "aspmx.l.google.com"
+          }
+        ],
+        "sponsorBookingUrls": [],
+        "creatorWebsites": [
+          "https://microconf.com",
+          "https://tinyseed.com",
+          "https://startupsfortherestofus.com",
+          "https://robwalling.com/books"
+        ],
+        "socialLinks": {
+          "x": "https://twitter.com/robwalling",
+          "github": null,
+          "linkedin": null,
+          "discord": null,
+          "newsletter": null
+        },
+        "redactionNote": "Contact email redacted in preview row. Full unredacted dataset available via $79 USDC one-time pack, $149/mo feed, or x402 API."
+      },
+      "sponsorshipIntel": {
+        "acceptsSponsorshipsProven": false,
+        "sponsoredVideosCount": 0,
+        "sponsoredVideoRatioPct": 0,
+        "activeSponsorsCount": 0,
+        "activeSponsors": [],
+        "pricingBasisViews": 14196,
+        "estimatedCpmRangeUsd": [
+          35,
+          55
+        ],
+        "estimatedSponsorshipUsdLow": 500,
+        "estimatedSponsorshipUsdHigh": 800,
+        "estimationModel": "median_recent_longform_views_x_b2b_vertical_cpm_benchmark",
+        "sponsorReadinessScore": 51,
+        "scoreBreakdown": {
+          "reachPts": 10,
+          "recencyPts": 8,
+          "contactPts": 24,
+          "sponsorProofPts": 0,
+          "vitalityPts": 9
+        }
+      },
+      "latestVideoSample": [
+        {
+          "videoId": "pGLDgeCBvM8",
+          "title": "We Left Slack to Save $128K. It Backfired",
+          "url": "https://www.youtube.com/watch?v=pGLDgeCBvM8",
+          "isShort": false,
+          "publishedAt": "2026-11-22T17:00:11+00:00",
+          "views": 12271,
+          "likes": 90
+        },
+        {
+          "videoId": "vO2GShQ_vFg",
+          "title": "Start a SaaS From $0 to $10K/Month in 2026",
+          "url": "https://www.youtube.com/watch?v=vO2GShQ_vFg",
+          "isShort": false,
+          "publishedAt": "2026-11-08T17:00:19+00:00",
+          "views": 26307,
+          "likes": 439
+        },
+        {
+          "videoId": "USMn-t3F9I8",
+          "title": "Don’t Quit Your SaaS Until You Watch This",
+          "url": "https://www.youtube.com/watch?v=USMn-t3F9I8",
+          "isShort": false,
+          "publishedAt": "2026-10-25T16:00:08+00:00",
+          "views": 27307,
+          "likes": 330
+        }
+      ],
+      "scrapedAtUtc": "2026-12-06T02:19:33.812Z",
+      "sampleTier": "free_preview_redacted"
+    },
+    {
+      "channelId": "UCgdTVe88YVSrOZ9qKumhULQ",
+      "channelName": "Hardware Haven",
+      "handle": "@HardwareHaven",
+      "channelUrl": "https://www.youtube.com/channel/UCgdTVe88YVSrOZ9qKumhULQ",
+      "handleUrl": "https://www.youtube.com/@HardwareHaven",
+      "country": "United States",
+      "joinedDate": "Joined Dec 21, 2021",
+      "primaryVertical": "cloud_devops_security",
+      "verticals": [
+        "cloud_devops_security"
+      ],
+      "discoverySource": "curated_seed",
+      "metrics": {
+        "subscribers": 511000,
+        "totalChannelViews": 80797389,
+        "videoCount": 219,
+        "recentVideosSampled": 15,
+        "longFormVideosCount": 12,
+        "shortsCount": 3,
+        "medianLongFormViews": 325657,
+        "avgLongFormViews": 601002,
+        "p75LongFormViews": 862873,
+        "medianRecentViews": 325091,
+        "avgRecentViews": 508396,
+        "avgLikeRatePct": 2.01,
+        "viewsToSubsRatioPct": 63.73,
+        "uploadsLast30d": 3,
+        "daysSinceLastUpload": 7
+      },
+      "contactStack": {
+        "contactabilityTier": "A_DIRECT_SPONSOR_CONTACT",
+        "primaryEmail": "in***@hardwarehaven.media",
+        "primaryEmailRole": "business_general",
+        "primaryEmailMxHost": "aspmx.l.google.com",
+        "verifiedEmailsCount": 1,
+        "verifiedEmails": [
+          {
+            "email": "in***@hardwarehaven.media",
+            "roleType": "business_general",
+            "sources": [
+              "creator_website"
+            ],
+            "mxVerified": true,
+            "mxHost": "aspmx.l.google.com"
+          }
+        ],
+        "sponsorBookingUrls": [
+          "https://hardwarehaven.media/sponsors-and-policy"
+        ],
+        "creatorWebsites": [
+          "https://floatplane.com/channel/hardwarehaven",
+          "https://hardwarehaven.media/haven-store"
+        ],
+        "socialLinks": {
+          "x": null,
+          "github": null,
+          "linkedin": null,
+          "discord": null,
+          "newsletter": null,
+          "patreon": "https://patreon.com/hardwarehaven",
+          "instagram": "https://instagram.com/hardware.haven"
+        },
+        "redactionNote": "Contact email redacted in preview row. Full unredacted dataset available via $79 USDC one-time pack, $149/mo feed, or x402 API."
+      },
+      "sponsorshipIntel": {
+        "acceptsSponsorshipsProven": true,
+        "sponsoredVideosCount": 5,
+        "sponsoredVideoRatioPct": 33.3,
+        "activeSponsorsCount": 2,
+        "activeSponsors": [
+          {
+            "brand": "Monarch Money",
+            "domain": "monarchmoney.com",
+            "category": "fintech",
+            "occurrencesInRecentVideos": 4,
+            "latestSponsoredDate": "2026-11-14T17:19:26+00:00",
+            "promoCode": null,
+            "sponsorUrl": "https://monarchmoney.yt.link/7cgQrWm",
+            "evidenceVideoUrl": "https://www.youtube.com/watch?v=_5Ey1wfRqgM",
+            "evidenceVideoTitle": "It Took Me TWO YEARS to Finally Build this Home Server",
+            "evidenceSnippet": "Thanks to Monarch for partnering with me! Start your free trial and get 50% off your first year of total money clarity using my link https://monarchmoney.yt.link/7cgQrWm or code hh",
+            "detectionMethod": "explicit_disclosure"
+          },
+          {
+            "brand": "UGREEN",
+            "domain": "ugreen.com",
+            "category": "hardware_tech",
+            "occurrencesInRecentVideos": 1,
+            "latestSponsoredDate": "2026-11-21T17:15:59+00:00",
+            "promoCode": null,
+            "sponsorUrl": "https://shop.us.ugreen.com/n47HLg",
+            "evidenceVideoUrl": "https://www.youtube.com/watch?v=w4fUKE0RvS8",
+            "evidenceVideoTitle": "No Thanks Amazon... I'll Do THIS Instead.",
+            "evidenceSnippet": "- Black Friday on UGREEN.com (up to 40% OFF, until 12/2): https://shop.us.ugreen.com/n47HLg",
+            "detectionMethod": "known_sponsor_domain_context"
+          }
+        ],
+        "pricingBasisViews": 325657,
+        "estimatedCpmRangeUsd": [
+          30,
+          50
+        ],
+        "estimatedSponsorshipUsdLow": 9750,
+        "estimatedSponsorshipUsdHigh": 16300,
+        "estimationModel": "median_recent_longform_views_x_b2b_vertical_cpm_benchmark",
+        "sponsorReadinessScore": 90,
+        "scoreBreakdown": {
+          "reachPts": 20,
+          "recencyPts": 8,
+          "contactPts": 30,
+          "sponsorProofPts": 21,
+          "vitalityPts": 11
+        }
+      },
+      "latestVideoSample": [
+        {
+          "videoId": "n8_NhQvsfMY",
+          "title": "This $56 NAS Case is WILD",
+          "url": "https://www.youtube.com/watch?v=n8_NhQvsfMY",
+          "isShort": false,
+          "publishedAt": "2026-11-28T17:16:50+00:00",
+          "views": 326223,
+          "likes": 6167
+        },
+        {
+          "videoId": "w4fUKE0RvS8",
+          "title": "No Thanks Amazon... I'll Do THIS Instead.",
+          "url": "https://www.youtube.com/watch?v=w4fUKE0RvS8",
+          "isShort": false,
+          "publishedAt": "2026-11-21T17:15:59+00:00",
+          "views": 862873,
+          "likes": 11005
+        },
+        {
+          "videoId": "_5Ey1wfRqgM",
+          "title": "It Took Me TWO YEARS to Finally Build this Home Server",
+          "url": "https://www.youtube.com/watch?v=_5Ey1wfRqgM",
+          "isShort": false,
+          "publishedAt": "2026-11-14T17:19:26+00:00",
+          "views": 325091,
+          "likes": 6642
+        }
+      ],
+      "scrapedAtUtc": "2026-12-06T02:19:33.812Z",
+      "sampleTier": "free_preview_redacted"
+    },
+    {
+      "channelId": "UCbLhGKVY-bJPcawebgtNfbw",
+      "channelName": "Altcoin Daily",
+      "handle": "@AltcoinDaily",
+      "channelUrl": "https://www.youtube.com/channel/UCbLhGKVY-bJPcawebgtNfbw",
+      "handleUrl": "https://www.youtube.com/@AltcoinDaily",
+      "country": "United States",
+      "joinedDate": "Joined Jan 29, 2018",
+      "primaryVertical": "crypto_web3_defi",
+      "verticals": [
+        "crypto_web3_defi"
+      ],
+      "discoverySource": "curated_seed",
+      "metrics": {
+        "subscribers": 1660000,
+        "totalChannelViews": 314720046,
+        "videoCount": 3998,
+        "recentVideosSampled": 15,
+        "longFormVideosCount": 9,
+        "shortsCount": 6,
+        "medianLongFormViews": 61763,
+        "avgLongFormViews": 67346,
+        "p75LongFormViews": 86463,
+        "medianRecentViews": 38090,
+        "avgRecentViews": 55887,
+        "avgLikeRatePct": 2.67,
+        "viewsToSubsRatioPct": 3.72,
+        "uploadsLast30d": 15,
+        "daysSinceLastUpload": 0
+      },
+      "contactStack": {
+        "contactabilityTier": "B_MX_VERIFIED_BUSINESS_EMAIL",
+        "primaryEmail": "in***@gmail.com",
+        "primaryEmailRole": "business_general",
+        "primaryEmailMxHost": "gmail-smtp-in.l.google.com",
+        "verifiedEmailsCount": 1,
+        "verifiedEmails": [
+          {
+            "email": "in***@gmail.com",
+            "roleType": "business_general",
+            "sources": [
+              "video_description"
+            ],
+            "mxVerified": true,
+            "mxHost": "gmail-smtp-in.l.google.com"
+          }
+        ],
+        "sponsorBookingUrls": [],
+        "creatorWebsites": [],
+        "socialLinks": {
+          "x": "https://x.com/AltcoinDaily",
+          "github": null,
+          "linkedin": null,
+          "discord": null,
+          "newsletter": null,
+          "instagram": "https://instagram.com/thealtcoindaily",
+          "tiktok": "https://tiktok.com/@thealtcoindaily"
+        },
+        "redactionNote": "Contact email redacted in preview row. Full unredacted dataset available via $79 USDC one-time pack, $149/mo feed, or x402 API."
+      },
+      "sponsorshipIntel": {
+        "acceptsSponsorshipsProven": false,
+        "sponsoredVideosCount": 0,
+        "sponsoredVideoRatioPct": 0,
+        "activeSponsorsCount": 0,
+        "activeSponsors": [],
+        "pricingBasisViews": 61763,
+        "estimatedCpmRangeUsd": [
+          30,
+          50
+        ],
+        "estimatedSponsorshipUsdLow": 1850,
+        "estimatedSponsorshipUsdHigh": 3100,
+        "estimationModel": "median_recent_longform_views_x_b2b_vertical_cpm_benchmark",
+        "sponsorReadinessScore": 57,
+        "scoreBreakdown": {
+          "reachPts": 17,
+          "recencyPts": 10,
+          "contactPts": 24,
+          "sponsorProofPts": 0,
+          "vitalityPts": 6
+        }
+      },
+      "latestVideoSample": [
+        {
+          "videoId": "3rlYIzpKbvM",
+          "title": "Bitcoin Selloff Worsens.. WTF Is Happening To Crypto?! (3 experts)",
+          "url": "https://www.youtube.com/watch?v=3rlYIzpKbvM",
+          "isShort": false,
+          "publishedAt": "2026-12-06T00:41:06+00:00",
+          "views": 5687,
+          "likes": 545
+        },
+        {
+          "videoId": "W1AfBQ2csDI",
+          "title": "Bitcoin vs Stocks in 2027",
+          "url": "https://www.youtube.com/watch?v=W1AfBQ2csDI",
+          "isShort": true,
+          "publishedAt": "2026-12-05T13:30:34+00:00",
+          "views": 7125,
+          "likes": 126
+        },
+        {
+          "videoId": "8ZN07szunK0",
+          "title": "Crypto is done?",
+          "url": "https://www.youtube.com/watch?v=8ZN07szunK0",
+          "isShort": true,
+          "publishedAt": "2026-12-04T23:00:17+00:00",
+          "views": 160809,
+          "likes": 3549
+        }
+      ],
+      "scrapedAtUtc": "2026-12-06T02:19:33.812Z",
+      "sampleTier": "free_preview_redacted"
+    },
+    {
+      "channelId": "UCMwVTLZIRRUyyVrkjDpn4pA",
+      "channelName": "Cole Medin",
+      "handle": "@ColeMedin",
+      "channelUrl": "https://www.youtube.com/channel/UCMwVTLZIRRUyyVrkjDpn4pA",
+      "handleUrl": "https://www.youtube.com/@ColeMedin",
+      "country": "United States",
+      "joinedDate": "Joined Aug 14, 2012",
+      "primaryVertical": "ai_agents_automation",
+      "verticals": [
+        "ai_agents_automation",
+        "ai_llms_research",
+        "devtools_engineering"
+      ],
+      "discoverySource": "curated_seed",
+      "metrics": {
+        "subscribers": 234000,
+        "totalChannelViews": 14011130,
+        "videoCount": 350,
+        "recentVideosSampled": 15,
+        "longFormVideosCount": 11,
+        "shortsCount": 4,
+        "medianLongFormViews": 18761,
+        "avgLongFormViews": 19198,
+        "p75LongFormViews": 21245,
+        "medianRecentViews": 12464,
+        "avgRecentViews": 14696,
+        "avgLikeRatePct": 1.27,
+        "viewsToSubsRatioPct": 8.02,
+        "uploadsLast30d": 15,
+        "daysSinceLastUpload": 1
+      },
+      "contactStack": {
+        "contactabilityTier": "C_WEBSITE_OR_SOCIAL_ONLY",
+        "primaryEmail": null,
+        "primaryEmailRole": null,
+        "primaryEmailMxHost": null,
+        "verifiedEmailsCount": 0,
+        "verifiedEmails": [],
+        "sponsorBookingUrls": [],
+        "creatorWebsites": [
+          "https://dynamous.ai/second-brain-bootcamp"
+        ],
+        "socialLinks": {
+          "x": "https://x.com/cole_medin",
+          "github": null,
+          "linkedin": null,
+          "discord": null,
+          "newsletter": null,
+          "instagram": "https://instagram.com/cole_medin"
+        },
+        "redactionNote": "Contact email redacted in preview row. Full unredacted dataset available via $79 USDC one-time pack, $149/mo feed, or x402 API."
+      },
+      "sponsorshipIntel": {
+        "acceptsSponsorshipsProven": true,
+        "sponsoredVideosCount": 4,
+        "sponsoredVideoRatioPct": 26.7,
+        "activeSponsorsCount": 4,
+        "activeSponsors": [
+          {
+            "brand": "MongoDB",
+            "domain": "mongodb.com",
+            "category": "devtools_infra",
+            "occurrencesInRecentVideos": 1,
+            "latestSponsoredDate": "2026-11-20T15:14:53+00:00",
+            "promoCode": null,
+            "sponsorUrl": null,
+            "evidenceVideoUrl": "https://www.youtube.com/watch?v=k87Iqft91j8",
+            "evidenceVideoTitle": "The Most Dangerous AI Agent Is an Overly Helpful One (It's Not Why You Think)",
+            "evidenceSnippet": "This video is sponsored by MongoDB. Thank you to MongoDB for partnering on this one!",
+            "detectionMethod": "explicit_disclosure"
+          },
+          {
+            "brand": "OpenRouter",
+            "domain": "openrouter.ai",
+            "category": "ai_infra",
+            "occurrencesInRecentVideos": 1,
+            "latestSponsoredDate": "2026-11-19T01:00:01+00:00",
+            "promoCode": null,
+            "sponsorUrl": null,
+            "evidenceVideoUrl": "https://www.youtube.com/watch?v=a90pZ1DSyls",
+            "evidenceVideoTitle": "This Skill Turns Claude Code Into an Expert Video Editor (I'm Giving It Away)",
+            "evidenceSnippet": "This video is sponsored by OpenRouter. Thank you to OpenRouter for partnering on this one!",
+            "detectionMethod": "explicit_disclosure"
+          },
+          {
+            "brand": "LangChain",
+            "domain": "langchain.com",
+            "category": "ai_devtools",
+            "occurrencesInRecentVideos": 1,
+            "latestSponsoredDate": "2026-11-16T23:51:15+00:00",
+            "promoCode": null,
+            "sponsorUrl": "https://www.langchain.com/referral/cole-medin?utm_medium=creator&utm_source=youtube&utm_campaign=q3-2026_cole-medin-integrated-1_aw",
+            "evidenceVideoUrl": "https://www.youtube.com/watch?v=r5iPi8RL7A8",
+            "evidenceVideoTitle": "5 Types of AI Software Factories Clearly Explained",
+            "evidenceSnippet": "https://www.langchain.com/referral/cole-medin?utm_medium=creator&utm_source=youtube&utm_campaign=q3-2026_cole-medin-integrated-1_aw",
+            "detectionMethod": "paid_utm_url"
+          },
+          {
+            "brand": "Dynatrace",
+            "domain": "dynatrace.com",
+            "category": "devtools_infra",
+            "occurrencesInRecentVideos": 1,
+            "latestSponsoredDate": "2026-11-12T14:20:07+00:00",
+            "promoCode": null,
+            "sponsorUrl": null,
+            "evidenceVideoUrl": "https://www.youtube.com/watch?v=rBUb_OA-73o",
+            "evidenceVideoTitle": "Your Coding Agent Has a MASSIVE Blind Spot (You Need to Fix It)",
+            "evidenceSnippet": "Thanks to Dynatrace for sponsoring this video and working with me on it!",
+            "detectionMethod": "explicit_disclosure"
+          }
+        ],
+        "pricingBasisViews": 18761,
+        "estimatedCpmRangeUsd": [
+          35,
+          55
+        ],
+        "estimatedSponsorshipUsdLow": 650,
+        "estimatedSponsorshipUsdHigh": 1050,
+        "estimationModel": "median_recent_longform_views_x_b2b_vertical_cpm_benchmark",
+        "sponsorReadinessScore": 66,
+        "scoreBreakdown": {
+          "reachPts": 14,
+          "recencyPts": 10,
+          "contactPts": 10,
+          "sponsorProofPts": 25,
+          "vitalityPts": 7
+        }
+      },
+      "latestVideoSample": [
+        {
+          "videoId": "f2s7AwqAd3Y",
+          "title": "Agentic RAG runs up a token bill on every question",
+          "url": "https://www.youtube.com/watch?v=f2s7AwqAd3Y",
+          "isShort": true,
+          "publishedAt": "2026-12-04T22:57:14+00:00",
+          "views": 1419,
+          "likes": 29
+        },
+        {
+          "videoId": "JyM5PgNwF2o",
+          "title": "Best platform for production RAG across documents, tables, and images",
+          "url": "https://www.youtube.com/watch?v=JyM5PgNwF2o",
+          "isShort": false,
+          "publishedAt": "2026-12-04T22:56:13+00:00",
+          "views": 6892,
+          "likes": 37
+        },
+        {
+          "videoId": "KNaiEGPfzhc",
+          "title": "Your AI Prompts Should Feel a Little Delusional (Apparently)",
+          "url": "https://www.youtube.com/watch?v=KNaiEGPfzhc",
+          "isShort": false,
+          "publishedAt": "2026-12-03T01:00:10+00:00",
+          "views": 16952,
+          "likes": 185
+        }
+      ],
+      "scrapedAtUtc": "2026-12-06T02:19:33.812Z",
+      "sampleTier": "free_preview_redacted"
+    },
+    {
+      "channelId": "UCMcoud_ZW7cfxeIugBflSBw",
+      "channelName": "Riley Brown",
+      "handle": "@rileybrownai",
+      "channelUrl": "https://www.youtube.com/channel/UCMcoud_ZW7cfxeIugBflSBw",
+      "handleUrl": "https://www.youtube.com/@rileybrownai",
+      "country": null,
+      "joinedDate": "Joined Apr 5, 2018",
+      "primaryVertical": "ai_llms_research",
+      "verticals": [
+        "ai_llms_research",
+        "ai_agents_automation"
+      ],
+      "discoverySource": "curated_seed",
+      "metrics": {
+        "subscribers": 320000,
+        "totalChannelViews": 19635307,
+        "videoCount": 246,
+        "recentVideosSampled": 15,
+        "longFormVideosCount": 7,
+        "shortsCount": 8,
+        "medianLongFormViews": 76708,
+        "avgLongFormViews": 95401,
+        "p75LongFormViews": 99829,
+        "medianRecentViews": 25344,
+        "avgRecentViews": 107162,
+        "avgLikeRatePct": 2.13,
+        "viewsToSubsRatioPct": 23.97,
+        "uploadsLast30d": 15,
+        "daysSinceLastUpload": 1
+      },
+      "contactStack": {
+        "contactabilityTier": "A_DIRECT_SPONSOR_CONTACT",
+        "primaryEmail": "ri***@rakugomedia.com",
+        "primaryEmailRole": "talent_agency",
+        "primaryEmailMxHost": "aspmx.l.google.com",
+        "verifiedEmailsCount": 1,
+        "verifiedEmails": [
+          {
+            "email": "ri***@rakugomedia.com",
+            "roleType": "talent_agency",
+            "sources": [
+              "youtube_about"
+            ],
+            "mxVerified": true,
+            "mxHost": "aspmx.l.google.com"
+          }
+        ],
+        "sponsorBookingUrls": [],
+        "creatorWebsites": [
+          "https://agentnative.inc"
+        ],
+        "socialLinks": {
+          "x": "https://twitter.com/rileybrown",
+          "github": null,
+          "linkedin": null,
+          "discord": null,
+          "newsletter": null,
+          "instagram": "https://instagram.com/realrileybrown"
+        },
+        "redactionNote": "Contact email redacted in preview row. Full unredacted dataset available via $79 USDC one-time pack, $149/mo feed, or x402 API."
+      },
+      "sponsorshipIntel": {
+        "acceptsSponsorshipsProven": true,
+        "sponsoredVideosCount": 2,
+        "sponsoredVideoRatioPct": 13.3,
+        "activeSponsorsCount": 2,
+        "activeSponsors": [
+          {
+            "brand": "OpenAI",
+            "domain": "openai.com",
+            "category": "ai_platform",
+            "occurrencesInRecentVideos": 1,
+            "latestSponsoredDate": "2026-12-04T22:11:04+00:00",
+            "promoCode": null,
+            "sponsorUrl": null,
+            "evidenceVideoUrl": "https://www.youtube.com/watch?v=djB-2L5STiA",
+            "evidenceVideoTitle": "I Finally Figured Out ChatGPT Dots (It’s Scary Good)",
+            "evidenceSnippet": "Thanks to OpenAI for sponsoring this video. @ChatGPT #ChatGPT_Partner",
+            "detectionMethod": "explicit_disclosure"
+          },
+          {
+            "brand": "Revolut",
+            "domain": "revolut.com",
+            "category": "fintech",
+            "occurrencesInRecentVideos": 1,
+            "latestSponsoredDate": "2026-11-18T19:35:33+00:00",
+            "promoCode": null,
+            "sponsorUrl": "https://get.revolut.com/Kjth/wckmph0o",
+            "evidenceVideoUrl": "https://www.youtube.com/watch?v=7N1AE5Y87GU",
+            "evidenceVideoTitle": "How I Actually Use Claude Artifacts (Full Guide)",
+            "evidenceSnippet": "Sponsored by Revolut. Open a Revolut Business account through my link and get $200 when you add a minimum of $0.01 to your account: https://get.revolut.com/Kjth/wckmph0o",
+            "detectionMethod": "known_sponsor_domain_context"
+          }
+        ],
+        "pricingBasisViews": 76708,
+        "estimatedCpmRangeUsd": [
+          25,
+          45
+        ],
+        "estimatedSponsorshipUsdLow": 1900,
+        "estimatedSponsorshipUsdHigh": 3450,
+        "estimationModel": "median_recent_longform_views_x_b2b_vertical_cpm_benchmark",
+        "sponsorReadinessScore": 89,
+        "scoreBreakdown": {
+          "reachPts": 17,
+          "recencyPts": 10,
+          "contactPts": 30,
+          "sponsorProofPts": 21,
+          "vitalityPts": 11
+        }
+      },
+      "latestVideoSample": [
+        {
+          "videoId": "djB-2L5STiA",
+          "title": "I Finally Figured Out ChatGPT Dots (It’s Scary Good)",
+          "url": "https://www.youtube.com/watch?v=djB-2L5STiA",
+          "isShort": false,
+          "publishedAt": "2026-12-04T22:11:04+00:00",
+          "views": 76708,
+          "likes": 1301
+        },
+        {
+          "videoId": "aSuy4w23eZI",
+          "title": "Build an interactive learning site with AI",
+          "url": "https://www.youtube.com/watch?v=aSuy4w23eZI",
+          "isShort": true,
+          "publishedAt": "2026-12-04T17:27:25+00:00",
+          "views": 3742,
+          "likes": 104
+        },
+        {
+          "videoId": "d9DXwtHdqgw",
+          "title": "The New ChatGPT App Is WAY More Powerful Than You Think",
+          "url": "https://www.youtube.com/watch?v=d9DXwtHdqgw",
+          "isShort": false,
+          "publishedAt": "2026-12-03T17:53:32+00:00",
+          "views": 159484,
+          "likes": 1856
+        }
+      ],
+      "scrapedAtUtc": "2026-12-06T02:19:33.812Z",
+      "sampleTier": "free_preview_redacted"
+    },
+    {
+      "channelId": "UCWQaM7SpSECp9FELz-cHzuQ",
+      "channelName": "Dreams of Code",
+      "handle": "@dreamsofcode",
+      "channelUrl": "https://www.youtube.com/channel/UCWQaM7SpSECp9FELz-cHzuQ",
+      "handleUrl": "https://www.youtube.com/@dreamsofcode",
+      "country": "United States",
+      "joinedDate": "Joined Jan 15, 2019",
+      "primaryVertical": "devtools_engineering",
+      "verticals": [
+        "devtools_engineering"
+      ],
+      "discoverySource": "curated_seed",
+      "metrics": {
+        "subscribers": 211000,
+        "totalChannelViews": 16398983,
+        "videoCount": 122,
+        "recentVideosSampled": 15,
+        "longFormVideosCount": 15,
+        "shortsCount": 0,
+        "medianLongFormViews": 90176,
+        "avgLongFormViews": 102797,
+        "p75LongFormViews": 127173,
+        "medianRecentViews": 90176,
+        "avgRecentViews": 102797,
+        "avgLikeRatePct": 3.47,
+        "viewsToSubsRatioPct": 42.74,
+        "uploadsLast30d": 0,
+        "daysSinceLastUpload": 32
+      },
+      "contactStack": {
+        "contactabilityTier": "C_WEBSITE_OR_SOCIAL_ONLY",
+        "primaryEmail": null,
+        "primaryEmailRole": null,
+        "primaryEmailMxHost": null,
+        "verifiedEmailsCount": 0,
+        "verifiedEmails": [],
+        "sponsorBookingUrls": [],
+        "creatorWebsites": [
+          "https://dreamsofcode.io"
+        ],
+        "socialLinks": {
+          "x": "https://twitter.com/dreamsofcode_io",
+          "github": null,
+          "linkedin": null,
+          "discord": "https://discord.gg/zajQHRxTRJ",
+          "newsletter": null
+        },
+        "redactionNote": "Contact email redacted in preview row. Full unredacted dataset available via $79 USDC one-time pack, $149/mo feed, or x402 API."
+      },
+      "sponsorshipIntel": {
+        "acceptsSponsorshipsProven": true,
+        "sponsoredVideosCount": 13,
+        "sponsoredVideoRatioPct": 86.7,
+        "activeSponsorsCount": 5,
+        "activeSponsors": [
+          {
+            "brand": "Hostinger",
+            "domain": "hostinger.com",
+            "category": "hosting_cloud",
+            "occurrencesInRecentVideos": 5,
+            "latestSponsoredDate": "2026-11-03T16:00:25+00:00",
+            "promoCode": null,
+            "sponsorUrl": "https://hostinger.com/dreamsofcode",
+            "evidenceVideoUrl": "https://www.youtube.com/watch?v=zCzQ88aXV4g",
+            "evidenceVideoTitle": "Why I'm no longer using Docker (on a VPS)",
+            "evidenceSnippet": "To get your own VPS instance running NixOS, then head on over to https://hostinger.com/dreamsofcode and use DREAMSOFCODE to save 10% off.",
+            "detectionMethod": "known_sponsor_domain_context"
+          },
+          {
+            "brand": "Neon",
+            "domain": "neon.tech",
+            "category": "devtools_infra",
+            "occurrencesInRecentVideos": 3,
+            "latestSponsoredDate": "2026-09-27T15:00:21+00:00",
+            "promoCode": null,
+            "sponsorUrl": "https://get.neon.com/adzrYcA",
+            "evidenceVideoUrl": "https://www.youtube.com/watch?v=HfRQjix9tU4",
+            "evidenceVideoTitle": "I was wrong about Rust on the web",
+            "evidenceSnippet": "A part of this video was sponsored by Neon.",
+            "detectionMethod": "explicit_disclosure"
+          },
+          {
+            "brand": "Boot.dev",
+            "domain": "boot.dev",
+            "category": "edtech_dev",
+            "occurrencesInRecentVideos": 3,
+            "latestSponsoredDate": "2026-02-28T16:00:07+00:00",
+            "promoCode": null,
+            "sponsorUrl": "https://boot.dev/?promo=DREAMSOFCODE",
+            "evidenceVideoUrl": "https://www.youtube.com/watch?v=4LwTJpURhTY",
+            "evidenceVideoTitle": "The weirdest programming language I ever learned",
+            "evidenceSnippet": "Click this link https://boot.dev/?promo=DREAMSOFCODE and use my code DREAMSOFCODE to get 25% off your first payment for boot.dev",
+            "detectionMethod": "known_sponsor_domain_context"
+          },
+          {
+            "brand": "CodeRabbit",
+            "domain": "coderabbit.ai",
+            "category": "ai_devtools",
+            "occurrencesInRecentVideos": 1,
+            "latestSponsoredDate": "2026-08-16T15:00:10+00:00",
+            "promoCode": null,
+            "sponsorUrl": null,
+            "evidenceVideoUrl": "https://www.youtube.com/watch?v=bzYziksDslU",
+            "evidenceVideoTitle": "Writing code by hand is now an advantage",
+            "evidenceSnippet": "A section of this video was sponsored by CodeRabbit.",
+            "detectionMethod": "explicit_disclosure"
+          },
+          {
+            "brand": "Tailscale",
+            "domain": "tailscale.com",
+            "category": "devtools_infra",
+            "occurrencesInRecentVideos": 1,
+            "latestSponsoredDate": "2026-05-19T15:00:44+00:00",
+            "promoCode": "DREAMSOFCODE",
+            "sponsorUrl": "https://tailscale.com/dreamsofcode",
+            "evidenceVideoUrl": "https://www.youtube.com/watch?v=WkpEuogh3OY",
+            "evidenceVideoTitle": "I finally found a reason to build my own AI agent",
+            "evidenceSnippet": "Get started for free at https://tailscale.com/dreamsofcode - the personal plan is always free. And if you want to bring Tailscale to work, use code DREAMSOFCODE for 3 free months o",
+            "detectionMethod": "known_sponsor_domain_context"
+          }
+        ],
+        "pricingBasisViews": 90176,
+        "estimatedCpmRangeUsd": [
+          30,
+          50
+        ],
+        "estimatedSponsorshipUsdLow": 2700,
+        "estimatedSponsorshipUsdHigh": 4500,
+        "estimationModel": "median_recent_longform_views_x_b2b_vertical_cpm_benchmark",
+        "sponsorReadinessScore": 68,
+        "scoreBreakdown": {
+          "reachPts": 17,
+          "recencyPts": 3,
+          "contactPts": 10,
+          "sponsorProofPts": 25,
+          "vitalityPts": 13
+        }
+      },
+      "latestVideoSample": [
+        {
+          "videoId": "zCzQ88aXV4g",
+          "title": "Why I'm no longer using Docker (on a VPS)",
+          "url": "https://www.youtube.com/watch?v=zCzQ88aXV4g",
+          "isShort": false,
+          "publishedAt": "2026-11-03T16:00:25+00:00",
+          "views": 143024,
+          "likes": 3093
+        },
+        {
+          "videoId": "HfRQjix9tU4",
+          "title": "I was wrong about Rust on the web",
+          "url": "https://www.youtube.com/watch?v=HfRQjix9tU4",
+          "isShort": false,
+          "publishedAt": "2026-09-27T15:00:21+00:00",
+          "views": 90176,
+          "likes": 2138
+        },
+        {
+          "videoId": "bzYziksDslU",
+          "title": "Writing code by hand is now an advantage",
+          "url": "https://www.youtube.com/watch?v=bzYziksDslU",
+          "isShort": false,
+          "publishedAt": "2026-08-16T15:00:10+00:00",
+          "views": 403467,
+          "likes": 10265
+        }
+      ],
+      "scrapedAtUtc": "2026-12-06T02:19:33.812Z",
+      "sampleTier": "free_preview_redacted"
+    },
+    {
+      "channelId": "UCui4jxDaMb53Gdh-AZUTPAg",
+      "channelName": "Liam Ottley",
+      "handle": "@LiamOttley",
+      "channelUrl": "https://www.youtube.com/channel/UCui4jxDaMb53Gdh-AZUTPAg",
+      "handleUrl": "https://www.youtube.com/@LiamOttley",
+      "country": "New Zealand",
+      "joinedDate": "Joined May 29, 2018",
+      "primaryVertical": "saas_indie_startups",
+      "verticals": [
+        "saas_indie_startups",
+        "ai_llms_research",
+        "ai_agents_automation"
+      ],
+      "discoverySource": "curated_seed",
+      "metrics": {
+        "subscribers": 875000,
+        "totalChannelViews": 33875090,
+        "videoCount": 274,
+        "recentVideosSampled": 15,
+        "longFormVideosCount": 15,
+        "shortsCount": 0,
+        "medianLongFormViews": 17780,
+        "avgLongFormViews": 22242,
+        "p75LongFormViews": 27538,
+        "medianRecentViews": 17780,
+        "avgRecentViews": 22242,
+        "avgLikeRatePct": 0.97,
+        "viewsToSubsRatioPct": 2.03,
+        "uploadsLast30d": 4,
+        "daysSinceLastUpload": 4
+      },
+      "contactStack": {
+        "contactabilityTier": "B_MX_VERIFIED_BUSINESS_EMAIL",
+        "primaryEmail": "in***@morningside.ai",
+        "primaryEmailRole": "business_general",
+        "primaryEmailMxHost": "aspmx.l.google.com",
+        "verifiedEmailsCount": 1,
+        "verifiedEmails": [
+          {
+            "email": "in***@morningside.ai",
+            "roleType": "business_general",
+            "sources": [
+              "creator_website"
+            ],
+            "mxVerified": true,
+            "mxHost": "aspmx.l.google.com"
+          }
+        ],
+        "sponsorBookingUrls": [],
+        "creatorWebsites": [
+          "https://aaaaccelerator.com",
+          "https://morningside.ai"
+        ],
+        "socialLinks": {
+          "x": "https://x.com/liamottley_",
+          "github": null,
+          "linkedin": null,
+          "discord": null,
+          "newsletter": null,
+          "instagram": "https://instagram.com/liamottley"
+        },
+        "redactionNote": "Contact email redacted in preview row. Full unredacted dataset available via $79 USDC one-time pack, $149/mo feed, or x402 API."
+      },
+      "sponsorshipIntel": {
+        "acceptsSponsorshipsProven": false,
+        "sponsoredVideosCount": 0,
+        "sponsoredVideoRatioPct": 0,
+        "activeSponsorsCount": 0,
+        "activeSponsors": [],
+        "pricingBasisViews": 17780,
+        "estimatedCpmRangeUsd": [
+          35,
+          55
+        ],
+        "estimatedSponsorshipUsdLow": 600,
+        "estimatedSponsorshipUsdHigh": 1000,
+        "estimationModel": "median_recent_longform_views_x_b2b_vertical_cpm_benchmark",
+        "sponsorReadinessScore": 50,
+        "scoreBreakdown": {
+          "reachPts": 14,
+          "recencyPts": 10,
+          "contactPts": 24,
+          "sponsorProofPts": 0,
+          "vitalityPts": 2
+        }
+      },
+      "latestVideoSample": [
+        {
+          "videoId": "-oHGYJq9Hz0",
+          "title": "He Stopped Using AI & Had His Best Month Ever",
+          "url": "https://www.youtube.com/watch?v=-oHGYJq9Hz0",
+          "isShort": false,
+          "publishedAt": "2026-12-02T09:05:25+00:00",
+          "views": 8169,
+          "likes": 98
+        },
+        {
+          "videoId": "75n_pAmvG0c",
+          "title": "I Rebuilt This 8-Figure Sourcing Company With AI",
+          "url": "https://www.youtube.com/watch?v=75n_pAmvG0c",
+          "isShort": false,
+          "publishedAt": "2026-11-24T19:53:47+00:00",
+          "views": 12680,
+          "likes": 142
+        },
+        {
+          "videoId": "0k4x9YDrWMo",
+          "title": "6 Lessons From Installing AI in Your Business",
+          "url": "https://www.youtube.com/watch?v=0k4x9YDrWMo",
+          "isShort": false,
+          "publishedAt": "2026-11-20T20:00:12+00:00",
+          "views": 11399,
+          "likes": 164
+        }
+      ],
+      "scrapedAtUtc": "2026-12-06T02:19:33.812Z",
+      "sampleTier": "free_preview_redacted"
+    },
+    {
+      "channelId": "UCZNhwA1B5YqiY1nLzmM0ZRg",
+      "channelName": "Christian Lempa",
+      "handle": "@christianlempa",
+      "channelUrl": "https://www.youtube.com/channel/UCZNhwA1B5YqiY1nLzmM0ZRg",
+      "handleUrl": "https://www.youtube.com/@christianlempa",
+      "country": "Germany",
+      "joinedDate": "Joined Oct 30, 2019",
+      "primaryVertical": "cloud_devops_security",
+      "verticals": [
+        "cloud_devops_security"
+      ],
+      "discoverySource": "curated_seed",
+      "metrics": {
+        "subscribers": 278000,
+        "totalChannelViews": 29997166,
+        "videoCount": 359,
+        "recentVideosSampled": 15,
+        "longFormVideosCount": 15,
+        "shortsCount": 0,
+        "medianLongFormViews": 36364,
+        "avgLongFormViews": 34964,
+        "p75LongFormViews": 51477,
+        "medianRecentViews": 36364,
+        "avgRecentViews": 34964,
+        "avgLikeRatePct": 0.79,
+        "viewsToSubsRatioPct": 13.08,
+        "uploadsLast30d": 7,
+        "daysSinceLastUpload": 3
+      },
+      "contactStack": {
+        "contactabilityTier": "A_DIRECT_SPONSOR_CONTACT",
+        "primaryEmail": "ch***@makrwatch.com",
+        "primaryEmailRole": "talent_agency",
+        "primaryEmailMxHost": "aspmx.l.google.com",
+        "verifiedEmailsCount": 1,
+        "verifiedEmails": [
+          {
+            "email": "ch***@makrwatch.com",
+            "roleType": "talent_agency",
+            "sources": [
+              "youtube_about"
+            ],
+            "mxVerified": true,
+            "mxHost": "aspmx.l.google.com"
+          }
+        ],
+        "sponsorBookingUrls": [],
+        "creatorWebsites": [
+          "https://christianlempa.de"
+        ],
+        "socialLinks": {
+          "x": null,
+          "github": null,
+          "linkedin": null,
+          "discord": null,
+          "newsletter": null
+        },
+        "redactionNote": "Contact email redacted in preview row. Full unredacted dataset available via $79 USDC one-time pack, $149/mo feed, or x402 API."
+      },
+      "sponsorshipIntel": {
+        "acceptsSponsorshipsProven": true,
+        "sponsoredVideosCount": 6,
+        "sponsoredVideoRatioPct": 40,
+        "activeSponsorsCount": 5,
+        "activeSponsors": [
+          {
+            "brand": "Morph (Modelcode.ai)",
+            "domain": "modelcode.ai",
+            "category": "ai_devtools",
+            "occurrencesInRecentVideos": 2,
+            "latestSponsoredDate": "2026-11-24T15:00:38+00:00",
+            "promoCode": "CHRISTIAN",
+            "sponsorUrl": "https://modelcode.ai/—",
+            "evidenceVideoUrl": "https://www.youtube.com/watch?v=ICLA157JrpM",
+            "evidenceVideoTitle": "Hermes: The AI Agent That Learns Your Workflow",
+            "evidenceSnippet": "Thanks to Morph from Modelcode.ai for sponsoring this video! Modernize your legacy codebase: https://modelcode.ai/— use code CHRISTIAN for 60,000 free credits per month for your fi",
+            "detectionMethod": "known_sponsor_domain_context"
+          },
+          {
+            "brand": "Proton VPN",
+            "domain": "protonvpn.com",
+            "category": "security_privacy",
+            "occurrencesInRecentVideos": 1,
+            "latestSponsoredDate": "2026-12-01T15:00:25+00:00",
+            "promoCode": null,
+            "sponsorUrl": "https://protonvpn.com/christianlempa",
+            "evidenceVideoUrl": "https://www.youtube.com/watch?v=Yj8T5V5uKTI",
+            "evidenceVideoTitle": "Komodo: A Better Way to Manage Docker?",
+            "evidenceSnippet": "Thanks to Proton VPN for sponsoring this video! Get up to 70% off at https://protonvpn.com/christianlempa - with a 30-day money-back guarantee.",
+            "detectionMethod": "known_sponsor_domain_context"
+          },
+          {
+            "brand": "Lovable",
+            "domain": "lovable.dev",
+            "category": "ai_devtools",
+            "occurrencesInRecentVideos": 1,
+            "latestSponsoredDate": "2026-11-15T15:00:30+00:00",
+            "promoCode": "INFL-CHRISTIANLEMPA",
+            "sponsorUrl": null,
+            "evidenceVideoUrl": "https://www.youtube.com/watch?v=6R27sCZAYa0",
+            "evidenceVideoTitle": "Herdr vs Orca vs Zed - What's my choice?",
+            "evidenceSnippet": "This video is sponsored by Lovable.",
+            "detectionMethod": "explicit_disclosure"
+          },
+          {
+            "brand": "Infisical",
+            "domain": "infisical.com",
+            "category": "security_privacy",
+            "occurrencesInRecentVideos": 1,
+            "latestSponsoredDate": "2026-11-10T15:00:40+00:00",
+            "promoCode": null,
+            "sponsorUrl": "https://infisical.com/?utm_source=youtube&utm_medium=paid&utm_campaign=christianlempa",
+            "evidenceVideoUrl": "https://www.youtube.com/watch?v=WFyJ-xyJ58M",
+            "evidenceVideoTitle": "Can I Manage My HomeLab as Code? Pulumi Explained",
+            "evidenceSnippet": "Thanks to Infisical for sponsoring this video. Get started for free or book a demo: https://infisical.com/?utm_source=youtube&utm_medium=paid&utm_campaign=christianlempa",
+            "detectionMethod": "paid_utm_url"
+          },
+          {
+            "brand": "CodeRabbit",
+            "domain": "coderabbit.ai",
+            "category": "ai_devtools",
+            "occurrencesInRecentVideos": 1,
+            "latestSponsoredDate": "2026-09-30T14:00:05+00:00",
+            "promoCode": null,
+            "sponsorUrl": "https://coderabbit.link/ad-christian-lempa-001",
+            "evidenceVideoUrl": "https://www.youtube.com/watch?v=RB9k-S4DfPI",
+            "evidenceVideoTitle": "A Better Way to Run Terminal Agents!",
+            "evidenceSnippet": "Thanks to CodeRabbit for sponsoring this video. CodeRabbit Review helps you work through AI-generated pull requests with Change Stack and in-context review tools: https://coderabbi",
+            "detectionMethod": "explicit_disclosure"
+          }
+        ],
+        "pricingBasisViews": 36364,
+        "estimatedCpmRangeUsd": [
+          30,
+          50
+        ],
+        "estimatedSponsorshipUsdLow": 1100,
+        "estimatedSponsorshipUsdHigh": 1800,
+        "estimationModel": "median_recent_longform_views_x_b2b_vertical_cpm_benchmark",
+        "sponsorReadinessScore": 86,
+        "scoreBreakdown": {
+          "reachPts": 14,
+          "recencyPts": 10,
+          "contactPts": 30,
+          "sponsorProofPts": 25,
+          "vitalityPts": 7
+        }
+      },
+      "latestVideoSample": [
+        {
+          "videoId": "6i0uax0vKbk",
+          "title": "HomeLab & Tech Talk #10",
+          "url": "https://www.youtube.com/watch?v=6i0uax0vKbk",
+          "isShort": false,
+          "publishedAt": "2026-12-03T05:14:15+00:00",
+          "views": 8286,
+          "likes": 42
+        },
+        {
+          "videoId": "Yj8T5V5uKTI",
+          "title": "Komodo: A Better Way to Manage Docker?",
+          "url": "https://www.youtube.com/watch?v=Yj8T5V5uKTI",
+          "isShort": false,
+          "publishedAt": "2026-12-01T15:00:25+00:00",
+          "views": 22913,
+          "likes": 220
+        },
+        {
+          "videoId": "ICLA157JrpM",
+          "title": "Hermes: The AI Agent That Learns Your Workflow",
+          "url": "https://www.youtube.com/watch?v=ICLA157JrpM",
+          "isShort": false,
+          "publishedAt": "2026-11-24T15:00:38+00:00",
+          "views": 64994,
+          "likes": 719
+        }
+      ],
+      "scrapedAtUtc": "2026-12-06T02:19:33.812Z",
+      "sampleTier": "free_preview_redacted"
+    },
+    {
+      "channelId": "UCi7RBPfTtRkVchV6qO8PUzg",
+      "channelName": "Crypto Casey",
+      "handle": "@CryptoCasey",
+      "channelUrl": "https://www.youtube.com/channel/UCi7RBPfTtRkVchV6qO8PUzg",
+      "handleUrl": "https://www.youtube.com/@CryptoCasey",
+      "country": "United States",
+      "joinedDate": "Joined Jun 6, 2017",
+      "primaryVertical": "crypto_web3_defi",
+      "verticals": [
+        "crypto_web3_defi"
+      ],
+      "discoverySource": "curated_seed",
+      "metrics": {
+        "subscribers": 674000,
+        "totalChannelViews": 41014629,
+        "videoCount": 960,
+        "recentVideosSampled": 15,
+        "longFormVideosCount": 12,
+        "shortsCount": 3,
+        "medianLongFormViews": 27564,
+        "avgLongFormViews": 34566,
+        "p75LongFormViews": 40328,
+        "medianRecentViews": 25562,
+        "avgRecentViews": 28191,
+        "avgLikeRatePct": 2.82,
+        "viewsToSubsRatioPct": 4.09,
+        "uploadsLast30d": 3,
+        "daysSinceLastUpload": 8
+      },
+      "contactStack": {
+        "contactabilityTier": "B_MX_VERIFIED_BUSINESS_EMAIL",
+        "primaryEmail": "su***@gobabytrade.com",
+        "primaryEmailRole": "business_general",
+        "primaryEmailMxHost": "gobabytrade-com.mail.protection.outlook.com",
+        "verifiedEmailsCount": 1,
+        "verifiedEmails": [
+          {
+            "email": "su***@gobabytrade.com",
+            "roleType": "business_general",
+            "sources": [
+              "creator_website"
+            ],
+            "mxVerified": true,
+            "mxHost": "gobabytrade-com.mail.protection.outlook.com"
+          }
+        ],
+        "sponsorBookingUrls": [],
+        "creatorWebsites": [
+          "https://crypto.gobabytrade.com/cryptocasey",
+          "https://tangem.com/pricing/?promocode=CRYPTOCASEY",
+          "https://itrustcapital.com/go/cryptocasey",
+          "https://efani.com/cryptocasey?utm_source=cryptocasey&utm_id=x1"
+        ],
+        "socialLinks": {
+          "x": "https://twitter.com/cryptocasey",
+          "github": null,
+          "linkedin": "https://linkedin.com/in/caseyhenry",
+          "discord": null,
+          "newsletter": null,
+          "tiktok": "https://tiktok.com/@cryptocasey",
+          "instagram": "https://instagram.com/CryptoCasey"
+        },
+        "redactionNote": "Contact email redacted in preview row. Full unredacted dataset available via $79 USDC one-time pack, $149/mo feed, or x402 API."
+      },
+      "sponsorshipIntel": {
+        "acceptsSponsorshipsProven": false,
+        "sponsoredVideosCount": 0,
+        "sponsoredVideoRatioPct": 0,
+        "activeSponsorsCount": 0,
+        "activeSponsors": [],
+        "pricingBasisViews": 27564,
+        "estimatedCpmRangeUsd": [
+          30,
+          50
+        ],
+        "estimatedSponsorshipUsdLow": 850,
+        "estimatedSponsorshipUsdHigh": 1400,
+        "estimationModel": "median_recent_longform_views_x_b2b_vertical_cpm_benchmark",
+        "sponsorReadinessScore": 55,
+        "scoreBreakdown": {
+          "reachPts": 14,
+          "recencyPts": 8,
+          "contactPts": 24,
+          "sponsorProofPts": 0,
+          "vitalityPts": 9
+        }
+      },
+      "latestVideoSample": [
+        {
+          "videoId": "4_zkIQFMels",
+          "title": "Wait… Uphold Can Do THAT?! 👽💥",
+          "url": "https://www.youtube.com/watch?v=4_zkIQFMels",
+          "isShort": true,
+          "publishedAt": "2026-11-28T14:00:33+00:00",
+          "views": 1908,
+          "likes": 91
+        },
+        {
+          "videoId": "FPURmMNAwt8",
+          "title": "Crypto LOSSES? 💸 The Wash-Sale Tax Loophole Explained (2026)",
+          "url": "https://www.youtube.com/watch?v=FPURmMNAwt8",
+          "isShort": false,
+          "publishedAt": "2026-11-16T14:00:11+00:00",
+          "views": 55130,
+          "likes": 844
+        },
+        {
+          "videoId": "tETfzIB5GsI",
+          "title": "Bitcoin After the Midterms: AI Selloff, Hacks & Upcoming Fed Meeting — Santa Rally Next?",
+          "url": "https://www.youtube.com/watch?v=tETfzIB5GsI",
+          "isShort": false,
+          "publishedAt": "2026-11-08T20:40:35+00:00",
+          "views": 25070,
+          "likes": 579
+        }
+      ],
+      "scrapedAtUtc": "2026-12-06T02:19:33.812Z",
+      "sampleTier": "free_preview_redacted"
+    },
+    {
+      "channelId": "UCPGrgwfbkjTIgPoOh2q1BAg",
+      "channelName": "David Ondrej",
+      "handle": "@DavidOndrej",
+      "channelUrl": "https://www.youtube.com/channel/UCPGrgwfbkjTIgPoOh2q1BAg",
+      "handleUrl": "https://www.youtube.com/@DavidOndrej",
+      "country": "Czechia",
+      "joinedDate": "Joined Apr 14, 2023",
+      "primaryVertical": "ai_agents_automation",
+      "verticals": [
+        "ai_agents_automation",
+        "ai_llms_research"
+      ],
+      "discoverySource": "curated_seed",
+      "metrics": {
+        "subscribers": 428000,
+        "totalChannelViews": 31342313,
+        "videoCount": 611,
+        "recentVideosSampled": 15,
+        "longFormVideosCount": 15,
+        "shortsCount": 0,
+        "medianLongFormViews": 59159,
+        "avgLongFormViews": 97271,
+        "p75LongFormViews": 77502,
+        "medianRecentViews": 59159,
+        "avgRecentViews": 97271,
+        "avgLikeRatePct": 1.23,
+        "viewsToSubsRatioPct": 13.82,
+        "uploadsLast30d": 8,
+        "daysSinceLastUpload": 5
+      },
+      "contactStack": {
+        "contactabilityTier": "C_WEBSITE_OR_SOCIAL_ONLY",
+        "primaryEmail": null,
+        "primaryEmailRole": null,
+        "primaryEmailMxHost": null,
+        "verifiedEmailsCount": 0,
+        "verifiedEmails": [],
+        "sponsorBookingUrls": [],
+        "creatorWebsites": [
+          "https://cloudroom.dev"
+        ],
+        "socialLinks": {
+          "x": "https://twitter.com/DavidOndrej1",
+          "github": null,
+          "linkedin": null,
+          "discord": null,
+          "newsletter": null,
+          "instagram": "https://instagram.com/davidondrej1"
+        },
+        "redactionNote": "Contact email redacted in preview row. Full unredacted dataset available via $79 USDC one-time pack, $149/mo feed, or x402 API."
+      },
+      "sponsorshipIntel": {
+        "acceptsSponsorshipsProven": true,
+        "sponsoredVideosCount": 1,
+        "sponsoredVideoRatioPct": 6.7,
+        "activeSponsorsCount": 1,
+        "activeSponsors": [
+          {
+            "brand": "Hostinger",
+            "domain": "hostinger.com",
+            "category": "hosting_cloud",
+            "occurrencesInRecentVideos": 1,
+            "latestSponsoredDate": "2026-11-25T23:15:09+00:00",
+            "promoCode": "DAVID",
+            "sponsorUrl": "https://hostinger.com/davidondrej",
+            "evidenceVideoUrl": "https://www.youtube.com/watch?v=6kadyV1GkcE",
+            "evidenceVideoTitle": "Hermes Agent, but 100% uncensored… it’s insane",
+            "evidenceSnippet": "Get Your Own VPS: https://hostinger.com/davidondrej",
+            "detectionMethod": "known_sponsor_domain_context"
+          }
+        ],
+        "pricingBasisViews": 59159,
+        "estimatedCpmRangeUsd": [
+          35,
+          55
+        ],
+        "estimatedSponsorshipUsdLow": 2050,
+        "estimatedSponsorshipUsdHigh": 3250,
+        "estimationModel": "median_recent_longform_views_x_b2b_vertical_cpm_benchmark",
+        "sponsorReadinessScore": 63,
+        "scoreBreakdown": {
+          "reachPts": 17,
+          "recencyPts": 10,
+          "contactPts": 10,
+          "sponsorProofPts": 17,
+          "vitalityPts": 9
+        }
+      },
+      "latestVideoSample": [
+        {
+          "videoId": "JlF6prIdOXU",
+          "title": "What 3,000 hours of AI coding looks like",
+          "url": "https://www.youtube.com/watch?v=JlF6prIdOXU",
+          "isShort": false,
+          "publishedAt": "2026-11-30T20:29:36+00:00",
+          "views": 31886,
+          "likes": 422
+        },
+        {
+          "videoId": "6kadyV1GkcE",
+          "title": "Hermes Agent, but 100% uncensored… it’s insane",
+          "url": "https://www.youtube.com/watch?v=6kadyV1GkcE",
+          "isShort": false,
+          "publishedAt": "2026-11-25T23:15:09+00:00",
+          "views": 246136,
+          "likes": 5562
+        },
+        {
+          "videoId": "n-LwSQq3xYE",
+          "title": "Gemini 4 Neon vs Fable 5.2 vs GPT 6.2 Astra",
+          "url": "https://www.youtube.com/watch?v=n-LwSQq3xYE",
+          "isShort": false,
+          "publishedAt": "2026-11-21T14:11:15+00:00",
+          "views": 75863,
+          "likes": 864
+        }
+      ],
+      "scrapedAtUtc": "2026-12-06T02:19:33.812Z",
+      "sampleTier": "free_preview_redacted"
+    }
+  ]
+}

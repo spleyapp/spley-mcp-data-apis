@@ -1,0 +1,1683 @@
+{
+  "product": "PQC-Radar — Free Public 20-Company Dec 6, 2026 Scorecard Teaser",
+  "publisher": "SpleyLabs",
+  "tier": "free_public_teaser",
+  "generatedAtUtc": "2026-12-06T02:19:06.843Z",
+  "fullPackDomainsCount": 105,
+  "upgradePricing": {
+    "oneTimePack100Usd": 99,
+    "monthlyMonitoringUsd": 199,
+    "customFleet500Usd": 299,
+    "x402PerDomainUsd": 0.01,
+    "wallets": {
+      "evmUsdc": "0xa32816145ddB4c141E635022fE50917f3ec4b978",
+      "solanaUsdc": "7dhXhA8b3CPP8oZDK8kF74jPWmHnwK8ykDUNyFZecce4",
+      "payaiFacilitator": "https://facilitator.payai.network"
+    }
+  },
+  "teaserCount": 20,
+  "domains": [
+    {
+      "domain": "huggingface.co",
+      "company": "Hugging Face",
+      "sector": "ai_labs_agents",
+      "featuredTeaser": true,
+      "resolvedIp": "18.244.146.126",
+      "tls": {
+        "handshakeMs": 31,
+        "protocol": "TLSv1.3",
+        "cipher": "TLS_AES_128_GCM_SHA256",
+        "kexType": "TLSGroup",
+        "kexGroup": "X25519MLKEM768",
+        "pqcHybridKex": true,
+        "kexUsesP256": false,
+        "alpnProtocol": "h2",
+        "leafCert": {
+          "keyType": "rsa",
+          "curveOrBits": 2048,
+          "usesP256": false,
+          "usesRsa2048": true,
+          "issuerOrg": "Amazon",
+          "subjectCn": "huggingface.co",
+          "validFrom": "Aug 14 00:00:00 2026 GMT",
+          "validTo": "Feb 27 23:59:59 2027 GMT",
+          "daysUntilExpiry": 84,
+          "sanCount": 2,
+          "fingerprint256": "0E:CA:45:4B:46:A3:61:7C:D2:E8:C2:34:DC:B9:E9:E2:15:C7:1C:3E:16:14:24:CA:E5:05:C8:76:25:0C:38:F1"
+        },
+        "issuerCert": {
+          "keyType": "rsa",
+          "curveOrBits": 2048,
+          "usesP256": false
+        }
+      },
+      "dnssec": {
+        "apexDomain": "huggingface.co",
+        "dnssecSigned": true,
+        "dnssecAlgorithms": [
+          {
+            "algorithmId": 13,
+            "algorithmName": "ECDSAP256SHA256"
+          }
+        ],
+        "dnssecUsesP256": true,
+        "caaIssuers": []
+      },
+      "transportAndIdentity": {
+        "hstsEnabled": true,
+        "hstsMaxAge": 31536000,
+        "hstsPreload": false,
+        "serverHeader": null,
+        "oidcDetected": true,
+        "jwksUri": "https://huggingface.co/oauth/jwks",
+        "jwksAlgorithms": [],
+        "jwksCurves": [],
+        "jwksUsesP256": false
+      },
+      "summary": {
+        "pqcHybridKexActive": true,
+        "negotiatedKexGroup": "X25519MLKEM768",
+        "leafKeyAlgorithm": "RSA-2048",
+        "leafUsesP256": false,
+        "issuerUsesP256": false,
+        "dnssecSigned": true,
+        "dnssecUsesP256": true,
+        "jwksUsesP256": false,
+        "anyP256SurfaceExposed": true,
+        "pqcReadinessScore": 85,
+        "grade": "A",
+        "migrationPriorityH12027": "HIGH",
+        "riskFlags": [
+          "LEAF_CERT_RSA2048_CLASSICAL",
+          "DNSSEC_ALG13_P256_EXPOSED"
+        ]
+      },
+      "runtime": {
+        "nodeVersion": "24.21.0",
+        "opensslVersion": "3.5.8"
+      },
+      "auditedAtUtc": "2026-12-06T02:18:58.683Z"
+    },
+    {
+      "domain": "anthropic.com",
+      "company": "Anthropic",
+      "sector": "ai_labs_agents",
+      "featuredTeaser": true,
+      "resolvedIp": "160.79.104.10",
+      "tls": {
+        "handshakeMs": 86,
+        "protocol": "TLSv1.3",
+        "cipher": "TLS_AES_256_GCM_SHA384",
+        "kexType": "TLSGroup",
+        "kexGroup": "X25519MLKEM768",
+        "pqcHybridKex": true,
+        "kexUsesP256": false,
+        "alpnProtocol": "h2",
+        "leafCert": {
+          "keyType": "ec",
+          "curveOrBits": "prime256v1",
+          "usesP256": true,
+          "usesRsa2048": false,
+          "issuerOrg": "Let's Encrypt",
+          "subjectCn": "anthropic.com",
+          "validFrom": "Nov  3 18:24:44 2026 GMT",
+          "validTo": "Feb  1 18:24:43 2027 GMT",
+          "daysUntilExpiry": 58,
+          "sanCount": 1,
+          "fingerprint256": "9A:E3:76:33:A4:F0:4C:54:2F:C0:78:5E:EF:FB:37:5D:57:8B:43:0F:61:1F:E0:09:A1:09:8F:A9:8C:EC:8E:41"
+        },
+        "issuerCert": {
+          "keyType": "ec",
+          "curveOrBits": "secp384r1",
+          "usesP256": false
+        }
+      },
+      "dnssec": {
+        "apexDomain": "anthropic.com",
+        "dnssecSigned": false,
+        "dnssecAlgorithms": [],
+        "dnssecUsesP256": false,
+        "caaIssuers": [
+          "ssl.com",
+          "amazonaws.com",
+          "comodoca.com",
+          "letsencrypt.org",
+          "awstrust.com",
+          "amazon.com",
+          "amazontrust.com",
+          "pki.goog; cansignhttpexchanges=yes"
+        ]
+      },
+      "transportAndIdentity": {
+        "hstsEnabled": true,
+        "hstsMaxAge": 31536000,
+        "hstsPreload": false,
+        "serverHeader": "cloudflare",
+        "oidcDetected": false,
+        "jwksUri": null,
+        "jwksAlgorithms": [],
+        "jwksCurves": [],
+        "jwksUsesP256": false
+      },
+      "summary": {
+        "pqcHybridKexActive": true,
+        "negotiatedKexGroup": "X25519MLKEM768",
+        "leafKeyAlgorithm": "EC-prime256v1",
+        "leafUsesP256": true,
+        "issuerUsesP256": false,
+        "dnssecSigned": false,
+        "dnssecUsesP256": false,
+        "jwksUsesP256": false,
+        "anyP256SurfaceExposed": true,
+        "pqcReadinessScore": 75,
+        "grade": "B",
+        "migrationPriorityH12027": "HIGH",
+        "riskFlags": [
+          "LEAF_CERT_P256_EXPOSED",
+          "DNSSEC_UNSIGNED"
+        ]
+      },
+      "runtime": {
+        "nodeVersion": "24.21.0",
+        "opensslVersion": "3.5.8"
+      },
+      "auditedAtUtc": "2026-12-06T02:18:59.127Z"
+    },
+    {
+      "domain": "openai.com",
+      "company": "OpenAI",
+      "sector": "ai_labs_agents",
+      "featuredTeaser": true,
+      "resolvedIp": "104.18.33.45",
+      "tls": {
+        "handshakeMs": 41,
+        "protocol": "TLSv1.3",
+        "cipher": "TLS_AES_256_GCM_SHA384",
+        "kexType": "TLSGroup",
+        "kexGroup": "X25519MLKEM768",
+        "pqcHybridKex": true,
+        "kexUsesP256": false,
+        "alpnProtocol": "h2",
+        "leafCert": {
+          "keyType": "ec",
+          "curveOrBits": "prime256v1",
+          "usesP256": true,
+          "usesRsa2048": false,
+          "issuerOrg": "Google Trust Services",
+          "subjectCn": "openai.com",
+          "validFrom": "Nov 14 05:25:41 2026 GMT",
+          "validTo": "Feb 12 06:25:38 2027 GMT",
+          "daysUntilExpiry": 68,
+          "sanCount": 2,
+          "fingerprint256": "AA:4F:78:A4:57:DE:76:70:31:BA:CF:63:E5:D4:B9:AD:EF:65:4A:0C:32:82:E1:79:A7:D7:7D:5A:BA:B0:7D:24"
+        },
+        "issuerCert": {
+          "keyType": "ec",
+          "curveOrBits": "prime256v1",
+          "usesP256": true
+        }
+      },
+      "dnssec": {
+        "apexDomain": "openai.com",
+        "dnssecSigned": false,
+        "dnssecAlgorithms": [],
+        "dnssecUsesP256": false,
+        "caaIssuers": [
+          "letsencrypt.org",
+          "pki.goog; cansignhttpexchanges=yes",
+          "sectigo.com",
+          "digicert.com; cansignhttpexchanges=yes",
+          "amazon.com",
+          "godaddy.com"
+        ]
+      },
+      "transportAndIdentity": {
+        "hstsEnabled": true,
+        "hstsMaxAge": 31536000,
+        "hstsPreload": true,
+        "serverHeader": "cloudflare",
+        "oidcDetected": false,
+        "jwksUri": null,
+        "jwksAlgorithms": [],
+        "jwksCurves": [],
+        "jwksUsesP256": false
+      },
+      "summary": {
+        "pqcHybridKexActive": true,
+        "negotiatedKexGroup": "X25519MLKEM768",
+        "leafKeyAlgorithm": "EC-prime256v1",
+        "leafUsesP256": true,
+        "issuerUsesP256": true,
+        "dnssecSigned": false,
+        "dnssecUsesP256": false,
+        "jwksUsesP256": false,
+        "anyP256SurfaceExposed": true,
+        "pqcReadinessScore": 75,
+        "grade": "B",
+        "migrationPriorityH12027": "HIGH",
+        "riskFlags": [
+          "LEAF_CERT_P256_EXPOSED",
+          "ISSUER_CERT_P256_EXPOSED",
+          "DNSSEC_UNSIGNED"
+        ]
+      },
+      "runtime": {
+        "nodeVersion": "24.21.0",
+        "opensslVersion": "3.5.8"
+      },
+      "auditedAtUtc": "2026-12-06T02:18:58.554Z"
+    },
+    {
+      "domain": "perplexity.ai",
+      "company": "Perplexity AI",
+      "sector": "ai_labs_agents",
+      "featuredTeaser": true,
+      "resolvedIp": "104.18.26.48",
+      "tls": {
+        "handshakeMs": 33,
+        "protocol": "TLSv1.3",
+        "cipher": "TLS_AES_256_GCM_SHA384",
+        "kexType": "TLSGroup",
+        "kexGroup": "X25519MLKEM768",
+        "pqcHybridKex": true,
+        "kexUsesP256": false,
+        "alpnProtocol": "h2",
+        "leafCert": {
+          "keyType": "ec",
+          "curveOrBits": "prime256v1",
+          "usesP256": true,
+          "usesRsa2048": false,
+          "issuerOrg": "Google Trust Services",
+          "subjectCn": "perplexity.ai",
+          "validFrom": "Dec  2 23:15:52 2026 GMT",
+          "validTo": "Mar  2 23:55:11 2027 GMT",
+          "daysUntilExpiry": 87,
+          "sanCount": 2,
+          "fingerprint256": "ED:F3:F4:B2:8E:77:EC:10:EC:B1:5F:37:68:06:9D:BE:4A:AB:71:5C:A4:17:98:13:A2:9B:9D:DD:40:72:63:68"
+        },
+        "issuerCert": {
+          "keyType": "ec",
+          "curveOrBits": "prime256v1",
+          "usesP256": true
+        }
+      },
+      "dnssec": {
+        "apexDomain": "perplexity.ai",
+        "dnssecSigned": false,
+        "dnssecAlgorithms": [],
+        "dnssecUsesP256": false,
+        "caaIssuers": [
+          "ssl.com",
+          "godaddy.com",
+          "letsencrypt.org",
+          "pki.goog; cansignhttpexchanges=yes",
+          "digicert.com; cansignhttpexchanges=yes",
+          "comodoca.com",
+          "sectigo.com",
+          "amazon.com"
+        ]
+      },
+      "transportAndIdentity": {
+        "hstsEnabled": true,
+        "hstsMaxAge": 31536000,
+        "hstsPreload": true,
+        "serverHeader": "cloudflare",
+        "oidcDetected": false,
+        "jwksUri": null,
+        "jwksAlgorithms": [],
+        "jwksCurves": [],
+        "jwksUsesP256": false
+      },
+      "summary": {
+        "pqcHybridKexActive": true,
+        "negotiatedKexGroup": "X25519MLKEM768",
+        "leafKeyAlgorithm": "EC-prime256v1",
+        "leafUsesP256": true,
+        "issuerUsesP256": true,
+        "dnssecSigned": false,
+        "dnssecUsesP256": false,
+        "jwksUsesP256": false,
+        "anyP256SurfaceExposed": true,
+        "pqcReadinessScore": 75,
+        "grade": "B",
+        "migrationPriorityH12027": "HIGH",
+        "riskFlags": [
+          "LEAF_CERT_P256_EXPOSED",
+          "ISSUER_CERT_P256_EXPOSED",
+          "DNSSEC_UNSIGNED"
+        ]
+      },
+      "runtime": {
+        "nodeVersion": "24.21.0",
+        "opensslVersion": "3.5.8"
+      },
+      "auditedAtUtc": "2026-12-06T02:18:58.768Z"
+    },
+    {
+      "domain": "aws.amazon.com",
+      "company": "Amazon Web Services",
+      "sector": "cloud_devtools_infra",
+      "featuredTeaser": true,
+      "resolvedIp": "3.174.230.73",
+      "tls": {
+        "handshakeMs": 31,
+        "protocol": "TLSv1.3",
+        "cipher": "TLS_AES_128_GCM_SHA256",
+        "kexType": "TLSGroup",
+        "kexGroup": "X25519MLKEM768",
+        "pqcHybridKex": true,
+        "kexUsesP256": false,
+        "alpnProtocol": "h2",
+        "leafCert": {
+          "keyType": "rsa",
+          "curveOrBits": 2048,
+          "usesP256": false,
+          "usesRsa2048": true,
+          "issuerOrg": "Amazon",
+          "subjectCn": "aws.amazon.com",
+          "validFrom": "Aug 19 00:00:00 2026 GMT",
+          "validTo": "Mar  4 23:59:59 2027 GMT",
+          "daysUntilExpiry": 89,
+          "sanCount": 7,
+          "fingerprint256": "F3:B8:6D:12:50:B7:10:38:7C:98:92:50:5C:DE:62:7C:AB:1E:8B:68:75:CE:78:DE:A8:0F:42:10:7D:6C:3E:0E"
+        },
+        "issuerCert": {
+          "keyType": "rsa",
+          "curveOrBits": 2048,
+          "usesP256": false
+        }
+      },
+      "dnssec": {
+        "apexDomain": "amazon.com",
+        "dnssecSigned": false,
+        "dnssecAlgorithms": [],
+        "dnssecUsesP256": false,
+        "caaIssuers": []
+      },
+      "transportAndIdentity": {
+        "hstsEnabled": true,
+        "hstsMaxAge": 47304000,
+        "hstsPreload": false,
+        "serverHeader": "Server",
+        "oidcDetected": false,
+        "jwksUri": null,
+        "jwksAlgorithms": [],
+        "jwksCurves": [],
+        "jwksUsesP256": false
+      },
+      "summary": {
+        "pqcHybridKexActive": true,
+        "negotiatedKexGroup": "X25519MLKEM768",
+        "leafKeyAlgorithm": "RSA-2048",
+        "leafUsesP256": false,
+        "issuerUsesP256": false,
+        "dnssecSigned": false,
+        "dnssecUsesP256": false,
+        "jwksUsesP256": false,
+        "anyP256SurfaceExposed": false,
+        "pqcReadinessScore": 80,
+        "grade": "B",
+        "migrationPriorityH12027": "MODERATE",
+        "riskFlags": [
+          "LEAF_CERT_RSA2048_CLASSICAL",
+          "DNSSEC_UNSIGNED"
+        ]
+      },
+      "runtime": {
+        "nodeVersion": "24.21.0",
+        "opensslVersion": "3.5.8"
+      },
+      "auditedAtUtc": "2026-12-06T02:19:00.035Z"
+    },
+    {
+      "domain": "cloudflare.com",
+      "company": "Cloudflare",
+      "sector": "cloud_devtools_infra",
+      "featuredTeaser": true,
+      "resolvedIp": "104.16.132.229",
+      "tls": {
+        "handshakeMs": 28,
+        "protocol": "TLSv1.3",
+        "cipher": "TLS_AES_256_GCM_SHA384",
+        "kexType": "TLSGroup",
+        "kexGroup": "X25519MLKEM768",
+        "pqcHybridKex": true,
+        "kexUsesP256": false,
+        "alpnProtocol": "h2",
+        "leafCert": {
+          "keyType": "ec",
+          "curveOrBits": "prime256v1",
+          "usesP256": true,
+          "usesRsa2048": false,
+          "issuerOrg": "Google Trust Services",
+          "subjectCn": "cloudflare.com",
+          "validFrom": "Nov  3 22:47:56 2026 GMT",
+          "validTo": "Feb  1 23:47:08 2027 GMT",
+          "daysUntilExpiry": 58,
+          "sanCount": 5,
+          "fingerprint256": "8C:52:54:7F:D8:62:49:98:72:85:F5:5D:10:A7:81:C6:85:D4:1D:AE:12:55:F6:89:C7:53:0E:DC:D8:94:72:D9"
+        },
+        "issuerCert": {
+          "keyType": "ec",
+          "curveOrBits": "prime256v1",
+          "usesP256": true
+        }
+      },
+      "dnssec": {
+        "apexDomain": "cloudflare.com",
+        "dnssecSigned": true,
+        "dnssecAlgorithms": [
+          {
+            "algorithmId": 13,
+            "algorithmName": "ECDSAP256SHA256"
+          }
+        ],
+        "dnssecUsesP256": true,
+        "caaIssuers": [
+          "digicert.com; cansignhttpexchanges=yes",
+          "ssl.com",
+          "letsencrypt.org",
+          "pki.goog; cansignhttpexchanges=yes",
+          "comodoca.com"
+        ]
+      },
+      "transportAndIdentity": {
+        "hstsEnabled": true,
+        "hstsMaxAge": 31536000,
+        "hstsPreload": false,
+        "serverHeader": "cloudflare",
+        "oidcDetected": false,
+        "jwksUri": null,
+        "jwksAlgorithms": [],
+        "jwksCurves": [],
+        "jwksUsesP256": false
+      },
+      "summary": {
+        "pqcHybridKexActive": true,
+        "negotiatedKexGroup": "X25519MLKEM768",
+        "leafKeyAlgorithm": "EC-prime256v1",
+        "leafUsesP256": true,
+        "issuerUsesP256": true,
+        "dnssecSigned": true,
+        "dnssecUsesP256": true,
+        "jwksUsesP256": false,
+        "anyP256SurfaceExposed": true,
+        "pqcReadinessScore": 80,
+        "grade": "B",
+        "migrationPriorityH12027": "HIGH",
+        "riskFlags": [
+          "LEAF_CERT_P256_EXPOSED",
+          "ISSUER_CERT_P256_EXPOSED",
+          "DNSSEC_ALG13_P256_EXPOSED"
+        ]
+      },
+      "runtime": {
+        "nodeVersion": "24.21.0",
+        "opensslVersion": "3.5.8"
+      },
+      "auditedAtUtc": "2026-12-06T02:18:59.584Z"
+    },
+    {
+      "domain": "vercel.com",
+      "company": "Vercel",
+      "sector": "cloud_devtools_infra",
+      "featuredTeaser": true,
+      "resolvedIp": "64.239.123.1",
+      "tls": {
+        "handshakeMs": 63,
+        "protocol": "TLSv1.3",
+        "cipher": "TLS_AES_128_GCM_SHA256",
+        "kexType": "TLSGroup",
+        "kexGroup": "X25519MLKEM768",
+        "pqcHybridKex": true,
+        "kexUsesP256": false,
+        "alpnProtocol": "h2",
+        "leafCert": {
+          "keyType": "rsa",
+          "curveOrBits": 2048,
+          "usesP256": false,
+          "usesRsa2048": true,
+          "issuerOrg": "Let's Encrypt",
+          "subjectCn": "*.vercel.com",
+          "validFrom": "Nov 27 03:47:20 2026 GMT",
+          "validTo": "Feb 25 03:47:19 2027 GMT",
+          "daysUntilExpiry": 81,
+          "sanCount": 2,
+          "fingerprint256": "86:F5:08:64:E2:AA:AA:6C:76:C4:23:67:57:7A:7A:B6:4B:DE:69:08:A8:CB:BE:67:93:FE:1E:BA:2F:AA:3E:7E"
+        },
+        "issuerCert": {
+          "keyType": "rsa",
+          "curveOrBits": 2048,
+          "usesP256": false
+        }
+      },
+      "dnssec": {
+        "apexDomain": "vercel.com",
+        "dnssecSigned": false,
+        "dnssecAlgorithms": [],
+        "dnssecUsesP256": false,
+        "caaIssuers": [
+          "sectigo.com",
+          "pki.goog",
+          "globalsign.com",
+          "letsencrypt.org"
+        ]
+      },
+      "transportAndIdentity": {
+        "hstsEnabled": true,
+        "hstsMaxAge": 31536000,
+        "hstsPreload": true,
+        "serverHeader": "Vercel",
+        "oidcDetected": true,
+        "jwksUri": "https://vercel.com/.well-known/jwks",
+        "jwksAlgorithms": [
+          "RS256"
+        ],
+        "jwksCurves": [],
+        "jwksUsesP256": false
+      },
+      "summary": {
+        "pqcHybridKexActive": true,
+        "negotiatedKexGroup": "X25519MLKEM768",
+        "leafKeyAlgorithm": "RSA-2048",
+        "leafUsesP256": false,
+        "issuerUsesP256": false,
+        "dnssecSigned": false,
+        "dnssecUsesP256": false,
+        "jwksUsesP256": false,
+        "anyP256SurfaceExposed": false,
+        "pqcReadinessScore": 80,
+        "grade": "B",
+        "migrationPriorityH12027": "MODERATE",
+        "riskFlags": [
+          "LEAF_CERT_RSA2048_CLASSICAL",
+          "DNSSEC_UNSIGNED"
+        ]
+      },
+      "runtime": {
+        "nodeVersion": "24.21.0",
+        "opensslVersion": "3.5.8"
+      },
+      "auditedAtUtc": "2026-12-06T02:18:59.620Z"
+    },
+    {
+      "domain": "github.com",
+      "company": "GitHub",
+      "sector": "cloud_devtools_infra",
+      "featuredTeaser": true,
+      "resolvedIp": "140.82.121.4",
+      "tls": {
+        "handshakeMs": 79,
+        "protocol": "TLSv1.3",
+        "cipher": "TLS_AES_128_GCM_SHA256",
+        "kexType": "ECDH",
+        "kexGroup": "X25519",
+        "pqcHybridKex": false,
+        "kexUsesP256": false,
+        "alpnProtocol": "h2",
+        "leafCert": {
+          "keyType": "ec",
+          "curveOrBits": "prime256v1",
+          "usesP256": true,
+          "usesRsa2048": false,
+          "issuerOrg": "Sectigo Limited",
+          "subjectCn": "github.com",
+          "validFrom": "Oct 30 00:00:00 2026 GMT",
+          "validTo": "Jan 27 23:59:59 2027 GMT",
+          "daysUntilExpiry": 53,
+          "sanCount": 2,
+          "fingerprint256": "7D:C4:D8:5C:F1:E3:10:97:12:25:BC:9A:92:57:67:90:43:A2:43:D7:0A:3C:C2:A9:1C:C5:D3:89:89:2C:27:76"
+        },
+        "issuerCert": {
+          "keyType": "ec",
+          "curveOrBits": "prime256v1",
+          "usesP256": true
+        }
+      },
+      "dnssec": {
+        "apexDomain": "github.com",
+        "dnssecSigned": false,
+        "dnssecAlgorithms": [],
+        "dnssecUsesP256": false,
+        "caaIssuers": [
+          "sectigo.com",
+          "digicert.com",
+          "letsencrypt.org",
+          "globalsign.com"
+        ]
+      },
+      "transportAndIdentity": {
+        "hstsEnabled": true,
+        "hstsMaxAge": 31536000,
+        "hstsPreload": true,
+        "serverHeader": "github.com",
+        "oidcDetected": false,
+        "jwksUri": null,
+        "jwksAlgorithms": [],
+        "jwksCurves": [],
+        "jwksUsesP256": false
+      },
+      "summary": {
+        "pqcHybridKexActive": false,
+        "negotiatedKexGroup": "X25519",
+        "leafKeyAlgorithm": "EC-prime256v1",
+        "leafUsesP256": true,
+        "issuerUsesP256": true,
+        "dnssecSigned": false,
+        "dnssecUsesP256": false,
+        "jwksUsesP256": false,
+        "anyP256SurfaceExposed": true,
+        "pqcReadinessScore": 30,
+        "grade": "D",
+        "migrationPriorityH12027": "CRITICAL",
+        "riskFlags": [
+          "HNDL_NO_MLKEM_KEX",
+          "LEAF_CERT_P256_EXPOSED",
+          "ISSUER_CERT_P256_EXPOSED",
+          "DNSSEC_UNSIGNED"
+        ]
+      },
+      "runtime": {
+        "nodeVersion": "24.21.0",
+        "opensslVersion": "3.5.8"
+      },
+      "auditedAtUtc": "2026-12-06T02:18:59.400Z"
+    },
+    {
+      "domain": "1password.com",
+      "company": "1Password",
+      "sector": "enterprise_saas_auth",
+      "featuredTeaser": true,
+      "resolvedIp": "64.239.109.1",
+      "tls": {
+        "handshakeMs": 81,
+        "protocol": "TLSv1.3",
+        "cipher": "TLS_AES_128_GCM_SHA256",
+        "kexType": "TLSGroup",
+        "kexGroup": "X25519MLKEM768",
+        "pqcHybridKex": true,
+        "kexUsesP256": false,
+        "alpnProtocol": "h2",
+        "leafCert": {
+          "keyType": "rsa",
+          "curveOrBits": 2048,
+          "usesP256": false,
+          "usesRsa2048": true,
+          "issuerOrg": "Let's Encrypt",
+          "subjectCn": "1password.com",
+          "validFrom": "Nov 28 04:16:30 2026 GMT",
+          "validTo": "Feb 26 04:16:29 2027 GMT",
+          "daysUntilExpiry": 82,
+          "sanCount": 1,
+          "fingerprint256": "CE:C5:BE:A5:5C:52:FB:3E:0F:0F:A5:F9:B5:A4:24:4A:56:2C:0C:53:49:FB:60:1D:01:81:59:81:4F:6F:B4:FD"
+        },
+        "issuerCert": {
+          "keyType": "rsa",
+          "curveOrBits": 2048,
+          "usesP256": false
+        }
+      },
+      "dnssec": {
+        "apexDomain": "1password.com",
+        "dnssecSigned": false,
+        "dnssecAlgorithms": [],
+        "dnssecUsesP256": false,
+        "caaIssuers": [
+          "sectigo.com",
+          "letsencrypt.org",
+          "amazon.com",
+          "digicert.com",
+          "globalsign.com"
+        ]
+      },
+      "transportAndIdentity": {
+        "hstsEnabled": true,
+        "hstsMaxAge": 31536000,
+        "hstsPreload": true,
+        "serverHeader": "Vercel",
+        "oidcDetected": false,
+        "jwksUri": null,
+        "jwksAlgorithms": [],
+        "jwksCurves": [],
+        "jwksUsesP256": false
+      },
+      "summary": {
+        "pqcHybridKexActive": true,
+        "negotiatedKexGroup": "X25519MLKEM768",
+        "leafKeyAlgorithm": "RSA-2048",
+        "leafUsesP256": false,
+        "issuerUsesP256": false,
+        "dnssecSigned": false,
+        "dnssecUsesP256": false,
+        "jwksUsesP256": false,
+        "anyP256SurfaceExposed": false,
+        "pqcReadinessScore": 80,
+        "grade": "B",
+        "migrationPriorityH12027": "MODERATE",
+        "riskFlags": [
+          "LEAF_CERT_RSA2048_CLASSICAL",
+          "DNSSEC_UNSIGNED"
+        ]
+      },
+      "runtime": {
+        "nodeVersion": "24.21.0",
+        "opensslVersion": "3.5.8"
+      },
+      "auditedAtUtc": "2026-12-06T02:19:00.588Z"
+    },
+    {
+      "domain": "okta.com",
+      "company": "Okta",
+      "sector": "enterprise_saas_auth",
+      "featuredTeaser": true,
+      "resolvedIp": "18.244.102.73",
+      "tls": {
+        "handshakeMs": 44,
+        "protocol": "TLSv1.3",
+        "cipher": "TLS_AES_128_GCM_SHA256",
+        "kexType": "TLSGroup",
+        "kexGroup": "X25519MLKEM768",
+        "pqcHybridKex": true,
+        "kexUsesP256": false,
+        "alpnProtocol": "h2",
+        "leafCert": {
+          "keyType": "rsa",
+          "curveOrBits": 2048,
+          "usesP256": false,
+          "usesRsa2048": true,
+          "issuerOrg": "Amazon",
+          "subjectCn": "okta.com",
+          "validFrom": "Oct  4 00:00:00 2026 GMT",
+          "validTo": "Apr 19 23:59:59 2027 GMT",
+          "daysUntilExpiry": 135,
+          "sanCount": 3,
+          "fingerprint256": "99:E9:55:93:8E:FE:03:87:03:5C:00:DF:74:F2:F4:4D:1B:BF:B3:BF:49:74:03:79:F8:6B:CD:55:49:A4:E3:D3"
+        },
+        "issuerCert": {
+          "keyType": "rsa",
+          "curveOrBits": 2048,
+          "usesP256": false
+        }
+      },
+      "dnssec": {
+        "apexDomain": "okta.com",
+        "dnssecSigned": false,
+        "dnssecAlgorithms": [],
+        "dnssecUsesP256": false,
+        "caaIssuers": [
+          "amazonaws.com",
+          "digicert.com",
+          "pki.goog",
+          "globalsign.com",
+          "letsencrypt.org"
+        ]
+      },
+      "transportAndIdentity": {
+        "hstsEnabled": true,
+        "hstsMaxAge": 63072000,
+        "hstsPreload": false,
+        "serverHeader": "cloudflare",
+        "oidcDetected": false,
+        "jwksUri": null,
+        "jwksAlgorithms": [],
+        "jwksCurves": [],
+        "jwksUsesP256": false
+      },
+      "summary": {
+        "pqcHybridKexActive": true,
+        "negotiatedKexGroup": "X25519MLKEM768",
+        "leafKeyAlgorithm": "RSA-2048",
+        "leafUsesP256": false,
+        "issuerUsesP256": false,
+        "dnssecSigned": false,
+        "dnssecUsesP256": false,
+        "jwksUsesP256": false,
+        "anyP256SurfaceExposed": false,
+        "pqcReadinessScore": 80,
+        "grade": "B",
+        "migrationPriorityH12027": "MODERATE",
+        "riskFlags": [
+          "LEAF_CERT_RSA2048_CLASSICAL",
+          "DNSSEC_UNSIGNED"
+        ]
+      },
+      "runtime": {
+        "nodeVersion": "24.21.0",
+        "opensslVersion": "3.5.8"
+      },
+      "auditedAtUtc": "2026-12-06T02:19:01.472Z"
+    },
+    {
+      "domain": "infisical.com",
+      "company": "Infisical",
+      "sector": "enterprise_saas_auth",
+      "featuredTeaser": true,
+      "resolvedIp": "104.26.9.19",
+      "tls": {
+        "handshakeMs": 31,
+        "protocol": "TLSv1.3",
+        "cipher": "TLS_AES_256_GCM_SHA384",
+        "kexType": "TLSGroup",
+        "kexGroup": "X25519MLKEM768",
+        "pqcHybridKex": true,
+        "kexUsesP256": false,
+        "alpnProtocol": "h2",
+        "leafCert": {
+          "keyType": "ec",
+          "curveOrBits": "prime256v1",
+          "usesP256": true,
+          "usesRsa2048": false,
+          "issuerOrg": "Google Trust Services",
+          "subjectCn": "infisical.com",
+          "validFrom": "Nov 11 18:11:39 2026 GMT",
+          "validTo": "Feb  9 19:09:49 2027 GMT",
+          "daysUntilExpiry": 66,
+          "sanCount": 3,
+          "fingerprint256": "63:F9:FC:B3:82:00:A2:5C:32:56:C2:7A:4D:EC:38:91:A6:5D:88:64:D0:41:5B:83:E9:A3:D8:27:A8:63:01:04"
+        },
+        "issuerCert": {
+          "keyType": "ec",
+          "curveOrBits": "prime256v1",
+          "usesP256": true
+        }
+      },
+      "dnssec": {
+        "apexDomain": "infisical.com",
+        "dnssecSigned": false,
+        "dnssecAlgorithms": [],
+        "dnssecUsesP256": false,
+        "caaIssuers": []
+      },
+      "transportAndIdentity": {
+        "hstsEnabled": true,
+        "hstsMaxAge": 2592000,
+        "hstsPreload": true,
+        "serverHeader": "cloudflare",
+        "oidcDetected": false,
+        "jwksUri": null,
+        "jwksAlgorithms": [],
+        "jwksCurves": [],
+        "jwksUsesP256": false
+      },
+      "summary": {
+        "pqcHybridKexActive": true,
+        "negotiatedKexGroup": "X25519MLKEM768",
+        "leafKeyAlgorithm": "EC-prime256v1",
+        "leafUsesP256": true,
+        "issuerUsesP256": true,
+        "dnssecSigned": false,
+        "dnssecUsesP256": false,
+        "jwksUsesP256": false,
+        "anyP256SurfaceExposed": true,
+        "pqcReadinessScore": 75,
+        "grade": "B",
+        "migrationPriorityH12027": "HIGH",
+        "riskFlags": [
+          "LEAF_CERT_P256_EXPOSED",
+          "ISSUER_CERT_P256_EXPOSED",
+          "DNSSEC_UNSIGNED"
+        ]
+      },
+      "runtime": {
+        "nodeVersion": "24.21.0",
+        "opensslVersion": "3.5.8"
+      },
+      "auditedAtUtc": "2026-12-06T02:19:00.571Z"
+    },
+    {
+      "domain": "shopify.com",
+      "company": "Shopify",
+      "sector": "enterprise_saas_auth",
+      "featuredTeaser": true,
+      "resolvedIp": "23.227.38.33",
+      "tls": {
+        "handshakeMs": 31,
+        "protocol": "TLSv1.3",
+        "cipher": "TLS_AES_256_GCM_SHA384",
+        "kexType": "TLSGroup",
+        "kexGroup": "X25519MLKEM768",
+        "pqcHybridKex": true,
+        "kexUsesP256": false,
+        "alpnProtocol": "h2",
+        "leafCert": {
+          "keyType": "ec",
+          "curveOrBits": "prime256v1",
+          "usesP256": true,
+          "usesRsa2048": false,
+          "issuerOrg": "Google Trust Services",
+          "subjectCn": "shopify.com",
+          "validFrom": "Oct  8 19:15:32 2026 GMT",
+          "validTo": "Jan  6 20:15:23 2027 GMT",
+          "daysUntilExpiry": 32,
+          "sanCount": 2,
+          "fingerprint256": "5B:63:CA:33:73:88:6C:C0:26:E0:02:C1:C5:16:34:05:9E:5B:4A:5B:81:23:31:F3:12:EC:FE:57:9D:8E:05:9D"
+        },
+        "issuerCert": {
+          "keyType": "ec",
+          "curveOrBits": "prime256v1",
+          "usesP256": true
+        }
+      },
+      "dnssec": {
+        "apexDomain": "shopify.com",
+        "dnssecSigned": false,
+        "dnssecAlgorithms": [],
+        "dnssecUsesP256": false,
+        "caaIssuers": []
+      },
+      "transportAndIdentity": {
+        "hstsEnabled": true,
+        "hstsMaxAge": 15552000,
+        "hstsPreload": true,
+        "serverHeader": "cloudflare",
+        "oidcDetected": false,
+        "jwksUri": null,
+        "jwksAlgorithms": [],
+        "jwksCurves": [],
+        "jwksUsesP256": false
+      },
+      "summary": {
+        "pqcHybridKexActive": true,
+        "negotiatedKexGroup": "X25519MLKEM768",
+        "leafKeyAlgorithm": "EC-prime256v1",
+        "leafUsesP256": true,
+        "issuerUsesP256": true,
+        "dnssecSigned": false,
+        "dnssecUsesP256": false,
+        "jwksUsesP256": false,
+        "anyP256SurfaceExposed": true,
+        "pqcReadinessScore": 75,
+        "grade": "B",
+        "migrationPriorityH12027": "HIGH",
+        "riskFlags": [
+          "LEAF_CERT_P256_EXPOSED",
+          "ISSUER_CERT_P256_EXPOSED",
+          "DNSSEC_UNSIGNED"
+        ]
+      },
+      "runtime": {
+        "nodeVersion": "24.21.0",
+        "opensslVersion": "3.5.8"
+      },
+      "auditedAtUtc": "2026-12-06T02:19:00.563Z"
+    },
+    {
+      "domain": "kraken.com",
+      "company": "Kraken",
+      "sector": "fintech_payments_exchanges",
+      "featuredTeaser": true,
+      "resolvedIp": "104.16.14.28",
+      "tls": {
+        "handshakeMs": 32,
+        "protocol": "TLSv1.3",
+        "cipher": "TLS_AES_256_GCM_SHA384",
+        "kexType": "TLSGroup",
+        "kexGroup": "X25519MLKEM768",
+        "pqcHybridKex": true,
+        "kexUsesP256": false,
+        "alpnProtocol": "h2",
+        "leafCert": {
+          "keyType": "ec",
+          "curveOrBits": "prime256v1",
+          "usesP256": true,
+          "usesRsa2048": false,
+          "issuerOrg": "Google Trust Services",
+          "subjectCn": "kraken.com",
+          "validFrom": "Oct 28 19:50:47 2026 GMT",
+          "validTo": "Jan 26 20:50:45 2027 GMT",
+          "daysUntilExpiry": 52,
+          "sanCount": 1,
+          "fingerprint256": "9B:63:8F:92:AD:0D:52:54:F1:49:1E:09:F6:AD:90:97:98:AD:AB:0F:FB:3B:8C:70:F9:FC:98:5A:9F:BF:34:FD"
+        },
+        "issuerCert": {
+          "keyType": "ec",
+          "curveOrBits": "prime256v1",
+          "usesP256": true
+        }
+      },
+      "dnssec": {
+        "apexDomain": "kraken.com",
+        "dnssecSigned": true,
+        "dnssecAlgorithms": [
+          {
+            "algorithmId": 13,
+            "algorithmName": "ECDSAP256SHA256"
+          }
+        ],
+        "dnssecUsesP256": true,
+        "caaIssuers": [
+          "pki.goog; cansignhttpexchanges=yes",
+          "comodoca.com",
+          "digicert.com; cansignhttpexchanges=yes",
+          "letsencrypt.org",
+          "ssl.com",
+          "amazonaws.com"
+        ]
+      },
+      "transportAndIdentity": {
+        "hstsEnabled": true,
+        "hstsMaxAge": 31536000,
+        "hstsPreload": true,
+        "serverHeader": "cloudflare",
+        "oidcDetected": false,
+        "jwksUri": null,
+        "jwksAlgorithms": [],
+        "jwksCurves": [],
+        "jwksUsesP256": false
+      },
+      "summary": {
+        "pqcHybridKexActive": true,
+        "negotiatedKexGroup": "X25519MLKEM768",
+        "leafKeyAlgorithm": "EC-prime256v1",
+        "leafUsesP256": true,
+        "issuerUsesP256": true,
+        "dnssecSigned": true,
+        "dnssecUsesP256": true,
+        "jwksUsesP256": false,
+        "anyP256SurfaceExposed": true,
+        "pqcReadinessScore": 80,
+        "grade": "B",
+        "migrationPriorityH12027": "HIGH",
+        "riskFlags": [
+          "LEAF_CERT_P256_EXPOSED",
+          "ISSUER_CERT_P256_EXPOSED",
+          "DNSSEC_ALG13_P256_EXPOSED"
+        ]
+      },
+      "runtime": {
+        "nodeVersion": "24.21.0",
+        "opensslVersion": "3.5.8"
+      },
+      "auditedAtUtc": "2026-12-06T02:19:02.061Z"
+    },
+    {
+      "domain": "paypal.com",
+      "company": "PayPal",
+      "sector": "fintech_payments_exchanges",
+      "featuredTeaser": true,
+      "resolvedIp": "151.101.195.1",
+      "tls": {
+        "handshakeMs": 62,
+        "protocol": "TLSv1.3",
+        "cipher": "TLS_AES_128_GCM_SHA256",
+        "kexType": "TLSGroup",
+        "kexGroup": "X25519MLKEM768",
+        "pqcHybridKex": true,
+        "kexUsesP256": false,
+        "alpnProtocol": "h2",
+        "leafCert": {
+          "keyType": "rsa",
+          "curveOrBits": 2048,
+          "usesP256": false,
+          "usesRsa2048": true,
+          "issuerOrg": "DigiCert Inc",
+          "subjectCn": "paypal.com",
+          "validFrom": "Sep 24 00:00:00 2026 GMT",
+          "validTo": "Apr 10 23:59:59 2027 GMT",
+          "daysUntilExpiry": 126,
+          "sanCount": 100,
+          "fingerprint256": "C4:EC:9B:40:FC:E7:45:CF:25:CB:0F:01:67:95:63:CA:05:3A:D9:96:8A:D4:59:F8:25:B8:E9:75:A2:30:C2:AE"
+        },
+        "issuerCert": {
+          "keyType": "rsa",
+          "curveOrBits": 2048,
+          "usesP256": false
+        }
+      },
+      "dnssec": {
+        "apexDomain": "paypal.com",
+        "dnssecSigned": true,
+        "dnssecAlgorithms": [
+          {
+            "algorithmId": 13,
+            "algorithmName": "ECDSAP256SHA256"
+          }
+        ],
+        "dnssecUsesP256": true,
+        "caaIssuers": [
+          "quovadisglobal.com",
+          "visa.com",
+          "digicert.com"
+        ]
+      },
+      "transportAndIdentity": {
+        "hstsEnabled": true,
+        "hstsMaxAge": 31536000,
+        "hstsPreload": true,
+        "serverHeader": "cloudflare",
+        "oidcDetected": true,
+        "jwksUri": "https://api.paypal.com/v1/oauth2/certs",
+        "jwksAlgorithms": [
+          "RS256",
+          "PS256",
+          "RSA-OAEP-256"
+        ],
+        "jwksCurves": [
+          "P-256",
+          "X25519"
+        ],
+        "jwksUsesP256": true
+      },
+      "summary": {
+        "pqcHybridKexActive": true,
+        "negotiatedKexGroup": "X25519MLKEM768",
+        "leafKeyAlgorithm": "RSA-2048",
+        "leafUsesP256": false,
+        "issuerUsesP256": false,
+        "dnssecSigned": true,
+        "dnssecUsesP256": true,
+        "jwksUsesP256": true,
+        "anyP256SurfaceExposed": true,
+        "pqcReadinessScore": 80,
+        "grade": "B",
+        "migrationPriorityH12027": "HIGH",
+        "riskFlags": [
+          "LEAF_CERT_RSA2048_CLASSICAL",
+          "DNSSEC_ALG13_P256_EXPOSED",
+          "JWKS_ES256_P256_EXPOSED"
+        ]
+      },
+      "runtime": {
+        "nodeVersion": "24.21.0",
+        "opensslVersion": "3.5.8"
+      },
+      "auditedAtUtc": "2026-12-06T02:19:03.103Z"
+    },
+    {
+      "domain": "coinbase.com",
+      "company": "Coinbase",
+      "sector": "fintech_payments_exchanges",
+      "featuredTeaser": true,
+      "resolvedIp": "172.64.152.241",
+      "tls": {
+        "handshakeMs": 31,
+        "protocol": "TLSv1.3",
+        "cipher": "TLS_AES_256_GCM_SHA384",
+        "kexType": "TLSGroup",
+        "kexGroup": "X25519MLKEM768",
+        "pqcHybridKex": true,
+        "kexUsesP256": false,
+        "alpnProtocol": "h2",
+        "leafCert": {
+          "keyType": "ec",
+          "curveOrBits": "prime256v1",
+          "usesP256": true,
+          "usesRsa2048": false,
+          "issuerOrg": "Google Trust Services",
+          "subjectCn": "coinbase.com",
+          "validFrom": "Nov 19 02:13:20 2026 GMT",
+          "validTo": "Feb 17 03:13:05 2027 GMT",
+          "daysUntilExpiry": 73,
+          "sanCount": 2,
+          "fingerprint256": "88:11:3A:06:A0:8C:58:10:C1:63:E8:55:DC:71:DE:F9:7B:48:F6:EB:4E:39:8C:00:D4:41:2A:97:8F:75:7C:5F"
+        },
+        "issuerCert": {
+          "keyType": "ec",
+          "curveOrBits": "prime256v1",
+          "usesP256": true
+        }
+      },
+      "dnssec": {
+        "apexDomain": "coinbase.com",
+        "dnssecSigned": false,
+        "dnssecAlgorithms": [],
+        "dnssecUsesP256": false,
+        "caaIssuers": [
+          "digicert.com",
+          "amazonaws.com",
+          "pki.goog; cansignhttpexchanges=yes",
+          "letsencrypt.org"
+        ]
+      },
+      "transportAndIdentity": {
+        "hstsEnabled": true,
+        "hstsMaxAge": 31536000,
+        "hstsPreload": true,
+        "serverHeader": "cloudflare",
+        "oidcDetected": true,
+        "jwksUri": "https://login.coinbase.com/.well-known/jwks.json",
+        "jwksAlgorithms": [
+          "RS256"
+        ],
+        "jwksCurves": [],
+        "jwksUsesP256": false
+      },
+      "summary": {
+        "pqcHybridKexActive": true,
+        "negotiatedKexGroup": "X25519MLKEM768",
+        "leafKeyAlgorithm": "EC-prime256v1",
+        "leafUsesP256": true,
+        "issuerUsesP256": true,
+        "dnssecSigned": false,
+        "dnssecUsesP256": false,
+        "jwksUsesP256": false,
+        "anyP256SurfaceExposed": true,
+        "pqcReadinessScore": 75,
+        "grade": "B",
+        "migrationPriorityH12027": "HIGH",
+        "riskFlags": [
+          "LEAF_CERT_P256_EXPOSED",
+          "ISSUER_CERT_P256_EXPOSED",
+          "DNSSEC_UNSIGNED"
+        ]
+      },
+      "runtime": {
+        "nodeVersion": "24.21.0",
+        "opensslVersion": "3.5.8"
+      },
+      "auditedAtUtc": "2026-12-06T02:19:02.156Z"
+    },
+    {
+      "domain": "stripe.com",
+      "company": "Stripe",
+      "sector": "fintech_payments_exchanges",
+      "featuredTeaser": true,
+      "resolvedIp": "52.30.58.64",
+      "tls": {
+        "handshakeMs": 98,
+        "protocol": "TLSv1.3",
+        "cipher": "TLS_AES_256_GCM_SHA384",
+        "kexType": "ECDH",
+        "kexGroup": "X25519",
+        "pqcHybridKex": false,
+        "kexUsesP256": false,
+        "alpnProtocol": "h2",
+        "leafCert": {
+          "keyType": "ec",
+          "curveOrBits": "prime256v1",
+          "usesP256": true,
+          "usesRsa2048": false,
+          "issuerOrg": "DigiCert, Inc.",
+          "subjectCn": "stripe.com",
+          "validFrom": "Oct 23 00:00:00 2026 GMT",
+          "validTo": "May  9 23:59:59 2027 GMT",
+          "daysUntilExpiry": 155,
+          "sanCount": 2,
+          "fingerprint256": "15:94:8F:33:11:2B:D0:6E:F0:68:61:E0:3F:0B:F2:55:B8:39:A0:06:34:97:BF:6F:CD:02:7B:C9:5A:BD:BF:4F"
+        },
+        "issuerCert": {
+          "keyType": "ec",
+          "curveOrBits": "secp384r1",
+          "usesP256": false
+        }
+      },
+      "dnssec": {
+        "apexDomain": "stripe.com",
+        "dnssecSigned": false,
+        "dnssecAlgorithms": [],
+        "dnssecUsesP256": false,
+        "caaIssuers": [
+          "amazon.com",
+          "visa.com",
+          "digicert.com"
+        ]
+      },
+      "transportAndIdentity": {
+        "hstsEnabled": true,
+        "hstsMaxAge": 63072000,
+        "hstsPreload": true,
+        "serverHeader": "nginx",
+        "oidcDetected": false,
+        "jwksUri": null,
+        "jwksAlgorithms": [],
+        "jwksCurves": [],
+        "jwksUsesP256": false
+      },
+      "summary": {
+        "pqcHybridKexActive": false,
+        "negotiatedKexGroup": "X25519",
+        "leafKeyAlgorithm": "EC-prime256v1",
+        "leafUsesP256": true,
+        "issuerUsesP256": false,
+        "dnssecSigned": false,
+        "dnssecUsesP256": false,
+        "jwksUsesP256": false,
+        "anyP256SurfaceExposed": true,
+        "pqcReadinessScore": 30,
+        "grade": "D",
+        "migrationPriorityH12027": "CRITICAL",
+        "riskFlags": [
+          "HNDL_NO_MLKEM_KEX",
+          "LEAF_CERT_P256_EXPOSED",
+          "DNSSEC_UNSIGNED"
+        ]
+      },
+      "runtime": {
+        "nodeVersion": "24.21.0",
+        "opensslVersion": "3.5.8"
+      },
+      "auditedAtUtc": "2026-12-06T02:19:02.081Z"
+    },
+    {
+      "domain": "aave.com",
+      "company": "Aave",
+      "sector": "defi_web3_infra",
+      "featuredTeaser": true,
+      "resolvedIp": "104.18.20.145",
+      "tls": {
+        "handshakeMs": 32,
+        "protocol": "TLSv1.3",
+        "cipher": "TLS_AES_256_GCM_SHA384",
+        "kexType": "TLSGroup",
+        "kexGroup": "X25519MLKEM768",
+        "pqcHybridKex": true,
+        "kexUsesP256": false,
+        "alpnProtocol": "h2",
+        "leafCert": {
+          "keyType": "ec",
+          "curveOrBits": "prime256v1",
+          "usesP256": true,
+          "usesRsa2048": false,
+          "issuerOrg": "Google Trust Services",
+          "subjectCn": "aave.com",
+          "validFrom": "Nov 25 19:04:40 2026 GMT",
+          "validTo": "Feb 23 20:03:24 2027 GMT",
+          "daysUntilExpiry": 80,
+          "sanCount": 3,
+          "fingerprint256": "69:AB:01:3D:18:FC:B7:84:17:DB:66:D3:CE:20:26:C8:E2:2E:F2:5F:31:53:75:AF:CF:8A:5E:3D:A0:69:C1:E0"
+        },
+        "issuerCert": {
+          "keyType": "ec",
+          "curveOrBits": "prime256v1",
+          "usesP256": true
+        }
+      },
+      "dnssec": {
+        "apexDomain": "aave.com",
+        "dnssecSigned": true,
+        "dnssecAlgorithms": [
+          {
+            "algorithmId": 13,
+            "algorithmName": "ECDSAP256SHA256"
+          }
+        ],
+        "dnssecUsesP256": true,
+        "caaIssuers": []
+      },
+      "transportAndIdentity": {
+        "hstsEnabled": true,
+        "hstsMaxAge": 31536000,
+        "hstsPreload": true,
+        "serverHeader": "cloudflare",
+        "oidcDetected": false,
+        "jwksUri": null,
+        "jwksAlgorithms": [],
+        "jwksCurves": [],
+        "jwksUsesP256": false
+      },
+      "summary": {
+        "pqcHybridKexActive": true,
+        "negotiatedKexGroup": "X25519MLKEM768",
+        "leafKeyAlgorithm": "EC-prime256v1",
+        "leafUsesP256": true,
+        "issuerUsesP256": true,
+        "dnssecSigned": true,
+        "dnssecUsesP256": true,
+        "jwksUsesP256": false,
+        "anyP256SurfaceExposed": true,
+        "pqcReadinessScore": 80,
+        "grade": "B",
+        "migrationPriorityH12027": "HIGH",
+        "riskFlags": [
+          "LEAF_CERT_P256_EXPOSED",
+          "ISSUER_CERT_P256_EXPOSED",
+          "DNSSEC_ALG13_P256_EXPOSED"
+        ]
+      },
+      "runtime": {
+        "nodeVersion": "24.21.0",
+        "opensslVersion": "3.5.8"
+      },
+      "auditedAtUtc": "2026-12-06T02:19:03.309Z"
+    },
+    {
+      "domain": "ethereum.org",
+      "company": "Ethereum.org",
+      "sector": "defi_web3_infra",
+      "featuredTeaser": true,
+      "resolvedIp": "104.18.176.152",
+      "tls": {
+        "handshakeMs": 31,
+        "protocol": "TLSv1.3",
+        "cipher": "TLS_AES_256_GCM_SHA384",
+        "kexType": "TLSGroup",
+        "kexGroup": "X25519MLKEM768",
+        "pqcHybridKex": true,
+        "kexUsesP256": false,
+        "alpnProtocol": "h2",
+        "leafCert": {
+          "keyType": "ec",
+          "curveOrBits": "prime256v1",
+          "usesP256": true,
+          "usesRsa2048": false,
+          "issuerOrg": "Google Trust Services",
+          "subjectCn": "ethereum.org",
+          "validFrom": "Oct 28 07:37:26 2026 GMT",
+          "validTo": "Jan 26 08:37:14 2027 GMT",
+          "daysUntilExpiry": 51,
+          "sanCount": 2,
+          "fingerprint256": "3A:E0:7C:1E:CB:5E:31:93:85:86:6E:03:57:C6:03:8A:10:2A:4C:E5:71:0A:B7:3F:4E:04:F0:00:B8:0C:45:CE"
+        },
+        "issuerCert": {
+          "keyType": "ec",
+          "curveOrBits": "prime256v1",
+          "usesP256": true
+        }
+      },
+      "dnssec": {
+        "apexDomain": "ethereum.org",
+        "dnssecSigned": true,
+        "dnssecAlgorithms": [
+          {
+            "algorithmId": 13,
+            "algorithmName": "ECDSAP256SHA256"
+          }
+        ],
+        "dnssecUsesP256": true,
+        "caaIssuers": []
+      },
+      "transportAndIdentity": {
+        "hstsEnabled": true,
+        "hstsMaxAge": 31536000,
+        "hstsPreload": false,
+        "serverHeader": "cloudflare",
+        "oidcDetected": false,
+        "jwksUri": null,
+        "jwksAlgorithms": [],
+        "jwksCurves": [],
+        "jwksUsesP256": false
+      },
+      "summary": {
+        "pqcHybridKexActive": true,
+        "negotiatedKexGroup": "X25519MLKEM768",
+        "leafKeyAlgorithm": "EC-prime256v1",
+        "leafUsesP256": true,
+        "issuerUsesP256": true,
+        "dnssecSigned": true,
+        "dnssecUsesP256": true,
+        "jwksUsesP256": false,
+        "anyP256SurfaceExposed": true,
+        "pqcReadinessScore": 80,
+        "grade": "B",
+        "migrationPriorityH12027": "HIGH",
+        "riskFlags": [
+          "LEAF_CERT_P256_EXPOSED",
+          "ISSUER_CERT_P256_EXPOSED",
+          "DNSSEC_ALG13_P256_EXPOSED"
+        ]
+      },
+      "runtime": {
+        "nodeVersion": "24.21.0",
+        "opensslVersion": "3.5.8"
+      },
+      "auditedAtUtc": "2026-12-06T02:19:03.297Z"
+    },
+    {
+      "domain": "uniswap.org",
+      "company": "Uniswap",
+      "sector": "defi_web3_infra",
+      "featuredTeaser": true,
+      "resolvedIp": "18.244.102.84",
+      "tls": {
+        "handshakeMs": 30,
+        "protocol": "TLSv1.3",
+        "cipher": "TLS_AES_128_GCM_SHA256",
+        "kexType": "TLSGroup",
+        "kexGroup": "X25519MLKEM768",
+        "pqcHybridKex": true,
+        "kexUsesP256": false,
+        "alpnProtocol": "h2",
+        "leafCert": {
+          "keyType": "rsa",
+          "curveOrBits": 2048,
+          "usesP256": false,
+          "usesRsa2048": true,
+          "issuerOrg": "Amazon",
+          "subjectCn": "uniswap.org",
+          "validFrom": "Nov  2 23:15:31 2026 GMT",
+          "validTo": "May 20 00:15:31 2027 GMT",
+          "daysUntilExpiry": 165,
+          "sanCount": 2,
+          "fingerprint256": "48:90:2C:A4:94:34:CB:AB:29:B8:DE:17:E0:D1:06:F0:AB:61:E7:25:02:3A:56:2C:BD:3E:9E:D6:32:F9:DE:B5"
+        },
+        "issuerCert": {
+          "keyType": "rsa",
+          "curveOrBits": 2048,
+          "usesP256": false
+        }
+      },
+      "dnssec": {
+        "apexDomain": "uniswap.org",
+        "dnssecSigned": false,
+        "dnssecAlgorithms": [],
+        "dnssecUsesP256": false,
+        "caaIssuers": [
+          "comodoca.com",
+          "amazontrust.com",
+          "letsencrypt.org",
+          "pki.goog; cansignhttpexchanges=yes",
+          "digicert.com; cansignhttpexchanges=yes",
+          "amazonaws.com",
+          "acm-validations.aws",
+          "ssl.com"
+        ]
+      },
+      "transportAndIdentity": {
+        "hstsEnabled": true,
+        "hstsMaxAge": 63072000,
+        "hstsPreload": true,
+        "serverHeader": null,
+        "oidcDetected": false,
+        "jwksUri": null,
+        "jwksAlgorithms": [],
+        "jwksCurves": [],
+        "jwksUsesP256": false
+      },
+      "summary": {
+        "pqcHybridKexActive": true,
+        "negotiatedKexGroup": "X25519MLKEM768",
+        "leafKeyAlgorithm": "RSA-2048",
+        "leafUsesP256": false,
+        "issuerUsesP256": false,
+        "dnssecSigned": false,
+        "dnssecUsesP256": false,
+        "jwksUsesP256": false,
+        "anyP256SurfaceExposed": false,
+        "pqcReadinessScore": 80,
+        "grade": "B",
+        "migrationPriorityH12027": "MODERATE",
+        "riskFlags": [
+          "LEAF_CERT_RSA2048_CLASSICAL",
+          "DNSSEC_UNSIGNED"
+        ]
+      },
+      "runtime": {
+        "nodeVersion": "24.21.0",
+        "opensslVersion": "3.5.8"
+      },
+      "auditedAtUtc": "2026-12-06T02:19:03.108Z"
+    },
+    {
+      "domain": "solana.com",
+      "company": "Solana",
+      "sector": "defi_web3_infra",
+      "featuredTeaser": true,
+      "resolvedIp": "76.76.21.21",
+      "tls": {
+        "handshakeMs": 69,
+        "protocol": "TLSv1.3",
+        "cipher": "TLS_AES_128_GCM_SHA256",
+        "kexType": "TLSGroup",
+        "kexGroup": "X25519MLKEM768",
+        "pqcHybridKex": true,
+        "kexUsesP256": false,
+        "alpnProtocol": "h2",
+        "leafCert": {
+          "keyType": "rsa",
+          "curveOrBits": 2048,
+          "usesP256": false,
+          "usesRsa2048": true,
+          "issuerOrg": "Let's Encrypt",
+          "subjectCn": "solana.com",
+          "validFrom": "Nov  4 01:55:30 2026 GMT",
+          "validTo": "Feb  2 01:55:29 2027 GMT",
+          "daysUntilExpiry": 58,
+          "sanCount": 1,
+          "fingerprint256": "E7:68:ED:F4:7A:2A:9F:07:2C:84:F3:A4:E9:F3:DD:8D:F6:ED:BA:82:29:C8:09:73:46:49:B7:B5:8A:B0:9B:5C"
+        },
+        "issuerCert": {
+          "keyType": "rsa",
+          "curveOrBits": 2048,
+          "usesP256": false
+        }
+      },
+      "dnssec": {
+        "apexDomain": "solana.com",
+        "dnssecSigned": true,
+        "dnssecAlgorithms": [
+          {
+            "algorithmId": 13,
+            "algorithmName": "ECDSAP256SHA256"
+          }
+        ],
+        "dnssecUsesP256": true,
+        "caaIssuers": []
+      },
+      "transportAndIdentity": {
+        "hstsEnabled": false,
+        "hstsMaxAge": null,
+        "hstsPreload": false,
+        "serverHeader": "Vercel",
+        "oidcDetected": false,
+        "jwksUri": null,
+        "jwksAlgorithms": [],
+        "jwksCurves": [],
+        "jwksUsesP256": false
+      },
+      "summary": {
+        "pqcHybridKexActive": true,
+        "negotiatedKexGroup": "X25519MLKEM768",
+        "leafKeyAlgorithm": "RSA-2048",
+        "leafUsesP256": false,
+        "issuerUsesP256": false,
+        "dnssecSigned": true,
+        "dnssecUsesP256": true,
+        "jwksUsesP256": false,
+        "anyP256SurfaceExposed": true,
+        "pqcReadinessScore": 75,
+        "grade": "B",
+        "migrationPriorityH12027": "HIGH",
+        "riskFlags": [
+          "LEAF_CERT_RSA2048_CLASSICAL",
+          "DNSSEC_ALG13_P256_EXPOSED",
+          "HSTS_MISSING"
+        ]
+      },
+      "runtime": {
+        "nodeVersion": "24.21.0",
+        "opensslVersion": "3.5.8"
+      },
+      "auditedAtUtc": "2026-12-06T02:19:03.095Z"
+    }
+  ]
+}
