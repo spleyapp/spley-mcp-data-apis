@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Spley Labs Data APIs — Zero-Dependency MCP Server &amp; Remote Data Connector</title>
+  <meta name="description" content="Zero-dependency local stdio MCP server (0 npm packages, 0 API keys) plus hosted Apify Streamable HTTP batch APIs for YouTube transcripts, Shopify catalogs, App Store reviews, ATS jobs, and SEC Form D filings." />
+  <style>
+    :root { color-scheme: light dark; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 860px; margin: 2.5rem auto; padding: 0 1.25rem; line-height: 1.6; }
+    h1, h2 { line-height: 1.25; }
+    code, pre { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 0.92em; }
+    pre { padding: 1rem; border-radius: 8px; overflow-x: auto; border: 1px solid rgba(127,127,127,0.3); }
+    table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+    th, td { text-align: left; padding: 0.55rem 0.75rem; border-bottom: 1px solid rgba(127,127,127,0.25); }
+    .badges { display: flex; flex-wrap: wrap; gap: 0.6rem; align-items: center; margin: 1rem 0 1.5rem; }
+    .card { border: 1px solid rgba(127,127,127,0.3); border-radius: 8px; padding: 1rem 1.25rem; margin: 1.25rem 0; }
+  </style>
+</head>
+<body>
+  <h1>Spley Labs Data APIs — MCP Server &amp; Remote Connector</h1>
+  <p>Zero-dependency local stdio MCP server (<code>0</code> npm dependencies, <code>0</code> API keys, <code>0</code> proxies, MIT license) paired with hosted Pay-Per-Event Apify Streamable HTTP batch data APIs.</p>
+
+  <div class="badges">
+    <a href="https://glama.ai/mcp/connectors/io.github.spleyapp/spley-mcp-data-apis">
+      <img src="https://glama.ai/mcp/connectors/io.github.spleyapp/spley-mcp-data-apis/badges/score.svg" alt="Spley Labs Data APIs MCP connector on Glama" />
+    </a>
+    <a href="https://github.com/spleyapp/spley-mcp-data-apis">GitHub Repository</a> ·
+    <a href="https://github.com/spleyapp/spley-mcp-data-apis/blob/main/BENCHMARKS.md">Live Benchmarks (18/18 Pass)</a> ·
+    <a href="https://apify.com/spleylabs">Apify Store</a> ·
+    <a href="https://registry.modelcontextprotocol.io/v0.1/servers/io.github.spleyapp%2Fspley-mcp-data-apis/versions/1.2.0">Official MCP Registry v1.2.0</a>
+  </div>
+
+  <div class="card">
+    <h2>Glama MCP Connector Listing</h2>
+    <p>Inspect live tool schemas, server health, and connector verification on <a href="https://glama.ai/mcp/connectors/io.github.spleyapp/spley-mcp-data-apis">Glama MCP Connectors (<code>io.github.spleyapp/spley-mcp-data-apis</code>)</a>.</p>
+  </div>
+
+  <h2>1. Instant Local Stdio MCP (0 API Keys)</h2>
+  <pre><code>{
+  "mcpServers": {
+    "spleylabs-local": {
+      "command": "npx",
+      "args": ["-y", "github:spleyapp/spley-mcp-data-apis"]
+    }
+  }
+}</code></pre>
+
+  <h2>2. Remote Streamable HTTP Endpoint (Batch Scale)</h2>
+  <p>Endpoint: <code>https://mcp.apify.com/?actors=spleylabs/app-store-review-intel,spleylabs/shopify-catalog-intel,spleylabs/remote-tech-jobs-api,spleylabs/sec-startup-funding-api,spleylabs/tech-launch-radar</code></p>
+  <p>Authentication: Apify OAuth 2.1 / Bearer token (<code>Authorization: Bearer &lt;APIFY_TOKEN&gt;</code>; $5/mo free Apify credit).</p>
+
+  <h2>6 Live-Verified Tools (v1.2.0)</h2>
+  <table>
+    <thead>
+      <tr><th>Tool</th><th>Source</th><th>Structured Output</th></tr>
+    </thead>
+    <tbody>
+      <tr><td><code>get_youtube_transcript</code></td><td>YouTube Captions</td><td>Transcript text, RAG chunks, timestamped deep links</td></tr>
+      <tr><td><code>get_youtube_channel_profile</code></td><td>YouTube Channel &amp; RSS</td><td>Canonical <code>UC...</code> ID, handle, RSS URL, recent uploads</td></tr>
+      <tr><td><code>get_shopify_catalog</code></td><td>Shopify Storefront</td><td>Products, discounts, installed apps, <code>/llms.txt</code></td></tr>
+      <tr><td><code>get_app_store_reviews</code></td><td>iOS App Store</td><td>Reviews with bug, billing &amp; churn tags + <code>appQuery</code></td></tr>
+      <tr><td><code>get_remote_tech_jobs</code></td><td>Greenhouse &amp; Ashby ATS</td><td>Direct engineering roles with word-boundary filtering</td></tr>
+      <tr><td><code>get_sec_form_d_filings</code></td><td>SEC EDGAR</td><td>Recent Form D fundraising filings with EDGAR links</td></tr>
+    </tbody>
+  </table>
+
+  <p>License: MIT · Built by <a href="https://github.com/spleyapp">Spley Labs</a>.</p>
+</body>
+</html>
