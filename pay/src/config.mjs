@@ -173,12 +173,12 @@ export const SKU_CATALOG = Object.freeze({
   },
   "app-churn-intel-mo": {
     sku: "app-churn-intel-mo",
-    group: "Custom & Enterprise Pipelines",
-    title: "SaaS/AI Competitor 1-2 Star App Review Churn Feed (Monthly)",
+    group: "ChurnPulse AI (Dual-Store App Churn Intel)",
+    title: "ChurnPulse AI — 36+ AI/SaaS/Fintech Dual-Store 1-2 Star Churn & Switch-Intent Feed (Monthly)",
     amountUsd: 149,
     billing: "monthly",
     deliverable:
-      "Weekly enriched iOS App Store + Google Play 1-2 star bug/billing/churn complaint intelligence across up to 25 competitor apps.",
+      "Weekly dual-store Apple App Store + Google Play 1-2 star churn feed (3,240+ live reviews across 36 apps, billing/crash/login pain metrics, and verbatim App-to-Rival switch-intent battlecards in JSON/JSONL/CSV).",
   },
   "custom-data-pipeline": {
     sku: "custom-data-pipeline",
@@ -225,7 +225,7 @@ export function assertCompliantBuyer({
 
   const email = String(buyerEmail).trim().toLowerCase();
   if (email.includes("@")) {
-    const emailHost = email.split("@").pop() || "";
+    const emailHost = (email.split("@").pop() || "").replace(/\.+$/, "");
     if (BLOCKED_TLD_RE.test(emailHost)) {
       throw new Error(`COMPLIANCE_BLOCKED: Email domain '${emailHost}' is not permitted (0% RU/BY policy).`);
     }
@@ -236,7 +236,8 @@ export function assertCompliantBuyer({
     .toLowerCase()
     .replace(/^https?:\/\//, "")
     .split("/")[0]
-    .split(":")[0];
+    .split(":")[0]
+    .replace(/\.+$/, "");
   if (dom && BLOCKED_TLD_RE.test(dom)) {
     throw new Error(`COMPLIANCE_BLOCKED: Domain '${dom}' is not permitted (0% RU/BY policy).`);
   }
