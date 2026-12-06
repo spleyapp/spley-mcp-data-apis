@@ -5,11 +5,11 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
 [![Node.js 18+](https://img.shields.io/badge/Node.js-18%2B%20(0%20deps)-brightgreen)](https://nodejs.org)
 
-A **zero-dependency 8-tool local MCP server, CLI & Agent `SKILL.md`** (`0` npm packages, `0` API keys, `0` proxies) paired with **Pay-Per-Event hosted batch APIs** at [apify.com/spleylabs](https://apify.com/spleylabs) for AI coding agents (Claude Desktop, Claude Code, Cursor, Codex, Windsurf, OpenClaw) and n8n automation workflows.
+A **zero-dependency 9-tool local MCP server, CLI & Agent `SKILL.md`** (`0` npm packages, `0` API keys, `0` proxies) paired with **Pay-Per-Event hosted batch APIs** at [apify.com/spleylabs](https://apify.com/spleylabs) for AI coding agents (Claude Desktop, Claude Code, Cursor, Codex, Windsurf, OpenClaw) and n8n automation workflows.
 
-- **Local single-item speed (`stdio` MCP / CLI):** **29–865 ms** live latency (**24/24 live tests passing, 100%** — see [BENCHMARKS.md](BENCHMARKS.md)).
-- **New in v1.3.0:** Native Node 24 Post-Quantum TLS (`X25519MLKEM768` / NIST P-256 / DNSSEC Alg 13) auditor (`audit_pqc_readiness`), live website `DESIGN.md` token extractor (`extract_design_md`), and drop-in ClawHub/Claude Agent [`SKILL.md`](SKILL.md).
-- **Hosted batch scale (100–10,000+ records):** Unified iOS + Android reviews at **$0.10 / 1K**, Shopify catalogs + installed apps at **$0.80 / 1K** (20% below Store leader), and direct 8-source ATS tech jobs at **$2.00 / 1K**.
+- **Local single-item speed (`stdio` MCP / CLI):** **17–1,191 ms** live latency (**24/24 live calls passing** across 8 non-throttled tools + **5/5 Apify Cloud runs SUCCEEDED in 2.42–3.21 s** — see [BENCHMARKS.md](BENCHMARKS.md)).
+- **New in v1.4.0:** Live GEO/AEO & agentic commerce auditor (`audit_agentic_readiness` — `robots.txt` 6-bot AI crawler matrix, `/llms.txt`, `/.well-known/{x402,agent-card.json,ucp,agent-registration.json}`, JSON-LD -> 0–100 score), DNS-resolved SSRF + multi-hop redirect protection across all URL probes, and MIT `LICENSE`.
+- **Hosted batch scale (100–10,000+ records):** Unified iOS + Android reviews at **$0.10 / 1K**, Shopify catalogs + installed apps at **$0.80 / 1K** (20% below Store leader, zero local IP `429`), YouTube transcripts + RAG at **$1.00 / 1K** (Wave-2), and direct 8-source ATS tech jobs at **$2.00 / 1K**.
 
 ---
 
@@ -47,8 +47,12 @@ codex mcp add spleylabs -- npx -y github:spleyapp/spley-mcp-data-apis
 ### Test Live in Your Terminal (No Clone, No API Key, No `npm install`)
 
 ```bash
-# Run live smoke test across all 8 zero-proxy tools (~3 seconds):
+# Run live smoke test across all 9 zero-proxy tools (~4 seconds):
 npx -y github:spleyapp/spley-mcp-data-apis --smoke-test
+
+# Audit GEO/AEO AI crawlers, /llms.txt, /.well-known/{x402,agent-card.json,ucp} & JSON-LD:
+npx -y github:spleyapp/spley-mcp-data-apis --tool audit_agentic_readiness \
+  --args '{"domain":"stripe.com"}'
 
 # Audit Post-Quantum TLS (ML-KEM / NIST P-256 / DNSSEC Alg 13):
 npx -y github:spleyapp/spley-mcp-data-apis --tool audit_pqc_readiness \
@@ -65,18 +69,19 @@ npx -y github:spleyapp/spley-mcp-data-apis --tool get_youtube_transcript \
 
 ---
 
-## 2. Included Local Zero-Proxy MCP Tools (24/24 Live-Benchmarked)
+## 2. Included Local Zero-Proxy MCP Tools (9 Tools, Live-Benchmarked)
 
 | Tool Name | What It Extracts (0 API Keys, 0 Proxies) | Measured p50 Latency | Pass Rate | Hosted Batch Endpoint |
 |---|---|---:|---:|---|
-| `audit_pqc_readiness` | Live TLS Post-Quantum KEX (`X25519MLKEM768` vs `X25519`), leaf P-256 cert curve & DoH DNSSEC Alg 13 | **84 ms** | 3/3 (100%) | [apify.com/spleylabs](https://apify.com/spleylabs) |
-| `get_youtube_transcript` | Full transcript, `[MM:SS]` Markdown & overlapping RAG chunks with `deepLinkUrl` | **147 ms** | 3/3 (100%) | [youtube-transcript-scraper](https://apify.com/spleylabs) *(Wave-2)* |
-| `get_remote_tech_jobs` | Live direct ATS openings from Greenhouse & Ashby boards with word-boundary keyword filtering | **158 ms** | 3/3 (100%) | [remote-tech-jobs-api](https://apify.com/spleylabs/remote-tech-jobs-api) (`$2/1K`) |
-| `get_app_store_reviews` | iOS App Store reviews by App ID or `appQuery` name + deterministic `bug`/`billing`/`churn`/`feature_request` tags | **198 ms** | 3/3 (100%) | [app-store-review-intel](https://apify.com/spleylabs/app-store-review-intel) (`$0.10/1K`) |
-| `get_sec_form_d_filings` | Recent U.S. SEC EDGAR Form D & D/A private-placement fundraising filings via official EFTS API | **259 ms** | 3/3 (100%) | [sec-startup-funding-api](https://apify.com/spleylabs/sec-startup-funding-api) (`$5/1K`) |
-| `extract_design_md` | Live website colors, typography, border-radius tokens & semantic CSS vars -> drop-in `DESIGN.md` | **273 ms** | 3/3 (100%) | [apify.com/spleylabs](https://apify.com/spleylabs) |
-| `get_youtube_channel_profile` | Channel ID, subscriber count, description, public emails, social links & latest 15 RSS videos | **400 ms** | 3/3 (100%) | [youtube-channel-email-scraper](https://apify.com/spleylabs) *(Wave-2)* |
-| `get_shopify_catalog` | Live products, prices, compare-at discount %, stock, installed apps (Klaviyo/Yotpo/Recharge) & `/llms.txt` | **706 ms** | 3/3 (100%) | [shopify-catalog-intel](https://apify.com/spleylabs/shopify-catalog-intel) (`$0.80/1K`) |
+| `get_app_store_reviews` | iOS App Store reviews by App ID or `appQuery` name + deterministic `bug`/`billing`/`churn`/`feature_request` tags | **40 ms** | 3/3 (100%) | [app-store-review-intel](https://apify.com/spleylabs/app-store-review-intel) (`$0.10/1K`) |
+| `audit_pqc_readiness` | Live TLS Post-Quantum KEX (`X25519MLKEM768` vs `X25519`), leaf P-256 cert curve & DoH DNSSEC Alg 13 | **90 ms** | 3/3 (100%) | [apify.com/spleylabs](https://apify.com/spleylabs) *(Wave-2)* |
+| `get_remote_tech_jobs` | Live direct ATS openings from Greenhouse & Ashby boards with word-boundary keyword filtering | **166 ms** | 3/3 (100%) | [remote-tech-jobs-api](https://apify.com/spleylabs/remote-tech-jobs-api) (`$2/1K`) |
+| `get_youtube_transcript` | Full transcript, `[MM:SS]` Markdown & overlapping RAG chunks with `deepLinkUrl` | **202 ms** | 3/3 (100%) | [youtube-transcript-scraper](https://apify.com/spleylabs) (`$1/1K`, *Wave-2*) |
+| `extract_design_md` | Live website colors, typography, border-radius tokens & semantic CSS vars -> drop-in `DESIGN.md` | **385 ms** | 3/3 (100%) | [apify.com/spleylabs](https://apify.com/spleylabs) |
+| `get_youtube_channel_profile` | Channel ID, subscriber count, description, public emails, social links & latest 15 RSS videos | **397 ms** | 3/3 (100%) | [youtube-channel-email-scraper](https://apify.com/spleylabs) *(Wave-3)* |
+| `audit_agentic_readiness` | Live GEO/AEO `robots.txt` AI crawler matrix (6 bots), `/llms.txt`, `/.well-known/{x402,agent-card.json,ucp,agent-registration.json}` & JSON-LD -> 0–100 score | **466 ms** | 3/3 (100%) | [apify.com/spleylabs](https://apify.com/spleylabs) |
+| `get_sec_form_d_filings` | Recent U.S. SEC EDGAR Form D & D/A private-placement fundraising filings via official EFTS API | **525 ms** | 3/3 (100%) | [sec-startup-funding-api](https://apify.com/spleylabs/sec-startup-funding-api) (`$5/1K`) |
+| `get_shopify_catalog` | Live products, prices, compare-at discount %, stock, installed apps (Klaviyo/Yotpo/Recharge) & `/llms.txt` *(honors edge `429`; Cloud batch 2.83 s)* | `706 ms` *(v1.3.0)* | Cloud 100% *(2.83 s)* | [shopify-catalog-intel](https://apify.com/spleylabs/shopify-catalog-intel) (`$0.80/1K`) |
 
 Full methodology, live Apify Cloud Run IDs, and Apify Store incumbent pricing comparisons: **[BENCHMARKS.md](BENCHMARKS.md)** · Raw JSON proof: **[bench/benchmark-results.json](bench/benchmark-results.json)**.
 
@@ -127,21 +132,23 @@ Verified runnable scripts are included in [`examples/`](examples/):
 
 - **Node.js 18+:** [`examples/quickstart.mjs`](examples/quickstart.mjs) (`node examples/quickstart.mjs`)
 - **Python 3.9+:** [`examples/quickstart.py`](examples/quickstart.py) (`python3 examples/quickstart.py`)
-- **Verified live JSON outputs (all 8 tools):** [`examples/outputs/`](examples/outputs/)
+- **Verified live JSON outputs (all 9 tools):** [`examples/outputs/`](examples/outputs/)
 
 ---
 
-## 4. Production n8n Workflow Templates & Open-Source HTTP 402 (`x402`) Gateway
+## 4. Production n8n Workflow Templates, Open-Source HTTP 402 (`x402`) Gateway & Live Research Datasets
 
-- **7 Schema-Verified n8n Workflows:** [`spleyapp/n8n-ai-data-workflows`](https://github.com/spleyapp/n8n-ai-data-workflows) (built-in nodes only, `$input.all()` v2 + `$env.APIFY_TOKEN` header auth)
-- **Zero-Dependency HTTP 402 (`x402` v1+v2) USDC Data API Gateway:** [`spleyapp/spley-x402-data-api`](https://github.com/spleyapp/spley-x402-data-api) (MIT open-source; Node 24, Deno 2, Cloudflare Workers & Docker — PayAI facilitator on Base, Polygon, Arbitrum & Solana USDC)
+- **12 Schema-Verified n8n Workflows (`v1.2.0`):** [`spleyapp/n8n-ai-data-workflows`](https://github.com/spleyapp/n8n-ai-data-workflows) (built-in nodes only, `$input.all()` v2 + `$env.APIFY_TOKEN` header auth)
+- **Zero-Dependency HTTP 402 (`x402` v1+v2) USDC Data API Gateway (`v1.1.0`):** [`spleyapp/spley-x402-data-api`](https://github.com/spleyapp/spley-x402-data-api) (8 live endpoints, Solana + Base co-first USDC, AgentCash `/.well-known/x402`, A2A 0.3.0, ERC-8004)
+- **Free Live Market Research Teasers:** [PQC-Radar Top-105 Enterprise Scorecard](https://spleyapp.github.io/spley-mcp-data-apis/datasets/pqc-radar/) · [SponsorGraph AI Q4 2026 YouTube Brand Graph](https://spleyapp.github.io/spley-mcp-data-apis/datasets/sponsorgraph/) · [Agentic-GEO & DESIGN.md 101-Brand Index](https://spleyapp.github.io/spley-mcp-data-apis/datasets/agentic-geo/)
+- **0.00%-Fee Direct-USDC Checkout (12 B2B SKUs, Base/Polygon/Arbitrum/Solana):** [spleyapp.github.io/spley-mcp-data-apis/pay/](https://spleyapp.github.io/spley-mcp-data-apis/pay/)
 - **1-Click Self-Hosted Runtime:** Deploy n8n or custom MCP/x402 workers 24/7 with automatic HTTPS on [Railway](https://railway.com?referralCode=9ObSep).
 
 ---
 
 ## 5. Custom Data Pipelines & Direct USDC Settlement
 
-Need a custom high-volume zero-proxy scraper, private MCP server, or dedicated automated feed without enterprise contracts? Open an issue in this repository with your target sources and volume requirements — direct settlement supported in **USDC on Base (`0xa32816145ddB4c141E635022fE50917f3ec4b978`)** or **USDC on Solana (`7dhXhA8b3CPP8oZDK8kF74jPWmHnwK8ykDUNyFZecce4`)**.
+Need a custom high-volume zero-proxy scraper, private MCP server, or dedicated automated feed without enterprise contracts? Use our [0.00%-fee Direct-USDC checkout](https://spleyapp.github.io/spley-mcp-data-apis/pay/) or open an issue in this repository with your target sources and volume requirements — direct settlement supported in **USDC on Base (`0xa32816145ddB4c141E635022fE50917f3ec4b978`)** or **USDC on Solana (`7dhXhA8b3CPP8oZDK8kF74jPWmHnwK8ykDUNyFZecce4`)**.
 
 ## Official MCP Registry
 Published as `io.github.spleyapp/spley-mcp-data-apis` on [registry.modelcontextprotocol.io](https://registry.modelcontextprotocol.io).

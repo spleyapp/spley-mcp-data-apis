@@ -5,7 +5,7 @@
     "keyword": "engineer",
     "limit": 10
   },
-  "latencyMs": 388,
+  "latencyMs": 399,
   "sampleOutput": {
     "ats": "greenhouse",
     "companySlug": "anthropic",

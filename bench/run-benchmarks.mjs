@@ -4,7 +4,7 @@
  *
  * Measures:
  *   1. Real JSON-RPC 2.0 stdio MCP latency, payload size, and pass rate across
- *      18 diverse real-world queries (6 tools x 3 targets each, zero API keys).
+ *      27 diverse real-world queries (9 tools x 3 targets each, zero API keys).
  *   2. Live Apify Store competitor pricing snapshot via public Store API.
  *   3. Optional live Apify Cloud actor run benchmarks when APIFY_TOKEN is set
  *      and --include-cloud is passed (never logs or stores the token).
@@ -231,6 +231,25 @@ const LOCAL_SUITE = [
     args: { url: 'https://resend.com', maxStylesheets: 6 },
     metric: d => d.tokenCount,
   },
+  // 9. GEO/AEO & Agentic Commerce Readiness Auditor (robots.txt AI bots + llms.txt + /.well-known + JSON-LD)
+  {
+    tool: 'audit_agentic_readiness',
+    label: 'stripe.com (AI crawlers + llms.txt + JSON-LD)',
+    args: { domain: 'stripe.com' },
+    metric: d => d.agenticReadinessScore,
+  },
+  {
+    tool: 'audit_agentic_readiness',
+    label: 'anthropic.com (llms.txt + crawler policy)',
+    args: { domain: 'anthropic.com' },
+    metric: d => d.agenticReadinessScore,
+  },
+  {
+    tool: 'audit_agentic_readiness',
+    label: 'allbirds.com (Shopify UCP + JSON-LD)',
+    args: { domain: 'allbirds.com' },
+    metric: d => d.agenticReadinessScore,
+  },
 ];
 
 async function runLocalBenchmarks() {
@@ -239,7 +258,7 @@ async function runLocalBenchmarks() {
   const initResp = await client.request('initialize', {
     protocolVersion: '2024-11-05',
     capabilities: {},
-    clientInfo: { name: 'spley-bench', version: '1.2.0' },
+    clientInfo: { name: 'spley-bench', version: '1.4.0' },
   });
   const initMs = Date.now() - initT0;
   const toolsResp = await client.request('tools/list', {});
@@ -249,6 +268,9 @@ async function runLocalBenchmarks() {
   const sampleOutputs = {};
 
   for (const tc of LOCAL_SUITE) {
+    if (tc.tool === 'get_shopify_catalog') {
+      await new Promise(r => setTimeout(r, 1200));
+    }
     const t0 = Date.now();
     try {
       const resp = await client.request('tools/call', { name: tc.tool, arguments: tc.args });
@@ -327,7 +349,7 @@ function trimSample(obj) {
 
 async function fetchStoreComparison() {
   const queries = [
-    { category: 'YouTube Transcripts', query: 'youtube transcript', spleySlug: 'youtube-transcript-scraper', spleyPricePer1k: 2.0 },
+    { category: 'YouTube Transcripts', query: 'youtube transcript', spleySlug: 'youtube-transcript-scraper', spleyPricePer1k: 1.0 },
     { category: 'YouTube Channel Emails', query: 'youtube channel email', spleySlug: 'youtube-channel-email-scraper', spleyPricePer1k: 2.0 },
     { category: 'App Store & Play Reviews', query: 'app store reviews', spleySlug: 'app-store-review-intel', spleyPricePer1k: 0.1 },
     { category: 'Shopify Store Products', query: 'shopify scraper', spleySlug: 'shopify-catalog-intel', spleyPricePer1k: 0.8 },
@@ -380,7 +402,7 @@ async function runCloudBenchmarks(token) {
     {
       actor: 'spleylabs~youtube-transcript-scraper',
       public: false,
-      pricePer1kUsd: 2.0,
+      pricePer1kUsd: 1.0,
       input: { videoUrls: ['https://www.youtube.com/watch?v=dQw4w9WgXcQ', 'https://www.youtube.com/watch?v=aircAruvnKk'], languages: ['en'], includeRagChunks: true, includeMarkdown: true, includeSegments: false },
     },
     {

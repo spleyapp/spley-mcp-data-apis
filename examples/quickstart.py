@@ -56,13 +56,15 @@ if __name__ == "__main__":
         {"company": jobs["companySlug"], "totalBoardJobs": jobs["totalBoardJobs"], "sampleTitle": jobs["jobs"][0]["title"]},
     )
 
-    store = call_local_mcp("get_shopify_catalog", {"domain": "brooklinen.com", "limit": 3, "detectApps": True})
+    geo = call_local_mcp("audit_agentic_readiness", {"domain": "stripe.com"})
     print(
-        "Local MCP -> get_shopify_catalog:",
+        "Local MCP -> audit_agentic_readiness:",
         {
-            "domain": store["domain"],
-            "count": store["count"],
-            "detectedApps": store.get("storeIntelligence", {}).get("detectedApps", []),
+            "domain": geo["domain"],
+            "score": geo["agenticReadinessScore"],
+            "grade": geo["grade"],
+            "allowedAiCrawlers": geo["allowedAiCrawlers"],
+            "llmsTxt": geo["manifests"]["llmsTxt"],
         },
     )
 

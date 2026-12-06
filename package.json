@@ -1,7 +1,7 @@
 {
   "name": "spley-mcp-data-apis",
-  "version": "1.3.0",
-  "description": "Zero-dependency 8-tool local MCP server, CLI, Agent SKILL.md & hosted Apify batch APIs for YouTube transcripts/RAG, creator emails, Shopify ($0.80/1K), App Store reviews ($0.10/1K), ATS jobs, SEC Form D, PQC TLS auditing, and DESIGN.md extraction.",
+  "version": "1.4.0",
+  "description": "Zero-dependency 9-tool local MCP server, CLI, Agent SKILL.md & hosted Apify batch APIs for YouTube transcripts ($1/1K), creator emails, Shopify ($0.80/1K), App Store reviews ($0.10/1K), ATS jobs, SEC Form D, PQC TLS, DESIGN.md & GEO/agentic readiness audits.",
   "type": "module",
   "bin": {
     "spley-mcp-data-apis": "./index.mjs"
@@ -12,6 +12,7 @@
     "manifest.json",
     "server.json",
     "SKILL.md",
+    "LICENSE",
     "README.md",
     "BENCHMARKS.md"
   ],

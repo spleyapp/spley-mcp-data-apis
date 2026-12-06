@@ -3,11 +3,11 @@
     "url": "https://stripe.com",
     "maxStylesheets": 6
   },
-  "latencyMs": 385,
+  "latencyMs": 595,
   "sampleOutput": {
     "domain": "stripe.com",
     "title": "Stripe | Financial Infrastructure to Grow Your Revenue",
-    "latencyMs": 384,
+    "latencyMs": 594,
     "stylesheetsScanned": 4,
     "themeColor": null,
     "tokenCount": 37,

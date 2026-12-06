@@ -3,10 +3,10 @@
     "domain": "anthropic.com",
     "includeDnssec": true
   },
-  "latencyMs": 84,
+  "latencyMs": 90,
   "sampleOutput": {
     "domain": "anthropic.com",
-    "latencyMs": 83,
+    "latencyMs": 86,
     "pqcReadinessScore": 85,
     "grade": "A",
     "tls": {

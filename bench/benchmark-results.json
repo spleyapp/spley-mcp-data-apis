@@ -1,22 +1,22 @@
 {
-  "timestampUtc": "2026-12-06T02:08:15.472Z",
+  "timestampUtc": "2026-12-06T02:25:31.020Z",
   "nodeVersion": "v24.21.0",
   "platform": "darwin-arm64",
   "local": {
     "protocolVersion": "2024-11-05",
-    "serverVersion": "1.3.0",
-    "initLatencyMs": 21,
-    "toolCount": 8,
+    "serverVersion": "1.4.0",
+    "initLatencyMs": 23,
+    "toolCount": 9,
     "totalPassed": 24,
-    "totalCases": 24,
+    "totalCases": 27,
     "summary": [
       {
         "tool": "get_youtube_transcript",
         "passed": 3,
         "total": 3,
         "passRatePct": 100,
-        "p50Ms": 147,
-        "p95Ms": 204,
+        "p50Ms": 202,
+        "p95Ms": 220,
         "avgPayloadBytes": 65005
       },
       {
@@ -24,26 +24,26 @@
         "passed": 3,
         "total": 3,
         "passRatePct": 100,
-        "p50Ms": 400,
-        "p95Ms": 538,
+        "p50Ms": 397,
+        "p95Ms": 603,
         "avgPayloadBytes": 1781
       },
       {
         "tool": "get_shopify_catalog",
-        "passed": 3,
+        "passed": 0,
         "total": 3,
-        "passRatePct": 100,
-        "p50Ms": 706,
-        "p95Ms": 865,
-        "avgPayloadBytes": 4131
+        "passRatePct": 0,
+        "p50Ms": null,
+        "p95Ms": null,
+        "avgPayloadBytes": 0
       },
       {
         "tool": "get_app_store_reviews",
         "passed": 3,
         "total": 3,
         "passRatePct": 100,
-        "p50Ms": 198,
-        "p95Ms": 251,
+        "p50Ms": 40,
+        "p95Ms": 73,
         "avgPayloadBytes": 7152
       },
       {
@@ -51,8 +51,8 @@
         "passed": 3,
         "total": 3,
         "passRatePct": 100,
-        "p50Ms": 158,
-        "p95Ms": 388,
+        "p50Ms": 166,
+        "p95Ms": 399,
         "avgPayloadBytes": 3097
       },
       {
@@ -60,8 +60,8 @@
         "passed": 3,
         "total": 3,
         "passRatePct": 100,
-        "p50Ms": 259,
-        "p95Ms": 323,
+        "p50Ms": 525,
+        "p95Ms": 575,
         "avgPayloadBytes": 1825
       },
       {
@@ -69,8 +69,8 @@
         "passed": 3,
         "total": 3,
         "passRatePct": 100,
-        "p50Ms": 84,
-        "p95Ms": 92,
+        "p50Ms": 90,
+        "p95Ms": 169,
         "avgPayloadBytes": 825
       },
       {
@@ -78,9 +78,18 @@
         "passed": 3,
         "total": 3,
         "passRatePct": 100,
-        "p50Ms": 273,
-        "p95Ms": 385,
+        "p50Ms": 385,
+        "p95Ms": 595,
         "avgPayloadBytes": 5291
+      },
+      {
+        "tool": "audit_agentic_readiness",
+        "passed": 3,
+        "total": 3,
+        "passRatePct": 100,
+        "p50Ms": 466,
+        "p95Ms": 1191,
+        "avgPayloadBytes": 681
       }
     ],
     "runs": [
@@ -88,7 +97,7 @@
         "tool": "get_youtube_transcript",
         "label": "Rick Astley (music/captions)",
         "ok": true,
-        "latencyMs": 204,
+        "latencyMs": 220,
         "payloadBytes": 6812,
         "count": 61,
         "error": null
@@ -97,7 +106,7 @@
         "tool": "get_youtube_transcript",
         "label": "3Blue1Brown Neural Networks (technical lecture)",
         "ok": true,
-        "latencyMs": 138,
+        "latencyMs": 202,
         "payloadBytes": 43641,
         "count": 286,
         "error": null
@@ -106,7 +115,7 @@
         "tool": "get_youtube_transcript",
         "label": "Andrej Karpathy Intro to LLMs (1h talk)",
         "ok": true,
-        "latencyMs": 147,
+        "latencyMs": 174,
         "payloadBytes": 144562,
         "count": 1704,
         "error": null
@@ -115,7 +124,7 @@
         "tool": "get_youtube_channel_profile",
         "label": "@3blue1brown",
         "ok": true,
-        "latencyMs": 400,
+        "latencyMs": 397,
         "payloadBytes": 1913,
         "count": 5,
         "error": null
@@ -124,7 +133,7 @@
         "tool": "get_youtube_channel_profile",
         "label": "@mkbhd",
         "ok": true,
-        "latencyMs": 538,
+        "latencyMs": 603,
         "payloadBytes": 1551,
         "count": 5,
         "error": null
@@ -133,7 +142,7 @@
         "tool": "get_youtube_channel_profile",
         "label": "@Fireship",
         "ok": true,
-        "latencyMs": 278,
+        "latencyMs": 352,
         "payloadBytes": 1878,
         "count": 5,
         "error": null
@@ -141,35 +150,35 @@
       {
         "tool": "get_shopify_catalog",
         "label": "allbirds.com",
-        "ok": true,
-        "latencyMs": 461,
-        "payloadBytes": 4075,
-        "count": 10,
-        "error": null
+        "ok": false,
+        "latencyMs": 292,
+        "payloadBytes": 145,
+        "count": 0,
+        "error": "Error: HTTP 429 rate-limited by allbirds.com — wait briefly or use hosted multi-IP batch API: https://apify.com/spleylabs/shopify-catalog-intel"
       },
       {
         "tool": "get_shopify_catalog",
         "label": "brooklinen.com",
-        "ok": true,
-        "latencyMs": 865,
-        "payloadBytes": 4164,
-        "count": 10,
-        "error": null
+        "ok": false,
+        "latencyMs": 84,
+        "payloadBytes": 147,
+        "count": 0,
+        "error": "Error: HTTP 429 rate-limited by brooklinen.com — wait briefly or use hosted multi-IP batch API: https://apify.com/spleylabs/shopify-catalog-intel"
       },
       {
         "tool": "get_shopify_catalog",
         "label": "taylorstitch.com",
-        "ok": true,
-        "latencyMs": 706,
-        "payloadBytes": 4155,
-        "count": 10,
-        "error": null
+        "ok": false,
+        "latencyMs": 92,
+        "payloadBytes": 149,
+        "count": 0,
+        "error": "Error: HTTP 429 rate-limited by taylorstitch.com — wait briefly or use hosted multi-IP batch API: https://apify.com/spleylabs/shopify-catalog-intel"
       },
       {
         "tool": "get_app_store_reviews",
         "label": "ChatGPT (ID 6448311069, US)",
         "ok": true,
-        "latencyMs": 57,
+        "latencyMs": 73,
         "payloadBytes": 4975,
         "count": 15,
         "error": null
@@ -178,7 +187,7 @@
         "tool": "get_app_store_reviews",
         "label": "Notion (auto-resolved appQuery, US)",
         "ok": true,
-        "latencyMs": 198,
+        "latencyMs": 40,
         "payloadBytes": 10756,
         "count": 15,
         "error": null
@@ -187,7 +196,7 @@
         "tool": "get_app_store_reviews",
         "label": "Duolingo (ID 570060128, GB)",
         "ok": true,
-        "latencyMs": 251,
+        "latencyMs": 17,
         "payloadBytes": 5726,
         "count": 15,
         "error": null
@@ -196,7 +205,7 @@
         "tool": "get_remote_tech_jobs",
         "label": "Greenhouse: anthropic (keyword=engineer)",
         "ok": true,
-        "latencyMs": 388,
+        "latencyMs": 399,
         "payloadBytes": 2950,
         "count": 10,
         "error": null
@@ -205,7 +214,7 @@
         "tool": "get_remote_tech_jobs",
         "label": "Greenhouse: cloudflare (keyword=security)",
         "ok": true,
-        "latencyMs": 158,
+        "latencyMs": 166,
         "payloadBytes": 2745,
         "count": 10,
         "error": null
@@ -214,7 +223,7 @@
         "tool": "get_remote_tech_jobs",
         "label": "Ashby: linear (all open roles)",
         "ok": true,
-        "latencyMs": 57,
+        "latencyMs": 63,
         "payloadBytes": 3597,
         "count": 10,
         "error": null
@@ -223,7 +232,7 @@
         "tool": "get_sec_form_d_filings",
         "label": "Last 7d all Form D",
         "ok": true,
-        "latencyMs": 65,
+        "latencyMs": 575,
         "payloadBytes": 3262,
         "count": 10,
         "error": null
@@ -232,7 +241,7 @@
         "tool": "get_sec_form_d_filings",
         "label": "Last 14d keyword=AI",
         "ok": true,
-        "latencyMs": 323,
+        "latencyMs": 525,
         "payloadBytes": 1724,
         "count": 5,
         "error": null
@@ -241,7 +250,7 @@
         "tool": "get_sec_form_d_filings",
         "label": "Last 30d keyword=Robotics",
         "ok": true,
-        "latencyMs": 259,
+        "latencyMs": 374,
         "payloadBytes": 489,
         "count": 1,
         "error": null
@@ -250,7 +259,7 @@
         "tool": "audit_pqc_readiness",
         "label": "anthropic.com (X25519MLKEM768 + P-256)",
         "ok": true,
-        "latencyMs": 84,
+        "latencyMs": 90,
         "payloadBytes": 743,
         "count": 85,
         "error": null
@@ -259,7 +268,7 @@
         "tool": "audit_pqc_readiness",
         "label": "cloudflare.com (ML-KEM + DNSSEC Alg 13)",
         "ok": true,
-        "latencyMs": 29,
+        "latencyMs": 57,
         "payloadBytes": 887,
         "count": 75,
         "error": null
@@ -268,8 +277,8 @@
         "tool": "audit_pqc_readiness",
         "label": "stripe.com (classical X25519 check)",
         "ok": true,
-        "latencyMs": 92,
-        "payloadBytes": 844,
+        "latencyMs": 169,
+        "payloadBytes": 845,
         "count": 35,
         "error": null
       },
@@ -277,7 +286,7 @@
         "tool": "extract_design_md",
         "label": "stripe.com (CSS tokens -> DESIGN.md)",
         "ok": true,
-        "latencyMs": 385,
+        "latencyMs": 595,
         "payloadBytes": 5389,
         "count": 37,
         "error": null
@@ -286,7 +295,7 @@
         "tool": "extract_design_md",
         "label": "vercel.com (CSS tokens -> DESIGN.md)",
         "ok": true,
-        "latencyMs": 272,
+        "latencyMs": 385,
         "payloadBytes": 5211,
         "count": 40,
         "error": null
@@ -295,9 +304,36 @@
         "tool": "extract_design_md",
         "label": "resend.com (CSS tokens -> DESIGN.md)",
         "ok": true,
-        "latencyMs": 273,
+        "latencyMs": 289,
         "payloadBytes": 5273,
         "count": 40,
+        "error": null
+      },
+      {
+        "tool": "audit_agentic_readiness",
+        "label": "stripe.com (AI crawlers + llms.txt + JSON-LD)",
+        "ok": true,
+        "latencyMs": 466,
+        "payloadBytes": 694,
+        "count": 80,
+        "error": null
+      },
+      {
+        "tool": "audit_agentic_readiness",
+        "label": "anthropic.com (llms.txt + crawler policy)",
+        "ok": true,
+        "latencyMs": 1191,
+        "payloadBytes": 680,
+        "count": 55,
+        "error": null
+      },
+      {
+        "tool": "audit_agentic_readiness",
+        "label": "allbirds.com (Shopify UCP + JSON-LD)",
+        "ok": true,
+        "latencyMs": 186,
+        "payloadBytes": 668,
+        "count": 55,
         "error": null
       }
     ],
@@ -308,7 +344,7 @@
           "includeRagChunks": true,
           "chunkSizeWords": 150
         },
-        "latencyMs": 204,
+        "latencyMs": 220,
         "sampleOutput": {
           "videoId": "dQw4w9WgXcQ",
           "url": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
@@ -316,7 +352,7 @@
           "channel": "Rick Astley",
           "channelId": "UCuAXFkgsw1L7xaCfnd5JJOw",
           "durationSec": 213,
-          "views": 1844152175,
+          "views": 1844155820,
           "language": "en",
           "isAutoGenerated": false,
           "availableLanguages": [
@@ -356,7 +392,7 @@
           "channel": "@3blue1brown",
           "maxVideos": 5
         },
-        "latencyMs": 400,
+        "latencyMs": 397,
         "sampleOutput": {
           "channelId": "UCYO_jab_esuFRV4b17AJtAw",
           "title": "3Blue1Brown",
@@ -383,61 +419,13 @@
           "hostedBatchApi": "https://apify.com/spleylabs/youtube-channel-email-scraper"
         }
       },
-      "get_shopify_catalog": {
-        "input": {
-          "domain": "allbirds.com",
-          "limit": 10,
-          "detectApps": true
-        },
-        "latencyMs": 461,
-        "sampleOutput": {
-          "domain": "allbirds.com",
-          "count": 10,
-          "inStockCount": 9,
-          "discountedCount": 3,
-          "products": [
-            {
-              "id": 7248903897168,
-              "title": "Men's Varsity Jersey - Light Grey/Verdant Green (Blizzard Sole)",
-              "vendor": "Allbirds",
-              "productType": "Shoes",
-              "price": 130,
-              "compareAtPrice": null,
-              "discountPct": 0,
-              "variantCount": 13,
-              "available": true,
-              "url": "https://allbirds.com/products/mens-varsity-jersey-light-grey-verdant-green"
-            },
-            {
-              "id": 4870549274704,
-              "title": "Men's Tree Runner - Navy Night (White Sole)",
-              "vendor": "Allbirds",
-              "productType": "Shoes",
-              "price": 100,
-              "compareAtPrice": null,
-              "discountPct": 0,
-              "variantCount": 7,
-              "available": false,
-              "url": "https://allbirds.com/products/mens-tree-runners-navy-night"
-            }
-          ],
-          "hostedBatchApi": "https://apify.com/spleylabs/shopify-catalog-intel",
-          "storeIntelligence": {
-            "detectedApps": [
-              "Yotpo",
-              "Shop Pay"
-            ],
-            "hasLlmsTxt": true
-          }
-        }
-      },
       "get_app_store_reviews": {
         "input": {
           "appId": "6448311069",
           "country": "us",
           "limit": 15
         },
-        "latencyMs": 57,
+        "latencyMs": 73,
         "sampleOutput": {
           "appId": "6448311069",
           "country": "us",
@@ -486,7 +474,7 @@
           "keyword": "engineer",
           "limit": 10
         },
-        "latencyMs": 388,
+        "latencyMs": 399,
         "sampleOutput": {
           "ats": "greenhouse",
           "companySlug": "anthropic",
@@ -518,7 +506,7 @@
           "lookbackDays": 7,
           "limit": 10
         },
-        "latencyMs": 65,
+        "latencyMs": 575,
         "sampleOutput": {
           "lookbackDays": 7,
           "keyword": null,
@@ -550,10 +538,10 @@
           "domain": "anthropic.com",
           "includeDnssec": true
         },
-        "latencyMs": 84,
+        "latencyMs": 90,
         "sampleOutput": {
           "domain": "anthropic.com",
-          "latencyMs": 83,
+          "latencyMs": 86,
           "pqcReadinessScore": 85,
           "grade": "A",
           "tls": {
@@ -585,11 +573,11 @@
           "url": "https://stripe.com",
           "maxStylesheets": 6
         },
-        "latencyMs": 385,
+        "latencyMs": 595,
         "sampleOutput": {
           "domain": "stripe.com",
           "title": "Stripe | Financial Infrastructure to Grow Your Revenue",
-          "latencyMs": 384,
+          "latencyMs": 594,
           "stylesheetsScanned": 4,
           "themeColor": null,
           "tokenCount": 37,
@@ -652,6 +640,41 @@
           "designMd": "# DESIGN.md — Stripe | Financial Infrastructure to Grow Your Revenue\n\n> Extracted live from `https://stripe.com` via Spley Labs zero-dependency design-token analyzer.\n\n## 1. Color Palette\n- `#fff` (37x)\n- `#000` (21x)\n- `rgba(50,50,93,.25)` (13x)\n- `rgba(0,0,0,.1)` (12x)\n- `#533afd` (11x)\n- `#f8fafd` (11x)\n- `#635bff` (9x)\n- `#ff6118` (8x)\n- `#ffd601` (8x)\n- `#ee30fb` (8x)\n- `#96f` (8x)\n- `hsla(0,0%,100%,0)` (8x)\n\n## 2. Typography\n- `sohne-var` (2x)\n- `sourcecodepro` (1x)\n- `\"sohne-var\",\"sf pro \n... [truncated for sample]",
           "hostedBatchApi": "https://apify.com/spleylabs"
         }
+      },
+      "audit_agentic_readiness": {
+        "input": {
+          "domain": "stripe.com"
+        },
+        "latencyMs": 466,
+        "sampleOutput": {
+          "domain": "stripe.com",
+          "latencyMs": 465,
+          "agenticReadinessScore": 80,
+          "grade": "A",
+          "aiCrawlerPolicy": {
+            "GPTBot": "allowed_default",
+            "OAI-SearchBot": "allowed_default",
+            "ClaudeBot": "allowed_default",
+            "PerplexityBot": "allowed_default",
+            "Google-Extended": "allowed_default",
+            "Applebot-Extended": "allowed_default"
+          },
+          "allowedAiCrawlers": "6/6",
+          "manifests": {
+            "robotsTxt": true,
+            "llmsTxt": true,
+            "llmsTxtBytes": 69815,
+            "x402": false,
+            "agentCardA2A": false,
+            "ucpCommerce": false,
+            "erc8004Registration": false
+          },
+          "jsonLdTypes": [
+            "WebSite",
+            "Organization"
+          ],
+          "hostedBatchApi": "https://apify.com/spleylabs"
+        }
       }
     }
   },
@@ -660,7 +683,7 @@
       "category": "YouTube Transcripts",
       "query": "youtube transcript",
       "spleySlug": "youtube-transcript-scraper",
-      "spleyPricePer1k": 2,
+      "spleyPricePer1k": 1,
       "incumbents": [
         {
           "actor": "pintostudio/youtube-transcript-scraper",
@@ -985,12 +1008,12 @@
     {
       "actor": "spleylabs/app-store-review-intel",
       "publicNow": true,
-      "runId": "OTe6LWBmuLCkhLCWN",
+      "runId": "6KjoI2Pd3B4orIDrR",
       "status": "SUCCEEDED",
-      "wallMs": 5151,
-      "computeDurationMs": 4626,
+      "wallMs": 3207,
+      "computeDurationMs": 2828,
       "itemsReturned": 50,
-      "usageTotalUsd": 0.00011700690108537675,
+      "usageTotalUsd": 0.00009040076653824912,
       "publishedPricePer1kUsd": 0.1,
       "sampleItem": {
         "reviewId": "ios:14872076611",
@@ -1016,12 +1039,12 @@
     {
       "actor": "spleylabs/shopify-catalog-intel",
       "publicNow": true,
-      "runId": "caYOLDzMndRSUFOuA",
+      "runId": "orAMq02UuEryl4iVR",
       "status": "SUCCEEDED",
-      "wallMs": 3987,
-      "computeDurationMs": 3553,
+      "wallMs": 2827,
+      "computeDurationMs": 2471,
       "itemsReturned": 25,
-      "usageTotalUsd": 0.00010133131183518302,
+      "usageTotalUsd": 0.00009112676903274326,
       "publishedPricePer1kUsd": 0.8,
       "sampleItem": {
         "storeDomain": "brooklinen.com",
@@ -1048,18 +1071,18 @@
         "imageUrl": "https://cdn.shopify.com/s/files/1/0951/7126/files/BKL_24-04_Bedding_Ecomm_White_HCB_2x_WOgrey_8970d3d0-9c9b-428a-ae43-0db2df68cd62.jpg?v=1762285677",
         "productUrl": "https://brooklinen.com/products/mine-and-yours-super-plush-shorty-robe-bundle-checkout",
         "publishedAt": "2026-12-04T15:10:12-05:00",
-        "updatedAt": "2026-12-05T21:08:32-05:00"
+        "updatedAt": "2026-12-05T21:25:48-05:00"
       }
     },
     {
       "actor": "spleylabs/remote-tech-jobs-api",
       "publicNow": true,
-      "runId": "4ju7zet8fhZGYtkcp",
+      "runId": "YsDtbNU2UWvyLe6e0",
       "status": "SUCCEEDED",
-      "wallMs": 3996,
-      "computeDurationMs": 3540,
+      "wallMs": 2477,
+      "computeDurationMs": 2117,
       "itemsReturned": 25,
-      "usageTotalUsd": 0.00015167640884717305,
+      "usageTotalUsd": 0.00011171947762701248,
       "publishedPricePer1kUsd": 2,
       "sampleItem": {
         "id": "gh:stripe:8414532",
@@ -1086,13 +1109,13 @@
     {
       "actor": "spleylabs/youtube-transcript-scraper",
       "publicNow": false,
-      "runId": "89eleDeUgwxYHXK23",
+      "runId": "XnUgllA3QWv5Xi0oP",
       "status": "SUCCEEDED",
-      "wallMs": 43659,
-      "computeDurationMs": 42417,
+      "wallMs": 2421,
+      "computeDurationMs": 2055,
       "itemsReturned": 2,
-      "usageTotalUsd": 0.0008357497482349476,
-      "publishedPricePer1kUsd": 2,
+      "usageTotalUsd": 0.00007961026618878047,
+      "publishedPricePer1kUsd": 1,
       "sampleItem": {
         "videoId": "dQw4w9WgXcQ",
         "url": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
@@ -1100,7 +1123,7 @@
         "channelName": "Rick Astley",
         "channelId": "UCuAXFkgsw1L7xaCfnd5JJOw",
         "durationSeconds": 213,
-        "viewCount": 1844152175,
+        "viewCount": 1844155820,
         "publishDate": null,
         "category": null,
         "keywords": [
@@ -1139,7 +1162,6 @@
         "isAutoGenerated": false,
         "availableLanguages": [
           "en",
-          "en",
           "de-DE",
           "ja",
           "pt-BR",
@@ -1167,19 +1189,19 @@
             "text": "♪ Never gonna run around and desert you ♪ ♪ Never gonna make you cry ♪ ♪ Never gonna say goodbye ♪ ♪ Never gonna tell a lie and hurt you ♪ ♪ (Ooh, give you up) ♪ ♪ (Ooh, give you up) ♪ ♪ Never gonna give, never gonna give ♪ ♪ (Give you up) ♪ ♪ Never gonna give, never gonna give ♪ ♪ (Give you up) ♪ ♪ We've known each other for so long ♪ ♪ Your heart's been aching but you're too shy to say it ♪ ♪ Inside we both know what's been going ♪ ♪ We know the game and we're gonna play it ♪ ♪ I just wanna tell you how I'm feeling ♪ ♪ Gotta make you understand ♪ ♪ Never gonna give you up ♪ ♪ Never gonna let you down ♪ ♪ Never gonna run around and desert you ♪ ♪ Never gonna make you cry ♪ ♪ Never gonna say goodbye ♪ ♪ Never gonna tell a lie and hurt you ♪ ♪ Never gonna give you up ♪ ♪ Never gonna let you down ♪ ♪ Never gonna run around and desert you ♪ ♪ Never gonna make you cry ♪ ♪ Never gonna say goodbye ♪ ♪ Never gonna tell a lie and hurt you ♪ ♪ Never gonna give you up ♪ ♪ Never gonna let you down ♪ ♪ Never gonna run around and desert you ♪ ♪ Never gonna make you cry ♪"
           }
         ],
-        "extractedVia": "innertube-ios-residential",
-        "scrapedAt": "2026-12-06T02:09:01.291Z"
+        "extractedVia": "innertube-ios-direct",
+        "scrapedAt": "2026-12-06T02:25:54.146Z"
       }
     },
     {
       "actor": "spleylabs/youtube-channel-email-scraper",
       "publicNow": false,
-      "runId": "wuIMAdy0p8PAXLS5Y",
+      "runId": "aMhJNFWlKO6tXyPnW",
       "status": "SUCCEEDED",
-      "wallMs": 3856,
-      "computeDurationMs": 3425,
+      "wallMs": 3191,
+      "computeDurationMs": 2709,
       "itemsReturned": 2,
-      "usageTotalUsd": 0.00010229497518804339,
+      "usageTotalUsd": 0.00009061007511615753,
       "publishedPricePer1kUsd": 2,
       "sampleItem": {
         "input": "https://www.youtube.com/@3blue1brown",
@@ -1222,20 +1244,20 @@
             "url": "https://www.youtube.com/watch?v=jDa0PE8k-5o",
             "title": "The three fruits puzzle",
             "publishedAt": "2026-11-30T21:30:49+00:00",
-            "views": 255413,
-            "likes": 7057
+            "views": 255449,
+            "likes": 7060
           },
           {
             "videoId": "zqzk43bSdDI",
             "url": "https://www.youtube.com/watch?v=zqzk43bSdDI",
             "title": "We've been asking: “What if AI solved the Riemann Hypothesis?”",
             "publishedAt": "2026-11-22T02:02:12+00:00",
-            "views": 3896809,
-            "likes": 50728
+            "views": 3897002,
+            "likes": 50731
           }
         ],
         "extractedVia": "direct-http",
-        "scrapedAt": "2026-12-06T02:09:25.407Z"
+        "scrapedAt": "2026-12-06T02:25:57.268Z"
       }
     }
   ]

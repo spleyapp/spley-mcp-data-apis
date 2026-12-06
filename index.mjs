@@ -2,13 +2,16 @@
 /**
  * Spley Labs — Zero-Dependency Local MCP Server & CLI (JSON-RPC 2.0 over stdio)
  *
- * 6 zero-proxy, zero-API-key, zero-npm-dependency data tools:
+ * 9 zero-proxy, zero-API-key, zero-npm-dependency data & audit tools:
  *   1. get_youtube_transcript      — Full transcript, timestamped Markdown & RAG chunks with deep links
  *   2. get_youtube_channel_profile — Channel stats, public emails, social links & latest 15 RSS videos
  *   3. get_shopify_catalog         — Live Shopify products, variants, discounts, stock, installed apps & llms.txt
  *   4. get_app_store_reviews       — iOS App Store reviews with deterministic bug/billing/churn/feature tagging
  *   5. get_remote_tech_jobs        — Live direct ATS jobs from Greenhouse & Ashby boards (zero ghost jobs)
  *   6. get_sec_form_d_filings      — Recent U.S. SEC EDGAR Form D & D/A startup fundraising filings
+ *   7. audit_pqc_readiness         — Live TLS Post-Quantum KEX (X25519MLKEM768), leaf P-256 & DoH DNSSEC Alg 13
+ *   8. extract_design_md           — Live CSS color, typography, radius & semantic CSS vars -> drop-in DESIGN.md
+ *   9. audit_agentic_readiness     — Live GEO/AEO AI crawler matrix (robots.txt), llms.txt, x402/A2A/UCP & JSON-LD
  *
  * Run via MCP (stdio):
  *   npx -y github:spleyapp/spley-mcp-data-apis
@@ -20,10 +23,11 @@
  * Hosted batch scale (100–10,000+ records, multi-country, Play Store, residential fallback):
  *   https://apify.com/spleylabs
  */
+import dns from 'node:dns/promises';
 import readline from 'node:readline';
 import tls from 'node:tls';
 
-const SERVER_INFO = { name: 'spley-mcp-data-apis', version: '1.3.0' };
+const SERVER_INFO = { name: 'spley-mcp-data-apis', version: '1.4.0' };
 const SUPPORTED_PROTOCOLS = new Set(['2025-03-26', '2024-11-05']);
 const DEFAULT_PROTOCOL = '2024-11-05';
 const BROWSER_UA = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36';
@@ -32,10 +36,47 @@ const YT_CONSENT_COOKIE = 'CONSENT=YES+cb.20240101-01-p0.en+FX+999';
 
 const BLOCKED_COUNTRY_RE = /^(ru|by)$/i;
 const BLOCKED_LOCALE_RE = /^(ru|by|be)(?:$|[-_])|[-_](ru|by)$/i;
-const BLOCKED_TLD_RE = /\.(ru|by|su|xn--p1ai)$/i;
-const SSRF_HOST_RE = /(?:^|\.)(?:localhost|local|internal|lan|home|arpa|nip\.io|xip\.io|sslip\.io)$/i;
+const BLOCKED_TLD_RE = /\.(ru|by|su|xn--p1ai|xn--90ais)$/i;
+const SSRF_HOST_RE = /(?:^|\.)(?:localhost|local|internal|lan|home|arpa|nip\.io|xip\.io|sslip\.io|localtest\.me)$/i;
 const IPV4_RE = /^(?:\d{1,3}\.){3}\d{1,3}$/;
 const IP_EMBEDDED_RE = /(?:^|[^0-9])(?:127|10|169\.254|192\.168|172\.(?:1[6-9]|2\d|3[01])|0)(?:\.\d{1,3}){2,3}/;
+
+function isPrivateOrReservedIp(rawIp) {
+  const ip = String(rawIp || '').trim().toLowerCase().replace(/^::ffff:/, '');
+  if (!ip) return true;
+  if (IPV4_RE.test(ip)) {
+    const [a, b] = ip.split('.').map(Number);
+    if (a === 0 || a === 10 || a === 127 || a >= 224) return true;
+    if (a === 169 && b === 254) return true;
+    if (a === 172 && b >= 16 && b <= 31) return true;
+    if (a === 192 && b === 168) return true;
+    if (a === 100 && b >= 64 && b <= 127) return true;
+    return false;
+  }
+  if (ip === '::' || ip === '::1') return true;
+  if (/^(?:fc|fd|fe[89ab]|ff)/i.test(ip)) return true;
+  return false;
+}
+
+async function assertSafeResolvedHost(rawHost) {
+  assertSafePublicHost(rawHost);
+  const host = String(rawHost || '').trim().toLowerCase().replace(/^\[|\]$/g, '');
+  let records;
+  try {
+    records = await dns.lookup(host, { all: true });
+  } catch {
+    throw new Error(`DNS lookup failed for host: ${host}`);
+  }
+  if (!Array.isArray(records) || !records.length) {
+    throw new Error(`No DNS records resolved for host: ${host}`);
+  }
+  for (const r of records) {
+    if (isPrivateOrReservedIp(r.address)) {
+      throw new Error(`Blocked SSRF target (${host} resolves to non-public IP)`);
+    }
+  }
+  return host;
+}
 
 function assertCompliantCountry(value) {
   const s = String(value || '').trim().toLowerCase();
@@ -115,8 +156,14 @@ function decodeHtml(str) {
     .replace(/&quot;/g, '"')
     .replace(/&#39;/g, "'")
     .replace(/&apos;/g, "'")
-    .replace(/&#x([0-9a-fA-F]+);/g, (_, h) => String.fromCodePoint(parseInt(h, 16)))
-    .replace(/&#(\d+);/g, (_, d) => String.fromCodePoint(parseInt(d, 10)))
+    .replace(/&#x([0-9a-fA-F]+);/g, (_, h) => {
+      const cp = parseInt(h, 16);
+      return cp <= 0x10ffff ? String.fromCodePoint(cp) : '';
+    })
+    .replace(/&#(\d+);/g, (_, d) => {
+      const cp = parseInt(d, 10);
+      return cp <= 0x10ffff ? String.fromCodePoint(cp) : '';
+    })
     .replace(/\s+/g, ' ')
     .trim();
 }
@@ -367,22 +414,33 @@ async function getYoutubeChannelProfile({ channel, includeLatestVideos = true, m
 async function getShopifyCatalog({ domain, limit = 15, detectApps = true }) {
   const clean = String(domain || '').replace(/^https?:\/\//i, '').replace(/\/.*$/, '').trim().toLowerCase();
   if (!clean) throw new Error('Provide a Shopify store domain (e.g. allbirds.com)');
-  assertSafePublicHost(clean);
+  await assertSafeResolvedHost(clean);
   const max = Math.min(Math.max(Number(limit) || 15, 1), 50);
 
   const hosts = clean.startsWith('www.') ? [clean, clean.slice(4)] : [clean, `www.${clean}`];
   let r = null;
   let activeHost = clean;
   for (const host of hosts) {
-    const res = await fetchWithTimeout(`https://${host}/products.json?limit=${max}`, {
-      headers: { Accept: 'application/json' },
+    const res = await fetchSafeTextResponse(`https://${host}/products.json?limit=${max}`, {
+      timeoutMs: 12000,
+      maxBytes: 2 * 1024 * 1024,
+      maxHops: 3,
+      accept: 'application/json',
     });
     r = res;
     activeHost = host;
     if (res.ok) break;
+    if (res.status === 429) break;
   }
-  if (!r || !r.ok) throw new Error(`HTTP ${r?.status || 'ERR'} fetching products.json from ${clean}`);
-  const j = await r.json();
+  if (!r || !r.ok) {
+    if (r?.status === 429) {
+      throw new Error(
+        `HTTP 429 rate-limited by ${clean} — wait briefly or use hosted multi-IP batch API: https://apify.com/spleylabs/shopify-catalog-intel`
+      );
+    }
+    throw new Error(`HTTP ${r?.status || 'ERR'} fetching products.json from ${clean}`);
+  }
+  const j = JSON.parse(r.text);
   const products = (j.products || []).map(p => {
     const v0 = p.variants?.[0] || {};
     const price = v0.price ? Number(v0.price) : null;
@@ -415,10 +473,10 @@ async function getShopifyCatalog({ domain, limit = 15, detectApps = true }) {
   if (detectApps) {
     try {
       const [homeRes, llmsRes] = await Promise.all([
-        fetchWithTimeout(`https://${activeHost}/`, {}, 8000).catch(() => null),
-        fetchWithTimeout(`https://${activeHost}/llms.txt`, {}, 5000).catch(() => null),
+        fetchSafeTextResponse(`https://${activeHost}/`, { timeoutMs: 8000, maxBytes: 512 * 1024, maxHops: 3 }).catch(() => null),
+        fetchSafeTextResponse(`https://${activeHost}/llms.txt`, { timeoutMs: 5000, maxBytes: 64 * 1024, maxHops: 3 }).catch(() => null),
       ]);
-      const html = homeRes?.ok ? await homeRes.text() : '';
+      const html = homeRes?.ok ? homeRes.text : '';
       const appSignatures = [
         ['Klaviyo', /klaviyo/i],
         ['Yotpo', /yotpo/i],
@@ -432,7 +490,7 @@ async function getShopifyCatalog({ domain, limit = 15, detectApps = true }) {
         ['Google Analytics 4', /googletagmanager\.com\/gtag/i],
       ];
       const detectedApps = appSignatures.filter(([, re]) => re.test(html)).map(([name]) => name);
-      const llmsText = llmsRes?.ok ? await llmsRes.text() : '';
+      const llmsText = llmsRes?.ok ? llmsRes.text : '';
       const hasLlmsTxt = Boolean(llmsRes?.ok && !/<html/i.test(llmsText.slice(0, 200)) && llmsText.trim().length > 20);
       out.storeIntelligence = { detectedApps, hasLlmsTxt };
     } catch {
@@ -690,7 +748,7 @@ async function auditPqcReadiness({ domain, includeDnssec = true }) {
     .replace(/\/.*$/, '')
     .replace(/:\d+$/, '')
     .toLowerCase();
-  assertSafePublicHost(clean);
+  await assertSafeResolvedHost(clean);
   const t0 = Date.now();
   const [tlsInfo, dnssec] = await Promise.all([
     probeTlsSocket(clean),
@@ -745,21 +803,36 @@ function topTokenCounts(matches, limit = 12) {
     .map(([value, count]) => ({ value, count }));
 }
 
-async function fetchSafeBoundedText(url, timeoutMs = 10000, maxBytes = 512 * 1024) {
-  const res = await fetchWithTimeout(
-    url,
-    { headers: { Accept: 'text/html,text/css;q=0.9,*/*;q=0.5' }, redirect: 'manual' },
-    timeoutMs
-  );
-  if (res.status >= 300 && res.status < 400 && res.headers.get('location')) {
-    const next = new URL(res.headers.get('location'), url);
-    assertSafePublicHost(next.hostname);
-    const r2 = await fetchWithTimeout(next.toString(), { headers: { Accept: 'text/html,text/css;q=0.9,*/*;q=0.5' } }, timeoutMs);
-    if (!r2.ok) throw new Error(`HTTP ${r2.status} on ${next.hostname}`);
-    return (await r2.text()).slice(0, maxBytes);
+async function fetchSafeTextResponse(
+  url,
+  { timeoutMs = 10000, maxBytes = 512 * 1024, maxHops = 3, accept = 'text/html,text/css;q=0.9,*/*;q=0.5' } = {}
+) {
+  let current = url;
+  for (let hop = 0; hop <= maxHops; hop++) {
+    const parsed = new URL(current);
+    if (parsed.protocol !== 'https:' && parsed.protocol !== 'http:') {
+      throw new Error(`Blocked non-HTTP protocol: ${parsed.protocol}`);
+    }
+    await assertSafeResolvedHost(parsed.hostname);
+    const res = await fetchWithTimeout(current, { headers: { Accept: accept }, redirect: 'manual' }, timeoutMs);
+    if (res.status >= 300 && res.status < 400 && res.headers.get('location')) {
+      if (hop === maxHops) {
+        return { ok: false, status: res.status, text: '', contentType: res.headers.get('content-type') || '', finalUrl: current };
+      }
+      current = new URL(res.headers.get('location'), current).toString();
+      continue;
+    }
+    const contentType = res.headers.get('content-type') || '';
+    const text = res.ok ? (await res.text()).slice(0, maxBytes) : '';
+    return { ok: res.ok, status: res.status, text, contentType, finalUrl: current };
   }
-  if (!res.ok) throw new Error(`HTTP ${res.status} fetching ${url}`);
-  return (await res.text()).slice(0, maxBytes);
+  return { ok: false, status: 0, text: '', contentType: '', finalUrl: current };
+}
+
+async function fetchSafeBoundedText(url, timeoutMs = 10000, maxBytes = 512 * 1024) {
+  const res = await fetchSafeTextResponse(url, { timeoutMs, maxBytes, maxHops: 3 });
+  if (!res.ok) throw new Error(`HTTP ${res.status} fetching ${res.finalUrl}`);
+  return res.text;
 }
 
 async function extractDesignMd({ url, maxStylesheets = 8 }) {
@@ -775,7 +848,7 @@ async function extractDesignMd({ url, maxStylesheets = 8 }) {
   const themeColor = html.match(/<meta[^>]+name=["']theme-color["'][^>]+content=["']([^"']+)["']/i)?.[1] || null;
 
   const cssChunks = [];
-  for (const m of html.matchAll(/<style[^>]*>([\s\S]*?)<\/style>/gi)) cssChunks.push(m[1]);
+  for (const m of html.matchAll(/<style[^>]*>([\s\S]*?)(?:<\/style>|$)/gi)) cssChunks.push(m[1]);
 
   const sheetLinks = [];
   for (const m of html.matchAll(/<link\b[^>]*>/gi)) {
@@ -867,6 +940,158 @@ async function extractDesignMd({ url, maxStylesheets = 8 }) {
   };
 }
 
+const AI_CRAWLERS = [
+  'GPTBot',
+  'OAI-SearchBot',
+  'ClaudeBot',
+  'PerplexityBot',
+  'Google-Extended',
+  'Applebot-Extended',
+];
+
+function parseRobotsAiPolicy(robotsText) {
+  const groups = new Map();
+  let activeAgents = [];
+  for (const rawLine of String(robotsText || '').split(/\r?\n/)) {
+    const line = rawLine.replace(/#.*$/, '').trim();
+    if (!line) {
+      activeAgents = [];
+      continue;
+    }
+    const idx = line.indexOf(':');
+    if (idx === -1) continue;
+    const key = line.slice(0, idx).trim().toLowerCase();
+    const val = line.slice(idx + 1).trim();
+    if (key === 'user-agent') {
+      const ua = val.toLowerCase();
+      if (!groups.has(ua)) groups.set(ua, { allow: [], disallow: [] });
+      activeAgents.push(ua);
+    } else if ((key === 'allow' || key === 'disallow') && activeAgents.length) {
+      for (const ua of activeAgents) {
+        groups.get(ua)[key].push(val);
+      }
+    }
+  }
+  const wildcard = groups.get('*') || { allow: [], disallow: [] };
+  const wildcardBlocked = wildcard.disallow.includes('/') && !wildcard.allow.includes('/');
+  const policy = {};
+  for (const bot of AI_CRAWLERS) {
+    const g = groups.get(bot.toLowerCase());
+    if (g) {
+      const blocked = g.disallow.includes('/') && !g.allow.includes('/');
+      policy[bot] = blocked ? 'disallowed' : 'allowed_explicit';
+    } else {
+      policy[bot] = wildcardBlocked ? 'disallowed_wildcard' : 'allowed_default';
+    }
+  }
+  return policy;
+}
+
+function isRealTextManifest(res) {
+  if (!res.ok) return false;
+  const trimmed = res.text.trim();
+  if (trimmed.length < 15) return false;
+  if (/^\s*<(?:!doctype|html|head|body)/i.test(trimmed.slice(0, 200))) return false;
+  return true;
+}
+
+function isRealJsonManifest(res) {
+  if (!res.ok) return false;
+  try {
+    const parsed = JSON.parse(res.text);
+    return Boolean(parsed && typeof parsed === 'object');
+  } catch {
+    return false;
+  }
+}
+
+async function auditAgenticReadiness({ domain }) {
+  const cleanHost = String(domain || '')
+    .trim()
+    .replace(/^https?:\/\//i, '')
+    .replace(/\/.*$/, '')
+    .replace(/:\d+$/, '')
+    .toLowerCase();
+  const host = await assertSafeResolvedHost(cleanHost);
+  const t0 = Date.now();
+  const base = `https://${host}`;
+  const probe = url =>
+    fetchSafeTextResponse(url, {
+      timeoutMs: 8000,
+      maxBytes: 256 * 1024,
+      maxHops: 3,
+      accept: 'text/plain,application/json,text/html;q=0.8,*/*;q=0.5',
+    }).catch(() => ({ ok: false, status: 0, text: '', contentType: '' }));
+
+  const [homeRes, robotsRes, llmsRes, x402Res, agentCardRes, ucpRes, erc8004Res] = await Promise.all([
+    probe(`${base}/`),
+    probe(`${base}/robots.txt`),
+    probe(`${base}/llms.txt`),
+    probe(`${base}/.well-known/x402`),
+    probe(`${base}/.well-known/agent-card.json`),
+    probe(`${base}/.well-known/ucp`),
+    probe(`${base}/.well-known/agent-registration.json`),
+  ]);
+
+  const hasRobots = isRealTextManifest(robotsRes);
+  const robotsFallbackState =
+    robotsRes.status === 404 || robotsRes.status === 410 ? 'allowed_no_robots' : `unknown_http_${robotsRes.status || 0}`;
+  const aiCrawlerPolicy = hasRobots
+    ? parseRobotsAiPolicy(robotsRes.text)
+    : Object.fromEntries(AI_CRAWLERS.map(b => [b, robotsFallbackState]));
+  const allowedBots = Object.values(aiCrawlerPolicy).filter(v => v.startsWith('allowed')).length;
+  const hasLlmsTxt = isRealTextManifest(llmsRes);
+  const hasX402 = isRealJsonManifest(x402Res);
+  const hasAgentCard = isRealJsonManifest(agentCardRes);
+  const hasUcp = isRealJsonManifest(ucpRes);
+  const hasErc8004 = isRealJsonManifest(erc8004Res);
+
+  const jsonLdTypes = [];
+  if (homeRes.ok) {
+    for (const m of homeRes.text.matchAll(/<script[^>]+type=["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi)) {
+      try {
+        const parsed = JSON.parse(m[1].trim());
+        const list = Array.isArray(parsed) ? parsed : parsed['@graph'] ? parsed['@graph'] : [parsed];
+        for (const node of list) {
+          if (node?.['@type']) {
+            const types = Array.isArray(node['@type']) ? node['@type'] : [node['@type']];
+            jsonLdTypes.push(...types.map(String));
+          }
+        }
+      } catch {
+        // ignore malformed JSON-LD blocks
+      }
+    }
+  }
+  const uniqueJsonLd = [...new Set(jsonLdTypes)];
+
+  let score = 0;
+  score += Math.round((allowedBots / AI_CRAWLERS.length) * 35);
+  if (hasLlmsTxt) score += 25;
+  if (uniqueJsonLd.length > 0) score += 20;
+  if (hasAgentCard || hasX402 || hasUcp || hasErc8004) score += 20;
+
+  return {
+    domain: host,
+    latencyMs: Date.now() - t0,
+    agenticReadinessScore: score,
+    grade: score >= 80 ? 'A' : score >= 60 ? 'B' : score >= 40 ? 'C' : 'D',
+    aiCrawlerPolicy,
+    allowedAiCrawlers: `${allowedBots}/${AI_CRAWLERS.length}`,
+    manifests: {
+      robotsTxt: hasRobots,
+      llmsTxt: hasLlmsTxt,
+      llmsTxtBytes: hasLlmsTxt ? Buffer.byteLength(llmsRes.text, 'utf8') : 0,
+      x402: hasX402,
+      agentCardA2A: hasAgentCard,
+      ucpCommerce: hasUcp,
+      erc8004Registration: hasErc8004,
+    },
+    jsonLdTypes: uniqueJsonLd,
+    hostedBatchApi: 'https://apify.com/spleylabs',
+  };
+}
+
 const TOOL_HANDLERS = {
   get_youtube_transcript: getYoutubeTranscript,
   get_youtube_channel_profile: getYoutubeChannelProfile,
@@ -876,13 +1101,14 @@ const TOOL_HANDLERS = {
   get_sec_form_d_filings: getSecFormDFilings,
   audit_pqc_readiness: auditPqcReadiness,
   extract_design_md: extractDesignMd,
+  audit_agentic_readiness: auditAgenticReadiness,
 };
 
 const TOOLS = [
   {
     name: 'get_youtube_transcript',
     description:
-      'Extract full YouTube video transcript, metadata, optional [MM:SS] Markdown, and optional RAG-ready chunks with timestamp deep links (zero API key, zero proxy). For channel/playlist batch scale ($2/1K videos) use apify.com/spleylabs/youtube-transcript-scraper.',
+      'Extract full YouTube video transcript, metadata, optional [MM:SS] Markdown, and optional RAG-ready chunks with timestamp deep links (zero API key, zero proxy). For channel/playlist batch scale ($1/1K videos) use apify.com/spleylabs/youtube-transcript-scraper.',
     inputSchema: {
       type: 'object',
       properties: {
@@ -991,6 +1217,18 @@ const TOOLS = [
       required: ['url'],
     },
   },
+  {
+    name: 'audit_agentic_readiness',
+    description:
+      'Audit any public domain live for GEO/AEO & agentic commerce readiness: /robots.txt AI crawler policy matrix (GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot, Google-Extended, Applebot-Extended), /llms.txt, /.well-known/{x402,agent-card.json,ucp,agent-registration.json}, and JSON-LD schema types -> 0-100 score (zero API key, zero proxy).',
+    inputSchema: {
+      type: 'object',
+      properties: {
+        domain: { type: 'string', description: 'Public domain to audit (e.g. stripe.com, anthropic.com, allbirds.com)' },
+      },
+      required: ['domain'],
+    },
+  },
 ];
 
 async function runCliMode(argv) {
@@ -1005,7 +1243,7 @@ Usage:
   spley-mcp-data-apis                                      Start stdio MCP server (for Claude/Cursor/Windsurf)
   spley-mcp-data-apis --list-tools                         Print available tools as JSON
   spley-mcp-data-apis --tool <name> --args '<json>'        Invoke a single tool directly from CLI
-  spley-mcp-data-apis --smoke-test                         Run live verification across all 8 tools
+  spley-mcp-data-apis --smoke-test                         Run live verification across all 9 tools
 
 Hosted batch APIs (100-10,000+ records): https://apify.com/spleylabs`);
     return true;
@@ -1024,6 +1262,7 @@ Hosted batch APIs (100-10,000+ records): https://apify.com/spleylabs`);
       ['get_sec_form_d_filings', { lookbackDays: 7, limit: 5 }],
       ['audit_pqc_readiness', { domain: 'anthropic.com' }],
       ['extract_design_md', { url: 'https://stripe.com', maxStylesheets: 4 }],
+      ['audit_agentic_readiness', { domain: 'stripe.com' }],
     ];
     let passed = 0;
     for (const [name, args] of cases) {
@@ -1032,7 +1271,14 @@ Hosted batch APIs (100-10,000+ records): https://apify.com/spleylabs`);
         const res = await TOOL_HANDLERS[name](args);
         const ms = Date.now() - t0;
         const count =
-          res.segmentCount ?? res.latestVideosCount ?? res.count ?? res.returnedCount ?? res.tokenCount ?? res.pqcReadinessScore ?? 0;
+          res.segmentCount ??
+          res.latestVideosCount ??
+          res.count ??
+          res.returnedCount ??
+          res.tokenCount ??
+          res.pqcReadinessScore ??
+          res.agenticReadinessScore ??
+          0;
         if (count > 0) passed++;
         console.log(`${count > 0 ? 'PASS' : 'WARN'} ${name} (${ms}ms) -> metric=${count}`);
       } catch (err) {

@@ -1,0 +1,35 @@
+{
+  "input": {
+    "domain": "stripe.com"
+  },
+  "latencyMs": 466,
+  "sampleOutput": {
+    "domain": "stripe.com",
+    "latencyMs": 465,
+    "agenticReadinessScore": 80,
+    "grade": "A",
+    "aiCrawlerPolicy": {
+      "GPTBot": "allowed_default",
+      "OAI-SearchBot": "allowed_default",
+      "ClaudeBot": "allowed_default",
+      "PerplexityBot": "allowed_default",
+      "Google-Extended": "allowed_default",
+      "Applebot-Extended": "allowed_default"
+    },
+    "allowedAiCrawlers": "6/6",
+    "manifests": {
+      "robotsTxt": true,
+      "llmsTxt": true,
+      "llmsTxtBytes": 69815,
+      "x402": false,
+      "agentCardA2A": false,
+      "ucpCommerce": false,
+      "erc8004Registration": false
+    },
+    "jsonLdTypes": [
+      "WebSite",
+      "Organization"
+    ],
+    "hostedBatchApi": "https://apify.com/spleylabs"
+  }
+}
