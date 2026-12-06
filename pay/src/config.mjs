@@ -23,7 +23,6 @@ export const EVM_CHAINS = Object.freeze({
     rpcUrls: [
       "https://mainnet.base.org",
       "https://base-rpc.publicnode.com",
-      "https://1rpc.io/base",
     ],
   },
   arbitrum: {
@@ -47,7 +46,7 @@ export const EVM_CHAINS = Object.freeze({
     explorerTx: "https://polygonscan.com/tx/",
     rpcUrls: [
       "https://polygon-bor-rpc.publicnode.com",
-      "https://1rpc.io/matic",
+      "https://polygon.drpc.org",
     ],
   },
 });
@@ -64,56 +63,54 @@ export const SOLANA_MAINNET = Object.freeze({
 });
 
 export const SKU_CATALOG = Object.freeze({
-  "pqc-cbom-enterprise-mo": {
-    sku: "pqc-cbom-enterprise-mo",
-    title: "Enterprise 100-Domain PQC & P-256 Live CBOM Feed (Monthly)",
-    amountUsd: 199,
-    billing: "monthly",
-    deliverable:
-      "Weekly verified JSON+CSV Cryptographic Bill of Materials (TLS ML-KEM, leaf P-256 cert, DNSSEC Alg 13, OIDC/JWKS ES256) for 100 target domains.",
-  },
   "pqc-audit-pack-100": {
     sku: "pqc-audit-pack-100",
+    group: "PQC-Radar (Post-Quantum TLS & CBOM)",
     title: "100-Domain PQC Readiness & P-256 Exposure Scorecard (One-Time)",
     amountUsd: 99,
     billing: "one-time",
     deliverable:
-      "Full verified cryptographic audit pack (JSON + Markdown executive remediation report) for up to 100 domains.",
+      "Full verified cryptographic audit pack (JSON + JSONL + CSV + CycloneDX 1.6 CBOM + Markdown executive remediation report) for 100 enterprise domains.",
+  },
+  "pqc-cbom-enterprise-mo": {
+    sku: "pqc-cbom-enterprise-mo",
+    group: "PQC-Radar (Post-Quantum TLS & CBOM)",
+    title: "Enterprise 100-Domain PQC & P-256 Live CBOM Feed (Monthly)",
+    amountUsd: 199,
+    billing: "monthly",
+    deliverable:
+      "Weekly verified JSON+CSV+CycloneDX 1.6 Cryptographic Bill of Materials (TLS ML-KEM, leaf P-256 cert, DNSSEC Alg 13, OIDC/JWKS ES256) for 100 target domains.",
   },
   "pqc-custom-fleet-500": {
     sku: "pqc-custom-fleet-500",
+    group: "PQC-Radar (Post-Quantum TLS & CBOM)",
     title: "PQC-Radar — Custom 500-Domain Enterprise ML-KEM/P-256 & CycloneDX 1.6 CBOM Audit",
     amountUsd: 299,
     billing: "one-time",
     deliverable:
       "Custom live scan of up to 500 enterprise/vendor domains with CycloneDX 1.6 CBOM JSON, executive Markdown scorecard, and H1-2027 remediation matrix.",
   },
-  "sponsorgraph-pack-79": {
-    sku: "sponsorgraph-pack-79",
-    title: "SponsorGraph AI — Full 100+ Verified B2B Tech YouTube Creator & Brand Graph Pack",
-    amountUsd: 79,
+  "agentguard-pack-100": {
+    sku: "agentguard-pack-100",
+    group: "AgentGuard (MCP & x402 Supply-Chain Security)",
+    title: "AgentGuard — 100+ Live MCP Registry & PayAI x402 Supply-Chain Audit Pack (One-Time)",
+    amountUsd: 199,
     billing: "one-time",
     deliverable:
-      "Full verified JSON+CSV+JSONL pack of 100+ active Tech/AI/DevTools/Web3 YouTube creators with MX-verified business emails, sponsor portals, and reverse brand placement graph.",
+      "Full verified JSON+JSONL+CSV pre-flight security benchmark (106 live MCP & PayAI x402 endpoints with CLEAR/HOLD/ABORT verdicts, canonical USDC checks, and remediation report).",
   },
-  "sponsorgraph-feed-149": {
-    sku: "sponsorgraph-feed-149",
-    title: "SponsorGraph AI — Bi-Weekly Verified Sponsorship Intelligence Feed (Monthly)",
-    amountUsd: 149,
+  "agentguard-enterprise-mo": {
+    sku: "agentguard-enterprise-mo",
+    group: "AgentGuard (MCP & x402 Supply-Chain Security)",
+    title: "AgentGuard — Continuous MCP & x402 Supply-Chain Allowlist Monitor (Monthly)",
+    amountUsd: 299,
     billing: "monthly",
     deliverable:
-      "Bi-weekly refreshed creator contact database + newly detected B2B YouTube sponsorship placements with verbatim video disclosure evidence.",
-  },
-  "sponsorgraph-custom-249": {
-    sku: "sponsorgraph-custom-249",
-    title: "SponsorGraph AI — Custom Vertical Creator & Sponsor Graph Build",
-    amountUsd: 249,
-    billing: "one-time",
-    deliverable:
-      "Custom-targeted 100+ creator sponsorship intelligence dataset & verified outreach pack for your exact B2B vertical.",
+      "Weekly automated allowlist refresh across Official MCP Registry + x402 mainnet endpoints with Trojan-Source/exfil/canonical-USDC delta alerts.",
   },
   "agentic-geo-index-99": {
     sku: "agentic-geo-index-99",
+    group: "Agentic-GEO & DESIGN.md Readiness",
     title: "Agentic-GEO & DESIGN.md Readiness Index — 100+ Global Brands Pack (One-Time)",
     amountUsd: 99,
     billing: "one-time",
@@ -122,6 +119,7 @@ export const SKU_CATALOG = Object.freeze({
   },
   "agentic-geo-monitor-199": {
     sku: "agentic-geo-monitor-199",
+    group: "Agentic-GEO & DESIGN.md Readiness",
     title: "Agentic-GEO — Weekly Agency AI-Readiness & DESIGN.md Monitor (Monthly)",
     amountUsd: 199,
     billing: "monthly",
@@ -130,14 +128,43 @@ export const SKU_CATALOG = Object.freeze({
   },
   "agentic-geo-fleet-299": {
     sku: "agentic-geo-fleet-299",
+    group: "Agentic-GEO & DESIGN.md Readiness",
     title: "Agentic-GEO — Custom 500-Brand Agency Prospecting Pack (One-Time)",
     amountUsd: 299,
     billing: "one-time",
     deliverable:
       "Custom live scan of up to 500 prospect domains with readiness grades, AI-crawler gaps, and white-label remediation scorecards.",
   },
+  "sponsorgraph-pack-79": {
+    sku: "sponsorgraph-pack-79",
+    group: "SponsorGraph AI (B2B Creator & Brand Intel)",
+    title: "SponsorGraph AI — Full 100+ Verified B2B Tech YouTube Creator & Brand Graph Pack",
+    amountUsd: 79,
+    billing: "one-time",
+    deliverable:
+      "Full verified JSON+CSV+JSONL pack of 100+ active Tech/AI/DevTools/Web3 YouTube creators with MX-verified business emails, sponsor portals, and reverse brand placement graph.",
+  },
+  "sponsorgraph-feed-149": {
+    sku: "sponsorgraph-feed-149",
+    group: "SponsorGraph AI (B2B Creator & Brand Intel)",
+    title: "SponsorGraph AI — Bi-Weekly Verified Sponsorship Intelligence Feed (Monthly)",
+    amountUsd: 149,
+    billing: "monthly",
+    deliverable:
+      "Bi-weekly refreshed creator contact database + newly detected B2B YouTube sponsorship placements with verbatim video disclosure evidence.",
+  },
+  "sponsorgraph-custom-249": {
+    sku: "sponsorgraph-custom-249",
+    group: "SponsorGraph AI (B2B Creator & Brand Intel)",
+    title: "SponsorGraph AI — Custom Vertical Creator & Sponsor Graph Build",
+    amountUsd: 249,
+    billing: "one-time",
+    deliverable:
+      "Custom-targeted 100+ creator sponsorship intelligence dataset & verified outreach pack for your exact B2B vertical.",
+  },
   "youtube-creator-email-pack-500": {
     sku: "youtube-creator-email-pack-500",
+    group: "Custom & Enterprise Pipelines",
     title: "500 Verified Tech/AI YouTube Creator Emails & Rate Signals",
     amountUsd: 149,
     billing: "one-time",
@@ -146,6 +173,7 @@ export const SKU_CATALOG = Object.freeze({
   },
   "app-churn-intel-mo": {
     sku: "app-churn-intel-mo",
+    group: "Custom & Enterprise Pipelines",
     title: "SaaS/AI Competitor 1-2 Star App Review Churn Feed (Monthly)",
     amountUsd: 149,
     billing: "monthly",
@@ -154,6 +182,7 @@ export const SKU_CATALOG = Object.freeze({
   },
   "custom-data-pipeline": {
     sku: "custom-data-pipeline",
+    group: "Custom & Enterprise Pipelines",
     title: "Custom Zero-Proxy Data / MCP / n8n / x402 Pipeline",
     amountUsd: 500,
     billing: "one-time",

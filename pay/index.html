@@ -46,7 +46,7 @@
   <meta name="description" content="Zero-KYC, 0.00% platform fee direct-to-wallet USDC checkout (Base, Arbitrum, Polygon, Solana) with live client-side mainnet RPC verification for Spley Labs B2B datasets &amp; pipelines." />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="SpleyLabs Direct-USDC B2B Checkout (0% Fee · Base &amp; Solana)" />
-  <meta property="og:description" content="Zero-KYC, 0.00% fee self-custody USDC checkout with live mainnet RPC settlement verification across 12 B2B data &amp; security SKUs." />
+  <meta property="og:description" content="Zero-KYC, 0.00% fee self-custody USDC checkout with live mainnet RPC settlement verification across 14 B2B data &amp; security SKUs." />
   <meta property="og:url" content="https://spleyapp.github.io/spley-mcp-data-apis/pay/" />
   <meta property="og:image" content="https://spleyapp.github.io/spley-mcp-data-apis/og-card.png" />
   <meta name="twitter:card" content="summary_large_image" />
@@ -117,6 +117,7 @@
         <button id="genBtn" type="button">Generate Invoice &amp; Payment URIs</button>
         <span id="genStatus" class="muted"></span>
       </div>
+      <div id="skuDeliverable" class="code" style="margin-top:12px;"></div>
     </div>
 
     <div id="invoiceBox" class="card hidden">
@@ -195,16 +196,42 @@
     import { verifyEvmUsdcPayment, verifySolanaUsdcPayment } from "./src/verify.mjs";
 
     const skuEl = document.getElementById("sku");
+    const skuDelivEl = document.getElementById("skuDeliverable");
     const params = new URLSearchParams(location.search);
+    const groups = new Map();
     for (const item of Object.values(SKU_CATALOG)) {
-      const opt = document.createElement("option");
-      opt.value = item.sku;
-      opt.textContent = `$${item.amountUsd} USDC (${item.billing}) — ${item.title}`;
-      skuEl.appendChild(opt);
+      const g = item.group || "B2B Intelligence Packs";
+      if (!groups.has(g)) groups.set(g, []);
+      groups.get(g).push(item);
+    }
+    for (const [groupName, items] of groups.entries()) {
+      const og = document.createElement("optgroup");
+      og.label = groupName;
+      for (const item of items) {
+        const opt = document.createElement("option");
+        opt.value = item.sku;
+        opt.textContent = `$${item.amountUsd} USDC (${item.billing}) — ${item.title}`;
+        og.appendChild(opt);
+      }
+      skuEl.appendChild(og);
     }
     if (params.get("sku") && SKU_CATALOG[params.get("sku")]) {
       skuEl.value = params.get("sku");
     }
+    const chainParam = (params.get("chain") || "").toLowerCase();
+    if (["base", "arbitrum", "polygon"].includes(chainParam)) {
+      document.getElementById("evmChain").value = chainParam;
+      document.getElementById("vChain").value = chainParam;
+    } else if (chainParam === "solana") {
+      document.getElementById("vChain").value = "solana";
+    }
+    function renderSkuDeliverable() {
+      const item = SKU_CATALOG[skuEl.value];
+      if (!item) return;
+      skuDelivEl.textContent = `INCLUDED DELIVERABLE (${item.sku} · $${item.amountUsd} USDC ${item.billing}): ${item.deliverable}`;
+    }
+    skuEl.addEventListener("change", renderSkuDeliverable);
+    renderSkuDeliverable();
 
     let currentInv = null;
     let lastReceipt = null;

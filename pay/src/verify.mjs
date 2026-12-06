@@ -60,10 +60,10 @@ async function jsonRpcWithFailover(
   rpcUrls,
   method,
   params,
-  { fetchImpl = fetch, timeoutMs = 12000, requireNonNull = false } = {}
+  { fetchImpl = fetch, timeoutMs = 4000, requireNonNull = false } = {}
 ) {
   let lastErr = null;
-  const backoffs = [450, 1100, 2200];
+  const backoffs = [300, 750];
   for (let attempt = 0; attempt <= backoffs.length; attempt++) {
     let sawNull = false;
     let nullRpc = null;
